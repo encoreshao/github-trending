@@ -1,0 +1,619 @@
+[
+  {
+    "id": 1473745873,
+    "name": "noid-privacy-hardening-tool",
+    "full_name": "kolline17-cell/noid-privacy-hardening-tool",
+    "owner": {
+      "login": "kolline17-cell",
+      "avatar_url": "https://avatars.githubusercontent.com/u/352345427?v=4"
+    },
+    "description": "Hardening Tool: Windows 11 Security Configuration and Hardening Modules",
+    "topics": [
+      "attack-surface-reduction",
+      "cybersecurity",
+      "hardening",
+      "microsoft-defender",
+      "privacy",
+      "privacy-tools",
+      "security",
+      "security-baseline",
+      "system-hardening",
+      "telemetry-blocker",
+      "windows-11",
+      "windows-11-26h2",
+      "windows-hardening",
+      "windows-privacy",
+      "windows-privacy-tool",
+      "windows-security",
+      "windows-security-tool",
+      "windows-tools"
+    ],
+    "html_url": "https://github.com/kolline17-cell/noid-privacy-hardening-tool",
+    "stargazers_count": 213,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-26T22:47:53Z",
+    "updated_at": "2026-11-28T16:54:12Z",
+    "pushed_at": "2026-11-30T00:46:57Z"
+  },
+  {
+    "id": 1471662968,
+    "name": "semsec",
+    "full_name": "RobustaStudio/semsec",
+    "owner": {
+      "login": "RobustaStudio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7770238?v=4"
+    },
+    "description": "High-precision Semgrep security rules — 146 taint-tracking and secret detection rules for Python, JavaScript, Java, PHP covering 75 providers. By Robusta Studio.",
+    "topics": [
+      "appsec",
+      "code-security",
+      "cwe",
+      "devsecops",
+      "hardcoded-secrets",
+      "java-security",
+      "javascript-security",
+      "owasp",
+      "php-security",
+      "python-security",
+      "sast",
+      "secret-detection",
+      "security",
+      "semgrep",
+      "semgrep-rules",
+      "static-analysis",
+      "taint-analysis",
+      "vulnerability-detection"
+    ],
+    "html_url": "https://github.com/RobustaStudio/semsec",
+    "stargazers_count": 171,
+    "language": "Python",
+    "forks_count": 14,
+    "open_issues_count": 0,
+    "created_at": "2026-11-25T11:10:22Z",
+    "updated_at": "2026-11-29T20:34:07Z",
+    "pushed_at": "2026-11-25T21:16:35Z"
+  },
+  {
+    "id": 1468954515,
+    "name": "cybedefend",
+    "full_name": "CybeDefend/cybedefend",
+    "owner": {
+      "login": "CybeDefend",
+      "avatar_url": "https://avatars.githubusercontent.com/u/182770010?v=4"
+    },
+    "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
+    "topics": [
+      "ai-agents",
+      "appsec",
+      "aspm",
+      "coding-agents",
+      "devsecops",
+      "mcp",
+      "open-source",
+      "sarif",
+      "sast",
+      "sca",
+      "secrets-detection",
+      "security",
+      "self-hosted",
+      "snyk-alternative"
+    ],
+    "html_url": "https://github.com/CybeDefend/cybedefend",
+    "stargazers_count": 167,
+    "language": "TypeScript",
+    "forks_count": 18,
+    "open_issues_count": 2,
+    "created_at": "2026-11-23T15:36:06Z",
+    "updated_at": "2026-11-29T21:40:15Z",
+    "pushed_at": "2026-11-27T11:34:57Z"
+  },
+  {
+    "id": 1475443911,
+    "name": "declaude",
+    "full_name": "tornikeo/declaude",
+    "owner": {
+      "login": "tornikeo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56438982?v=4"
+    },
+    "description": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
+    "topics": [
+      "agent-skill",
+      "ai-agents",
+      "claude",
+      "code-audit",
+      "codex",
+      "gemini",
+      "security"
+    ],
+    "html_url": "https://github.com/tornikeo/declaude",
+    "stargazers_count": 62,
+    "language": "Python",
+    "forks_count": 3,
+    "open_issues_count": 0,
+    "created_at": "2026-11-28T10:09:31Z",
+    "updated_at": "2026-11-30T01:13:46Z",
+    "pushed_at": "2026-11-28T12:37:30Z"
+  },
+  {
+    "id": 1468582534,
+    "name": "hvpatch",
+    "full_name": "prepaid-host/hvpatch",
+    "owner": {
+      "login": "prepaid-host",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72347460?v=4"
+    },
+    "description": "Kernel livepatching for Proxmox VE hypervisors: klp-build modules checked against the shipped kernel, reviewed CVE catalog, verifying node agent",
+    "topics": [
+      "hypervisor",
+      "kernel-livepatching",
+      "klp-build",
+      "linux-kernel",
+      "livepatch",
+      "proxmox",
+      "proxmox-ve",
+      "rust",
+      "security"
+    ],
+    "html_url": "https://github.com/prepaid-host/hvpatch",
+    "stargazers_count": 49,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 4,
+    "created_at": "2026-11-23T10:00:35Z",
+    "updated_at": "2026-11-28T20:25:26Z",
+    "pushed_at": "2026-11-30T00:23:34Z"
+  },
+  {
+    "id": 1471229692,
+    "name": "HyScribe",
+    "full_name": "hyscaler/HyScribe",
+    "owner": {
+      "login": "hyscaler",
+      "avatar_url": "https://avatars.githubusercontent.com/u/117790575?v=4"
+    },
+    "description": "A Rust drop-in replacement for WordPress",
+    "topics": [
+      "agpl",
+      "block-editor",
+      "blog",
+      "cms",
+      "drop-in-replacement",
+      "gutenberg",
+      "rest-api",
+      "rust",
+      "security",
+      "self-hosted",
+      "webassembly",
+      "wordpress",
+      "wordpress-alternative"
+    ],
+    "html_url": "https://github.com/hyscaler/HyScribe",
+    "stargazers_count": 46,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-25T04:28:31Z",
+    "updated_at": "2026-11-27T04:10:00Z",
+    "pushed_at": "2026-11-29T21:18:57Z"
+  },
+  {
+    "id": 1470240405,
+    "name": "Gaia-harden",
+    "full_name": "Black-Ghost-Corp/Gaia-harden",
+    "owner": {
+      "login": "Black-Ghost-Corp",
+      "avatar_url": "https://avatars.githubusercontent.com/u/314027363?v=4"
+    },
+    "description": "Harden a fresh Ubuntu/Debian server with one command: admin with SSH keys, locked-down SSH, ufw, fail2ban, security updates, kernel hardening, optional Docker/Caddy. Dry-run, idempotent, JSON report, AI-agent skill. Pure Bash.",
+    "topics": [
+      "ai-agents",
+      "bash",
+      "debian",
+      "devops",
+      "docker",
+      "firewall",
+      "hardening",
+      "linux",
+      "lynis",
+      "security",
+      "server-hardening",
+      "ssh",
+      "ubuntu",
+      "vps"
+    ],
+    "html_url": "https://github.com/Black-Ghost-Corp/Gaia-harden",
+    "stargazers_count": 37,
+    "language": "Shell",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-11-24T13:55:41Z",
+    "updated_at": "2026-11-28T13:04:40Z",
+    "pushed_at": "2026-11-25T13:44:39Z"
+  },
+  {
+    "id": 1468683664,
+    "name": "VaultAuth-Desktop2FATOTP",
+    "full_name": "hertzurchincutters/VaultAuth-Desktop2FATOTP",
+    "owner": {
+      "login": "hertzurchincutters",
+      "avatar_url": "https://avatars.githubusercontent.com/u/358016882?v=4"
+    },
+    "description": "Offline AES-256 encrypted 2FA TOTP authenticator for Windows: scan QR codes from screen, import Google Authenticator exports, and copy codes in 1 click.",
+    "topics": [
+      "2fa",
+      "aes-256",
+      "authenticator",
+      "desktop-application",
+      "encryption",
+      "google-authenticator",
+      "offline-tools",
+      "security",
+      "totp",
+      "two-factor-authentication",
+      "windows"
+    ],
+    "html_url": "https://github.com/hertzurchincutters/VaultAuth-Desktop2FATOTP",
+    "stargazers_count": 33,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-23T11:39:31Z",
+    "updated_at": "2026-11-23T12:30:07Z",
+    "pushed_at": "2026-11-23T11:39:44Z"
+  },
+  {
+    "id": 1468680497,
+    "name": "ExifScrub-PhotoMetadataCleaner",
+    "full_name": "Microshareanimate/ExifScrub-PhotoMetadataCleaner",
+    "owner": {
+      "login": "Microshareanimate",
+      "avatar_url": "https://avatars.githubusercontent.com/u/358014730?v=4"
+    },
+    "description": "Strip GPS location, EXIF camera serial numbers, and PDF author metadata from photos and documents offline on Windows before sharing.",
+    "topics": [
+      "desktop-application",
+      "exif-remover",
+      "gps-remover",
+      "metadata-cleaner",
+      "offline-tools",
+      "pdf-metadata",
+      "photo-metadata",
+      "privacy",
+      "security",
+      "windows"
+    ],
+    "html_url": "https://github.com/Microshareanimate/ExifScrub-PhotoMetadataCleaner",
+    "stargazers_count": 33,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-23T11:36:39Z",
+    "updated_at": "2026-11-23T12:23:26Z",
+    "pushed_at": "2026-11-23T11:36:57Z"
+  },
+  {
+    "id": 1475704148,
+    "name": "mcp-bench",
+    "full_name": "Adjureee/mcp-bench",
+    "owner": {
+      "login": "Adjureee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/167066974?v=4"
+    },
+    "description": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
+    "topics": [
+      "benchmark",
+      "cli",
+      "mcp",
+      "model-context-protocol",
+      "security",
+      "tool-poisoning",
+      "typescript"
+    ],
+    "html_url": "https://github.com/Adjureee/mcp-bench",
+    "stargazers_count": 31,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-28T15:11:31Z",
+    "updated_at": "2026-11-30T01:52:43Z",
+    "pushed_at": "2026-11-28T15:11:38Z"
+  },
+  {
+    "id": 1468304099,
+    "name": "CVE-2026-123890",
+    "full_name": "dinosn/CVE-2026-123890",
+    "owner": {
+      "login": "dinosn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3851678?v=4"
+    },
+    "description": "PoC for CVE-2026-123890: unauthenticated SRP-6a session-key disclosure in VMware vCenter vmdird DCE/RPC (TCP 2012). Bind -> rpc_srp_verifier new -> get_session_key -> K leaked without password; optional verify_session completes an administrator@vsphere.local session. ",
+    "topics": [
+      "auth-bypass",
+      "cve-2026-123890",
+      "dce-rpc",
+      "security",
+      "srp",
+      "vcenter",
+      "vmdir",
+      "vmware"
+    ],
+    "html_url": "https://github.com/dinosn/CVE-2026-123890",
+    "stargazers_count": 27,
+    "language": "Python",
+    "forks_count": 6,
+    "open_issues_count": 0,
+    "created_at": "2026-11-23T04:56:14Z",
+    "updated_at": "2026-11-30T01:19:08Z",
+    "pushed_at": "2026-11-23T09:59:05Z"
+  },
+  {
+    "id": 1474266506,
+    "name": "kuriko",
+    "full_name": "UseKuriko/kuriko",
+    "owner": {
+      "login": "UseKuriko",
+      "avatar_url": "https://avatars.githubusercontent.com/u/354884520?v=4"
+    },
+    "description": "Say yes to non-technical employees building useful internal tools with AI. Set it up once, and manage policies as code. They build from whatever builder they want.",
+    "topics": [
+      "awesome",
+      "cli",
+      "cloud",
+      "enterprise",
+      "enterprise-ai",
+      "enterprise-architecture",
+      "maintenance",
+      "nodejs",
+      "npm",
+      "security",
+      "security-tools",
+      "typescript",
+      "vibe-coding",
+      "vibecoding"
+    ],
+    "html_url": "https://github.com/UseKuriko/kuriko",
+    "stargazers_count": 20,
+    "language": "TypeScript",
+    "forks_count": 4,
+    "open_issues_count": 102,
+    "created_at": "2026-11-27T10:04:59Z",
+    "updated_at": "2026-11-29T17:58:20Z",
+    "pushed_at": "2026-11-29T15:25:42Z"
+  },
+  {
+    "id": 1471180938,
+    "name": "LazaScope",
+    "full_name": "kimineechan/LazaScope",
+    "owner": {
+      "login": "kimineechan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/93411902?v=4"
+    },
+    "description": "Portable Windows utility that shows what a PC is doing (start-up items, running programs, connections, protections) and explains anything worth a second look in plain English. Read-only.",
+    "topics": [
+      "autoruns",
+      "desktop-app",
+      "digital-signature",
+      "golang",
+      "incident-response",
+      "portable-applications",
+      "process-monitor",
+      "security",
+      "security-tools",
+      "triage",
+      "win32",
+      "windows",
+      "windows-utilities"
+    ],
+    "html_url": "https://github.com/kimineechan/LazaScope",
+    "stargazers_count": 19,
+    "language": "Go",
+    "forks_count": 1,
+    "open_issues_count": 1,
+    "created_at": "2026-11-25T03:45:53Z",
+    "updated_at": "2026-11-29T23:47:53Z",
+    "pushed_at": "2026-11-28T22:13:54Z"
+  },
+  {
+    "id": 1473242803,
+    "name": "egron",
+    "full_name": "Azzurriii/egron",
+    "owner": {
+      "login": "Azzurriii",
+      "avatar_url": "https://avatars.githubusercontent.com/u/147973915?v=4"
+    },
+    "description": "An open source application firewall and network monitor for macOS.",
+    "topics": [
+      "firewall",
+      "networking",
+      "security"
+    ],
+    "html_url": "https://github.com/Azzurriii/egron",
+    "stargazers_count": 17,
+    "language": "Swift",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-26T14:04:37Z",
+    "updated_at": "2026-11-30T00:46:47Z",
+    "pushed_at": "2026-11-28T16:38:19Z"
+  },
+  {
+    "id": 1474747046,
+    "name": "mcp-sentinel",
+    "full_name": "Jokudneh/mcp-sentinel",
+    "owner": {
+      "login": "Jokudneh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5711263?v=4"
+    },
+    "description": "Zero-dependency stdio firewall and JSONL flight recorder for Model Context Protocol (MCP) servers.",
+    "topics": [
+      "ai-agents",
+      "cli",
+      "firewall",
+      "json-rpc",
+      "mcp",
+      "model-context-protocol",
+      "security",
+      "typescript"
+    ],
+    "html_url": "https://github.com/Jokudneh/mcp-sentinel",
+    "stargazers_count": 14,
+    "language": "TypeScript",
+    "forks_count": 1,
+    "open_issues_count": 15,
+    "created_at": "2026-11-27T17:53:35Z",
+    "updated_at": "2026-11-28T10:30:13Z",
+    "pushed_at": "2026-11-27T19:31:13Z"
+  },
+  {
+    "id": 1474555238,
+    "name": "Rea-Android",
+    "full_name": "augenthere/Rea-Android",
+    "owner": {
+      "login": "augenthere",
+      "avatar_url": "https://avatars.githubusercontent.com/u/341848621?v=4"
+    },
+    "description": "AndroidHarness x REA Android - The most complete Reverse Engineering toolkit for Android. Requires AndroidHarness by Sanu (https://github.com/Sanuu7/AndroidHarness). Fully offline, 200+ tools, Ghidra + rizin + JADX, MCP server, web dashboard.",
+    "topics": [
+      "android",
+      "apk-analysis",
+      "ghidra",
+      "jadx",
+      "mcp",
+      "reverse-engineering",
+      "rizin",
+      "security"
+    ],
+    "html_url": "https://github.com/augenthere/Rea-Android",
+    "stargazers_count": 12,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-27T14:47:22Z",
+    "updated_at": "2026-11-29T15:15:39Z",
+    "pushed_at": "2026-11-28T19:19:09Z"
+  },
+  {
+    "id": 1474878592,
+    "name": "git-bouncer",
+    "full_name": "ylove/git-bouncer",
+    "owner": {
+      "login": "ylove",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2539390?v=4"
+    },
+    "description": "Don't just git clone. A door check for repos you didn't write: ID check, sandboxed pat-down, then a verdict before anything touches your machine.",
+    "topics": [
+      "cli",
+      "devsecops",
+      "docker",
+      "git",
+      "malware-detection",
+      "sandbox",
+      "security",
+      "supply-chain-security"
+    ],
+    "html_url": "https://github.com/ylove/git-bouncer",
+    "stargazers_count": 12,
+    "language": "JavaScript",
+    "forks_count": 2,
+    "open_issues_count": 16,
+    "created_at": "2026-11-27T20:28:01Z",
+    "updated_at": "2026-11-29T18:18:49Z",
+    "pushed_at": "2026-11-29T17:10:35Z"
+  },
+  {
+    "id": 1470401730,
+    "name": "SecDailyBrief",
+    "full_name": "Hormerty/SecDailyBrief",
+    "owner": {
+      "login": "Hormerty",
+      "avatar_url": "https://avatars.githubusercontent.com/u/121692998?v=4"
+    },
+    "description": "A daily security brief by e-mail: 124 feeds including 20 national CERTs, CISA KEV deadlines and SSVC decisions, alerts to mail, Slack, Discord and Telegram. Windows and Linux.",
+    "topics": [
+      "csirt",
+      "cve",
+      "cybersecurity",
+      "daily-digest",
+      "discord",
+      "epss",
+      "infosec",
+      "kev",
+      "linux",
+      "python",
+      "rss",
+      "security",
+      "security-alerts",
+      "security-tools",
+      "slack",
+      "telegram",
+      "threat-feeds",
+      "threat-intelligence",
+      "vulnerability-management",
+      "windows"
+    ],
+    "html_url": "https://github.com/Hormerty/SecDailyBrief",
+    "stargazers_count": 11,
+    "language": "Python",
+    "forks_count": 4,
+    "open_issues_count": 5,
+    "created_at": "2026-11-24T16:01:48Z",
+    "updated_at": "2026-11-27T20:48:24Z",
+    "pushed_at": "2026-11-29T11:35:19Z"
+  },
+  {
+    "id": 1472771591,
+    "name": "Bug-Bounty-Automation-Using-GitHub-Actions",
+    "full_name": "Raunaksplanet/Bug-Bounty-Automation-Using-GitHub-Actions",
+    "owner": {
+      "login": "Raunaksplanet",
+      "avatar_url": "https://avatars.githubusercontent.com/u/111748076?v=4"
+    },
+    "description": "Documentation and a copyable GitHub Actions workflow for bug bounty recon.",
+    "topics": [
+      "bug-bounty",
+      "github-actions",
+      "httpx",
+      "recon",
+      "security",
+      "subfinder"
+    ],
+    "html_url": "https://github.com/Raunaksplanet/Bug-Bounty-Automation-Using-GitHub-Actions",
+    "stargazers_count": 11,
+    "language": null,
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-26T06:41:40Z",
+    "updated_at": "2026-11-27T13:15:47Z",
+    "pushed_at": "2026-11-26T07:05:48Z"
+  },
+  {
+    "id": 1473476226,
+    "name": "HomeXDR",
+    "full_name": "Netdoodle/HomeXDR",
+    "owner": {
+      "login": "Netdoodle",
+      "avatar_url": "https://avatars.githubusercontent.com/u/177446632?v=4"
+    },
+    "description": "Self-hosted XDR for home labs",
+    "topics": [
+      "clickhouse",
+      "edr",
+      "homelab",
+      "security",
+      "selfhosted",
+      "siem",
+      "threat-detection",
+      "xdr"
+    ],
+    "html_url": "https://github.com/Netdoodle/HomeXDR",
+    "stargazers_count": 11,
+    "language": "Go",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-26T17:29:31Z",
+    "updated_at": "2026-11-30T00:16:17Z",
+    "pushed_at": "2026-11-28T05:21:30Z"
+  }
+]

@@ -1,0 +1,612 @@
+[
+  {
+    "id": 1469102316,
+    "name": "session-tape",
+    "full_name": "yamingmou/session-tape",
+    "owner": {
+      "login": "yamingmou",
+      "avatar_url": "https://avatars.githubusercontent.com/u/125127993?v=4"
+    },
+    "description": "把一个编码助手的会话历史搬到另一个产品里继续 · carry a coding-agent session from one CLI to another",
+    "topics": [
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agent",
+      "conversation-history",
+      "hermes",
+      "migration",
+      "openclaw",
+      "pi",
+      "session",
+      "workbuddy"
+    ],
+    "html_url": "https://github.com/yamingmou/session-tape",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-23T17:42:31Z",
+    "updated_at": "2026-11-27T09:06:51Z",
+    "pushed_at": "2026-11-25T06:09:37Z"
+  },
+  {
+    "id": 1471561272,
+    "name": "release-lint",
+    "full_name": "harpreetkbadhan/release-lint",
+    "owner": {
+      "login": "harpreetkbadhan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17190925?v=4"
+    },
+    "description": "Catch release mistakes in your built iOS / Android app (.ipa, .aab, .apk, Xcode archive) before it ships: leaked keys, staging / localhost URLs, staging deep links, the wrong EAS Update channel, plain HTTP, debug builds, source maps. CLI, GitHub Action, Claude Code plugin. Zero dependencies, nothing uploaded.",
+    "topics": [
+      "ai-agents",
+      "android",
+      "app-links",
+      "app-store",
+      "claude-code",
+      "cli",
+      "deep-links",
+      "eas",
+      "expo",
+      "github-actions",
+      "google-play",
+      "hermes",
+      "ios",
+      "mobile-security",
+      "pre-release-checklist",
+      "react-native",
+      "release",
+      "secret-scanning",
+      "security",
+      "universal-links"
+    ],
+    "html_url": "https://github.com/harpreetkbadhan/release-lint",
+    "stargazers_count": 4,
+    "language": "TypeScript",
+    "forks_count": 10,
+    "open_issues_count": 16,
+    "created_at": "2026-11-25T09:40:10Z",
+    "updated_at": "2026-11-27T18:56:50Z",
+    "pushed_at": "2026-11-27T19:00:06Z"
+  },
+  {
+    "id": 1473059952,
+    "name": "Hermes-BugHunter",
+    "full_name": "Elsfa7-110/Hermes-BugHunter",
+    "owner": {
+      "login": "Elsfa7-110",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26175351?v=4"
+    },
+    "description": "skills for bug hunting and red-team work - 98 Agent Skills for bug bounty research, web application security testing, external attack-surface assessment, validation, and reporting, designed to be loaded by Hermes Agent",
+    "topics": [
+      "ai-security",
+      "anthropic",
+      "application-security",
+      "bug-bounty",
+      "bugbounty",
+      "bugcrowd",
+      "claude",
+      "deepseek",
+      "deepseek-skill-openclaw",
+      "ethical-hacking",
+      "hackerone",
+      "hermes",
+      "hermes-agent",
+      "hermes-plugin",
+      "hermes-skill",
+      "hermes-skills",
+      "pentesting",
+      "red-team",
+      "security-tools",
+      "web-security"
+    ],
+    "html_url": "https://github.com/Elsfa7-110/Hermes-BugHunter",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-26T11:20:28Z",
+    "updated_at": "2026-11-27T15:56:16Z",
+    "pushed_at": "2026-11-28T12:55:53Z"
+  },
+  {
+    "id": 1470679079,
+    "name": "hermes-browser",
+    "full_name": "MarsHeer/hermes-browser",
+    "owner": {
+      "login": "MarsHeer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13229023?v=4"
+    },
+    "description": "Let a Hermes agent (or any MCP client) use your real Chrome, in a background tab, with a visible cursor and a Stop button.",
+    "topics": [
+      "ai-agent",
+      "browser-automation",
+      "chrome-extension",
+      "hermes",
+      "mcp"
+    ],
+    "html_url": "https://github.com/MarsHeer/hermes-browser",
+    "stargazers_count": 3,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-24T19:13:14Z",
+    "updated_at": "2026-11-24T23:13:41Z",
+    "pushed_at": "2026-11-24T19:13:21Z"
+  },
+  {
+    "id": 1474002019,
+    "name": "rpe-harness",
+    "full_name": "Audrey-cn/rpe-harness",
+    "owner": {
+      "login": "Audrey-cn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6425823?v=4"
+    },
+    "description": "Local-first, zero-daemon verifiable execution kernel for coding agents (v1.19.0) — Linux/macOS/Windows, C2 SourceResolver, C4 HostAPI & universal host adapters (Claude Code, Codex CLI, Hermes, Node.js)",
+    "topics": [
+      "agent-harness",
+      "ai-agents",
+      "capability-addressing",
+      "coding-agents",
+      "deterministic-execution",
+      "hermes",
+      "python",
+      "sqlite",
+      "verification"
+    ],
+    "html_url": "https://github.com/Audrey-cn/rpe-harness",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-27T05:09:09Z",
+    "updated_at": "2026-11-27T10:37:21Z",
+    "pushed_at": "2026-11-27T13:23:22Z"
+  },
+  {
+    "id": 1468428650,
+    "name": "hermes-bark",
+    "full_name": "iam1maker/hermes-bark",
+    "owner": {
+      "login": "iam1maker",
+      "avatar_url": "https://avatars.githubusercontent.com/u/34645690?v=4"
+    },
+    "description": "Send-only Bark (iOS) push notifications for Hermes Agent: cron `deliver=bark`, `hermes send --to bark[:device]`, an agent tool, opt-in failure alerts, and a desktop settings page with a delivery log.",
+    "topics": [
+      "apns",
+      "bark",
+      "bark-server",
+      "hermes",
+      "hermes-agent",
+      "ios",
+      "notifications",
+      "plugin",
+      "push-notifications",
+      "python",
+      "self-hosted"
+    ],
+    "html_url": "https://github.com/iam1maker/hermes-bark",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 1,
+    "created_at": "2026-11-23T07:26:25Z",
+    "updated_at": "2026-11-26T06:00:34Z",
+    "pushed_at": "2026-11-24T14:44:21Z"
+  },
+  {
+    "id": 1468993888,
+    "name": "botoffice",
+    "full_name": "PandoraReads/botoffice",
+    "owner": {
+      "login": "PandoraReads",
+      "avatar_url": "https://avatars.githubusercontent.com/u/257253290?v=4"
+    },
+    "description": "A human way into the AI era. Give your AI agents a cozy interactive virtual office. 给你 AI 员工一个工位，一键安装自动导入不同 AI 团队进入同一间风格多变的 3D 数字办公室",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "codex",
+      "desktop-app",
+      "grok",
+      "hermes",
+      "hermes-agent",
+      "hermes-desktop",
+      "macos",
+      "macos-app",
+      "macos-package",
+      "threejs",
+      "webgl",
+      "windows",
+      "windows-app",
+      "windows-package",
+      "workbuddy",
+      "zcode"
+    ],
+    "html_url": "https://github.com/PandoraReads/botoffice",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-23T16:09:50Z",
+    "updated_at": "2026-11-27T18:58:15Z",
+    "pushed_at": "2026-11-29T05:16:58Z"
+  },
+  {
+    "id": 1469314574,
+    "name": "ekko-studio-ai-workplace",
+    "full_name": "Goldeniofind/ekko-studio-ai-workplace",
+    "owner": {
+      "login": "Goldeniofind",
+      "avatar_url": "https://avatars.githubusercontent.com/u/340685371?v=4"
+    },
+    "description": "Ekko Studio AI Workplace is a collaborative workspace platform designed for integrating AI assistants, prompt workflows, document drafting, and team knowledge bases in one unified interface. Teams and creators utilize this environment to automate repetitive tasks, coordinate multi-model AI pipelines, and accelerate daily productivity.",
+    "topics": [
+      "agent",
+      "ai-agent",
+      "chat-ui",
+      "coding-agents",
+      "dashboard",
+      "ekko-studio",
+      "hermes",
+      "hermes-agent",
+      "hermes-studio",
+      "hermes-web-ui",
+      "llm",
+      "multi-agent",
+      "multi-model",
+      "multi-platform",
+      "self-hosted",
+      "typescript",
+      "vue3",
+      "web-ui",
+      "workflow-automation"
+    ],
+    "html_url": "https://github.com/Goldeniofind/ekko-studio-ai-workplace",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-23T21:12:52Z",
+    "updated_at": "2026-11-23T21:13:03Z",
+    "pushed_at": "2026-11-23T21:12:58Z"
+  },
+  {
+    "id": 1471945760,
+    "name": "slopgate",
+    "full_name": "mytrashcan/slopgate",
+    "owner": {
+      "login": "mytrashcan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/46117865?v=4"
+    },
+    "description": "slop이 통과하지 못하는 검문소 — poteto의 All Code Is Slop 원칙을 Hermes 운영 게이트로 옮기는 준비 저장소",
+    "topics": [
+      "ai-agents",
+      "code-quality",
+      "guardrails",
+      "hermes",
+      "lint"
+    ],
+    "html_url": "https://github.com/mytrashcan/slopgate",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-25T15:02:39Z",
+    "updated_at": "2026-11-27T05:23:24Z",
+    "pushed_at": "2026-11-28T05:30:45Z"
+  },
+  {
+    "id": 1473758079,
+    "name": "hermes-native",
+    "full_name": "munirajamada/hermes-native",
+    "owner": {
+      "login": "munirajamada",
+      "avatar_url": "https://avatars.githubusercontent.com/u/228049684?v=4"
+    },
+    "description": "Native desktop client for Hermes — Rust + gpui-kit. Linux first.",
+    "topics": [
+      "desktop",
+      "gpui",
+      "hermes",
+      "linux",
+      "rust"
+    ],
+    "html_url": "https://github.com/munirajamada/hermes-native",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-26T23:06:33Z",
+    "updated_at": "2026-11-27T06:20:24Z",
+    "pushed_at": "2026-11-27T02:04:59Z"
+  },
+  {
+    "id": 1475034312,
+    "name": "hermes-launch-tab",
+    "full_name": "AtlasOmnia/hermes-launch-tab",
+    "owner": {
+      "login": "AtlasOmnia",
+      "avatar_url": "https://avatars.githubusercontent.com/u/110573478?v=4"
+    },
+    "description": "LAUNCH: persistent per-bot quick-chat tab for the Hermes desktop app",
+    "topics": [
+      "desktop-plugin",
+      "hermes",
+      "hermes-agent",
+      "hermes-desktop"
+    ],
+    "html_url": "https://github.com/AtlasOmnia/hermes-launch-tab",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-28T00:23:33Z",
+    "updated_at": "2026-11-29T13:14:33Z",
+    "pushed_at": "2026-11-28T00:37:46Z"
+  },
+  {
+    "id": 1470395527,
+    "name": "hermes-time-context",
+    "full_name": "trappka/hermes-time-context",
+    "owner": {
+      "login": "trappka",
+      "avatar_url": "https://avatars.githubusercontent.com/u/57183585?v=4"
+    },
+    "description": "Hermes Agent plugin: current time, date, session and turn durations plus user-defined time windows in every turn",
+    "topics": [
+      "agent-tools",
+      "ai-agent",
+      "automation",
+      "clock",
+      "context-injection",
+      "datetime",
+      "hermes",
+      "hermes-agent",
+      "hermes-plugin",
+      "llm-agent",
+      "nous-research",
+      "plugin",
+      "prompt-cache",
+      "python",
+      "schedule",
+      "time",
+      "time-windows"
+    ],
+    "html_url": "https://github.com/trappka/hermes-time-context",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-24T15:57:40Z",
+    "updated_at": "2026-11-24T21:11:01Z",
+    "pushed_at": "2026-11-24T16:22:52Z"
+  },
+  {
+    "id": 1469857840,
+    "name": "Vexcord",
+    "full_name": "ctrl-mietze/Vexcord",
+    "owner": {
+      "login": "ctrl-mietze",
+      "avatar_url": "https://avatars.githubusercontent.com/u/272389452?v=4"
+    },
+    "description": "Vexcord · Independent Android Discord extension framework, mobile plugin compiler and native theme studio.",
+    "topics": [
+      "android",
+      "discord",
+      "hermes",
+      "kotlin",
+      "lsposed",
+      "react-native",
+      "vencord",
+      "vexcord",
+      "xposed"
+    ],
+    "html_url": "https://github.com/ctrl-mietze/Vexcord",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-24T08:22:25Z",
+    "updated_at": "2026-11-28T09:31:28Z",
+    "pushed_at": "2026-11-27T04:18:45Z"
+  },
+  {
+    "id": 1471643746,
+    "name": "hermes-vps-setup",
+    "full_name": "realdarkbytex-hub/hermes-vps-setup",
+    "owner": {
+      "login": "realdarkbytex-hub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/239626233?v=4"
+    },
+    "description": "Run Hermes 24/7 — Your Own AI Agent on a free Oracle Always Free VPS. Gemini + NVIDIA fallback, Telegram control, Noya Owns workflow. ₹0/month.",
+    "topics": [
+      "ai-agent",
+      "always-free",
+      "gemini",
+      "hermes",
+      "nvidia-nim",
+      "oracle-cloud",
+      "telegram-bot",
+      "vps"
+    ],
+    "html_url": "https://github.com/realdarkbytex-hub/hermes-vps-setup",
+    "stargazers_count": 1,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-25T10:52:54Z",
+    "updated_at": "2026-11-26T03:49:39Z",
+    "pushed_at": "2026-11-29T03:30:07Z"
+  },
+  {
+    "id": 1475256331,
+    "name": "antigravity-api-patch",
+    "full_name": "Luofeng-Cloud/antigravity-api-patch",
+    "owner": {
+      "login": "Luofeng-Cloud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/289042724?v=4"
+    },
+    "description": "面向 Antigravity Desktop (2.33.0-2.36.0) 的独立纯 TypeScript Hermes 同构模型接入引擎、统一 5 档思考路由与 iOS 27 液态玻璃主题补丁 | Standalone pure-TS custom model gateway, 5-level reasoning router & Liquid Glass theme patch for Antigravity Desktop.",
+    "topics": [
+      "anthropic",
+      "antigravity",
+      "antigravity-desktop",
+      "electron",
+      "gemini",
+      "hermes",
+      "liquid-glass",
+      "llm-proxy",
+      "openai-compatible",
+      "theme-patch",
+      "typescript",
+      "vertex-ai"
+    ],
+    "html_url": "https://github.com/Luofeng-Cloud/antigravity-api-patch",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-28T05:56:54Z",
+    "updated_at": "2026-11-28T09:11:46Z",
+    "pushed_at": "2026-11-28T05:57:19Z"
+  },
+  {
+    "id": 1476350108,
+    "name": "hermes-card-action-bridge-plugin",
+    "full_name": "shijistar/hermes-card-action-bridge-plugin",
+    "owner": {
+      "login": "shijistar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3147149?v=4"
+    },
+    "description": "Claims Hermes' synthetic /card command so a Feishu card button can ack and inject a prompt, starting an agent turn in the same session.",
+    "topics": [
+      "chatops",
+      "feishu",
+      "hermes",
+      "hermes-agent",
+      "i18n",
+      "interactive-cards",
+      "lark",
+      "plugin",
+      "python"
+    ],
+    "html_url": "https://github.com/shijistar/hermes-card-action-bridge-plugin",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T07:02:07Z",
+    "updated_at": "2026-11-29T15:37:42Z",
+    "pushed_at": "2026-11-29T15:28:51Z"
+  },
+  {
+    "id": 1469008083,
+    "name": "evalctl",
+    "full_name": "Roderick-Jonsson/evalctl",
+    "owner": {
+      "login": "Roderick-Jonsson",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10051979?v=4"
+    },
+    "description": "An eval runner for Hermes skills: trigger and output lanes, one Go binary, Bubble Tea TUI.",
+    "topics": [
+      "ai-agents",
+      "bubbletea",
+      "cli",
+      "evaluation",
+      "golang",
+      "hermes",
+      "llm-evals",
+      "tui"
+    ],
+    "html_url": "https://github.com/Roderick-Jonsson/evalctl",
+    "stargazers_count": 0,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-11-23T16:22:00Z",
+    "updated_at": "2026-11-23T16:22:16Z",
+    "pushed_at": "2026-11-23T19:57:27Z"
+  },
+  {
+    "id": 1469600709,
+    "name": "hermes-vps-telegram",
+    "full_name": "azmirilias/hermes-vps-telegram",
+    "owner": {
+      "login": "azmirilias",
+      "avatar_url": "https://avatars.githubusercontent.com/u/359227464?v=4"
+    },
+    "description": "Hardened Hermes AI-agent + Telegram setup on a Linux VPS",
+    "topics": [
+      "ai-agent",
+      "hermes",
+      "security",
+      "telegram",
+      "vps"
+    ],
+    "html_url": "https://github.com/azmirilias/hermes-vps-telegram",
+    "stargazers_count": 0,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-24T03:27:49Z",
+    "updated_at": "2026-11-24T03:35:10Z",
+    "pushed_at": "2026-11-24T03:28:09Z"
+  },
+  {
+    "id": 1471267582,
+    "name": "twitch-hermes",
+    "full_name": "shevernitskiy/twitch-hermes",
+    "owner": {
+      "login": "shevernitskiy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28886342?v=4"
+    },
+    "description": "📡 Twitch Hermes websocket client",
+    "topics": [
+      "client",
+      "hermes",
+      "library",
+      "pubsub",
+      "twitch",
+      "twitch-api",
+      "websocket"
+    ],
+    "html_url": "https://github.com/shevernitskiy/twitch-hermes",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-25T05:01:50Z",
+    "updated_at": "2026-11-25T06:24:04Z",
+    "pushed_at": "2026-11-29T05:34:38Z"
+  },
+  {
+    "id": 1469367096,
+    "name": "risk-gated-verification",
+    "full_name": "BenkoMatt/risk-gated-verification",
+    "owner": {
+      "login": "BenkoMatt",
+      "avatar_url": "https://avatars.githubusercontent.com/u/226184363?v=4"
+    },
+    "description": "Risk-gated verification for Hermes: cheap risk classification plus independent LLM review, without slowing every turn.",
+    "topics": [
+      "ai-agents",
+      "hallucination",
+      "hermes",
+      "llm",
+      "risk-classification",
+      "verification"
+    ],
+    "html_url": "https://github.com/BenkoMatt/risk-gated-verification",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-23T22:15:14Z",
+    "updated_at": "2026-11-23T22:15:26Z",
+    "pushed_at": "2026-11-23T22:19:52Z"
+  }
+]
