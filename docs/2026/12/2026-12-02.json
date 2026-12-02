@@ -1,0 +1,503 @@
+[
+  {
+    "id": 1471422729,
+    "name": "llm.asm",
+    "full_name": "alesha-pro/llm.asm",
+    "owner": {
+      "login": "alesha-pro",
+      "avatar_url": "https://avatars.githubusercontent.com/u/68546545?v=4"
+    },
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "topics": [
+      "assembly",
+      "avx2",
+      "bare-metal",
+      "llm",
+      "machine-learning",
+      "nasm",
+      "osdev",
+      "qwen",
+      "transformer",
+      "x86-64"
+    ],
+    "html_url": "https://github.com/alesha-pro/llm.asm",
+    "stargazers_count": 4599,
+    "language": "Assembly",
+    "forks_count": 716,
+    "open_issues_count": 34,
+    "created_at": "2026-11-25T07:28:51Z",
+    "updated_at": "2026-12-02T01:33:17Z",
+    "pushed_at": "2026-11-30T22:36:07Z"
+  },
+  {
+    "id": 1471624301,
+    "name": "opengame",
+    "full_name": "nexu-io/opengame",
+    "owner": {
+      "login": "nexu-io",
+      "avatar_url": "https://avatars.githubusercontent.com/u/263625318?v=4"
+    },
+    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-game-generator",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "game-development",
+      "game-engine",
+      "indie-game",
+      "local-first",
+      "mcp",
+      "mini-games",
+      "playable-ads",
+      "threejs",
+      "unity",
+      "unreal-engine",
+      "vibe-coding",
+      "wechat-minigame"
+    ],
+    "html_url": "https://github.com/nexu-io/opengame",
+    "stargazers_count": 4574,
+    "language": "TypeScript",
+    "forks_count": 701,
+    "open_issues_count": 97,
+    "created_at": "2026-11-25T10:35:45Z",
+    "updated_at": "2026-12-02T01:57:55Z",
+    "pushed_at": "2026-12-02T01:52:08Z"
+  },
+  {
+    "id": 1472124387,
+    "name": "Reloc",
+    "full_name": "Reukix/Reloc",
+    "owner": {
+      "login": "Reukix",
+      "avatar_url": "https://avatars.githubusercontent.com/u/120629904?v=4"
+    },
+    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "topics": [],
+    "html_url": "https://github.com/Reukix/Reloc",
+    "stargazers_count": 4499,
+    "language": "Swift",
+    "forks_count": 1253,
+    "open_issues_count": 0,
+    "created_at": "2026-11-25T17:29:48Z",
+    "updated_at": "2026-12-02T01:59:18Z",
+    "pushed_at": "2026-11-30T07:42:12Z"
+  },
+  {
+    "id": 1474889702,
+    "name": "nvdriver",
+    "full_name": "QuixiAI/nvdriver",
+    "owner": {
+      "login": "QuixiAI",
+      "avatar_url": "https://avatars.githubusercontent.com/u/155425657?v=4"
+    },
+    "description": null,
+    "topics": [],
+    "html_url": "https://github.com/QuixiAI/nvdriver",
+    "stargazers_count": 4216,
+    "language": "Rust",
+    "forks_count": 520,
+    "open_issues_count": 57,
+    "created_at": "2026-11-27T20:42:34Z",
+    "updated_at": "2026-12-02T01:56:39Z",
+    "pushed_at": "2026-12-02T01:55:52Z"
+  },
+  {
+    "id": 1473500322,
+    "name": "f-ck_data_brokers",
+    "full_name": "gary23w/f-ck_data_brokers",
+    "owner": {
+      "login": "gary23w",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61893883?v=4"
+    },
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "topics": [
+      "ccpa",
+      "cli",
+      "data-brokers",
+      "data-deletion",
+      "gdpr",
+      "lgpd",
+      "mcp",
+      "mcp-server",
+      "opt-out",
+      "personal-data",
+      "pipeda",
+      "privacy",
+      "privacy-tools",
+      "python"
+    ],
+    "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+    "stargazers_count": 3704,
+    "language": "Python",
+    "forks_count": 359,
+    "open_issues_count": 18,
+    "created_at": "2026-11-26T17:53:07Z",
+    "updated_at": "2026-12-02T01:59:58Z",
+    "pushed_at": "2026-12-02T00:06:40Z"
+  },
+  {
+    "id": 1473688332,
+    "name": "foxhound",
+    "full_name": "readmet3xt-lab/foxhound",
+    "owner": {
+      "login": "readmet3xt-lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/238408149?v=4"
+    },
+    "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+    "topics": [],
+    "html_url": "https://github.com/readmet3xt-lab/foxhound",
+    "stargazers_count": 2824,
+    "language": "Rust",
+    "forks_count": 423,
+    "open_issues_count": 300,
+    "created_at": "2026-11-26T21:26:45Z",
+    "updated_at": "2026-12-02T01:58:44Z",
+    "pushed_at": "2026-12-01T18:45:09Z"
+  },
+  {
+    "id": 1473475459,
+    "name": "Captae",
+    "full_name": "sol1560/Captae",
+    "owner": {
+      "login": "sol1560",
+      "avatar_url": "https://avatars.githubusercontent.com/u/128750819?v=4"
+    },
+    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "topics": [
+      "browser-extension",
+      "downloader",
+      "mcp",
+      "media-library",
+      "rust",
+      "tauri",
+      "video-downloader",
+      "yt-dlp"
+    ],
+    "html_url": "https://github.com/sol1560/Captae",
+    "stargazers_count": 1673,
+    "language": "Rust",
+    "forks_count": 213,
+    "open_issues_count": 5,
+    "created_at": "2026-11-26T17:28:47Z",
+    "updated_at": "2026-12-02T01:57:08Z",
+    "pushed_at": "2026-12-02T01:05:59Z"
+  },
+  {
+    "id": 1473445698,
+    "name": "tdl-next",
+    "full_name": "beautifulrem/tdl-next",
+    "owner": {
+      "login": "beautifulrem",
+      "avatar_url": "https://avatars.githubusercontent.com/u/98527099?v=4"
+    },
+    "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+    "topics": [
+      "cli",
+      "downloader",
+      "file-transfer",
+      "mtproto",
+      "ratatui",
+      "resumable-download",
+      "rust",
+      "tdl",
+      "telegram",
+      "telegram-downloader",
+      "telegram-export",
+      "telegram-uploader",
+      "tui",
+      "uploader"
+    ],
+    "html_url": "https://github.com/beautifulrem/tdl-next",
+    "stargazers_count": 1518,
+    "language": "Rust",
+    "forks_count": 29,
+    "open_issues_count": 0,
+    "created_at": "2026-11-26T17:00:03Z",
+    "updated_at": "2026-12-02T01:58:14Z",
+    "pushed_at": "2026-12-01T16:57:33Z"
+  },
+  {
+    "id": 1475466497,
+    "name": "Reims-Go",
+    "full_name": "Nwflower/Reims-Go",
+    "owner": {
+      "login": "Nwflower",
+      "avatar_url": "https://avatars.githubusercontent.com/u/105714958?v=4"
+    },
+    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "topics": [
+      "golang",
+      "gpu-acceleration",
+      "macos",
+      "qemu",
+      "reims-vgpu",
+      "virtual-machine",
+      "vulkan",
+      "wails",
+      "whpx",
+      "windows"
+    ],
+    "html_url": "https://github.com/Nwflower/Reims-Go",
+    "stargazers_count": 1478,
+    "language": "Go",
+    "forks_count": 137,
+    "open_issues_count": 31,
+    "created_at": "2026-11-28T10:38:22Z",
+    "updated_at": "2026-12-02T01:57:25Z",
+    "pushed_at": "2026-12-01T21:00:00Z"
+  },
+  {
+    "id": 1471167766,
+    "name": "Unlimited-SVG",
+    "full_name": "baidu/Unlimited-SVG",
+    "owner": {
+      "login": "baidu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13245940?v=4"
+    },
+    "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+    "topics": [],
+    "html_url": "https://github.com/baidu/Unlimited-SVG",
+    "stargazers_count": 1337,
+    "language": "Python",
+    "forks_count": 92,
+    "open_issues_count": 14,
+    "created_at": "2026-11-25T03:33:15Z",
+    "updated_at": "2026-12-02T02:00:02Z",
+    "pushed_at": "2026-12-01T10:10:38Z"
+  },
+  {
+    "id": 1472319077,
+    "name": "grh-lean",
+    "full_name": "lsernau/grh-lean",
+    "owner": {
+      "login": "lsernau",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4541943?v=4"
+    },
+    "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+    "topics": [],
+    "html_url": "https://github.com/lsernau/grh-lean",
+    "stargazers_count": 1263,
+    "language": "Lean",
+    "forks_count": 152,
+    "open_issues_count": 7,
+    "created_at": "2026-11-25T20:42:55Z",
+    "updated_at": "2026-12-02T00:28:50Z",
+    "pushed_at": "2026-11-25T20:45:04Z"
+  },
+  {
+    "id": 1472898329,
+    "name": "cool_fox",
+    "full_name": "DoubleGhosty/cool_fox",
+    "owner": {
+      "login": "DoubleGhosty",
+      "avatar_url": "https://avatars.githubusercontent.com/u/57076195?v=4"
+    },
+    "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+    "topics": [],
+    "html_url": "https://github.com/DoubleGhosty/cool_fox",
+    "stargazers_count": 1239,
+    "language": "Rust",
+    "forks_count": 527,
+    "open_issues_count": 39,
+    "created_at": "2026-11-26T08:48:31Z",
+    "updated_at": "2026-12-02T01:23:48Z",
+    "pushed_at": "2026-12-01T13:17:28Z"
+  },
+  {
+    "id": 1478103803,
+    "name": "ebti",
+    "full_name": "Wangdev0/ebti",
+    "owner": {
+      "login": "Wangdev0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/289119674?v=4"
+    },
+    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "topics": [
+      "blockchain",
+      "cli",
+      "cryptocurrency",
+      "defi",
+      "ethereum",
+      "market-data",
+      "open-source",
+      "solana",
+      "trading",
+      "typescript"
+    ],
+    "html_url": "https://github.com/Wangdev0/ebti",
+    "stargazers_count": 1160,
+    "language": "TypeScript",
+    "forks_count": 131,
+    "open_issues_count": 7,
+    "created_at": "2026-11-30T16:12:36Z",
+    "updated_at": "2026-12-01T17:19:50Z",
+    "pushed_at": "2026-12-01T10:49:09Z"
+  },
+  {
+    "id": 1474216799,
+    "name": "glsl-studies",
+    "full_name": "gokayfem/glsl-studies",
+    "owner": {
+      "login": "gokayfem",
+      "avatar_url": "https://avatars.githubusercontent.com/u/88277926?v=4"
+    },
+    "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "topics": [
+      "computer-graphics",
+      "fragment-shader",
+      "glsl",
+      "procedural-generation",
+      "procedural-materials",
+      "raymarching",
+      "shaders",
+      "signed-distance-functions",
+      "volume-rendering",
+      "webgl2"
+    ],
+    "html_url": "https://github.com/gokayfem/glsl-studies",
+    "stargazers_count": 1067,
+    "language": "GLSL",
+    "forks_count": 102,
+    "open_issues_count": 0,
+    "created_at": "2026-11-27T09:15:43Z",
+    "updated_at": "2026-12-02T01:49:59Z",
+    "pushed_at": "2026-11-30T13:13:54Z"
+  },
+  {
+    "id": 1473898691,
+    "name": "VI-Patch",
+    "full_name": "ZiZc3/VI-Patch",
+    "owner": {
+      "login": "ZiZc3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/60833584?v=4"
+    },
+    "description": "VI patches for PS5",
+    "topics": [],
+    "html_url": "https://github.com/ZiZc3/VI-Patch",
+    "stargazers_count": 1044,
+    "language": "C",
+    "forks_count": 38,
+    "open_issues_count": 82,
+    "created_at": "2026-11-27T02:41:47Z",
+    "updated_at": "2026-12-02T01:54:29Z",
+    "pushed_at": "2026-12-02T00:22:00Z"
+  },
+  {
+    "id": 1475098914,
+    "name": "VIctory-xmem",
+    "full_name": "lobomfz/VIctory-xmem",
+    "owner": {
+      "login": "lobomfz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24996359?v=4"
+    },
+    "description": null,
+    "topics": [],
+    "html_url": "https://github.com/lobomfz/VIctory-xmem",
+    "stargazers_count": 954,
+    "language": "Rust",
+    "forks_count": 219,
+    "open_issues_count": 95,
+    "created_at": "2026-11-28T02:16:43Z",
+    "updated_at": "2026-12-02T01:57:01Z",
+    "pushed_at": "2026-12-02T01:53:56Z"
+  },
+  {
+    "id": 1474496243,
+    "name": "jaxe",
+    "full_name": "eikkapine/jaxe",
+    "owner": {
+      "login": "eikkapine",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76841562?v=4"
+    },
+    "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+    "topics": [],
+    "html_url": "https://github.com/eikkapine/jaxe",
+    "stargazers_count": 909,
+    "language": "Rust",
+    "forks_count": 142,
+    "open_issues_count": 75,
+    "created_at": "2026-11-27T13:53:26Z",
+    "updated_at": "2026-12-02T01:52:24Z",
+    "pushed_at": "2026-12-01T22:30:30Z"
+  },
+  {
+    "id": 1473835621,
+    "name": "vilauncher",
+    "full_name": "dazacode/vilauncher",
+    "owner": {
+      "login": "dazacode",
+      "avatar_url": "https://avatars.githubusercontent.com/u/94872614?v=4"
+    },
+    "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+    "topics": [
+      "game-tools",
+      "gta",
+      "launcher",
+      "rockstar",
+      "rockstar-games",
+      "rockstargames",
+      "rust",
+      "tauri",
+      "windows"
+    ],
+    "html_url": "https://github.com/dazacode/vilauncher",
+    "stargazers_count": 906,
+    "language": "Rust",
+    "forks_count": 93,
+    "open_issues_count": 1,
+    "created_at": "2026-11-27T01:11:31Z",
+    "updated_at": "2026-12-02T01:46:41Z",
+    "pushed_at": "2026-12-02T01:59:34Z"
+  },
+  {
+    "id": 1477246405,
+    "name": "kstuff-ng",
+    "full_name": "EchoStretch/kstuff-ng",
+    "owner": {
+      "login": "EchoStretch",
+      "avatar_url": "https://avatars.githubusercontent.com/u/98502641?v=4"
+    },
+    "description": null,
+    "topics": [],
+    "html_url": "https://github.com/EchoStretch/kstuff-ng",
+    "stargazers_count": 864,
+    "language": "C",
+    "forks_count": 33,
+    "open_issues_count": 9,
+    "created_at": "2026-11-30T01:52:39Z",
+    "updated_at": "2026-12-02T01:47:22Z",
+    "pushed_at": "2026-12-02T00:31:12Z"
+  },
+  {
+    "id": 1471546451,
+    "name": "inkworks-skill",
+    "full_name": "Moh4696/inkworks-skill",
+    "owner": {
+      "login": "Moh4696",
+      "avatar_url": "https://avatars.githubusercontent.com/u/110087282?v=4"
+    },
+    "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+    "topics": [
+      "3d",
+      "agent-skills",
+      "claude-code",
+      "education",
+      "explainer",
+      "threejs"
+    ],
+    "html_url": "https://github.com/Moh4696/inkworks-skill",
+    "stargazers_count": 750,
+    "language": "JavaScript",
+    "forks_count": 91,
+    "open_issues_count": 1,
+    "created_at": "2026-11-25T09:26:33Z",
+    "updated_at": "2026-12-02T01:56:41Z",
+    "pushed_at": "2026-11-25T13:53:35Z"
+  }
+]

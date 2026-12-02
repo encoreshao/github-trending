@@ -1,0 +1,587 @@
+[
+  {
+    "id": 1473070364,
+    "name": "renovate-report-html",
+    "full_name": "jvacek/renovate-report-html",
+    "owner": {
+      "login": "jvacek",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1302278?v=4"
+    },
+    "description": "Turn a Renovate JSON report into a self-contained HTML dashboard of outdated dependencies across your GitHub and GitLab repos",
+    "topics": [
+      "ci",
+      "cli",
+      "dashboard",
+      "dependencies",
+      "dependency-management",
+      "github",
+      "gitlab",
+      "html-report",
+      "renovate",
+      "renovatebot"
+    ],
+    "html_url": "https://github.com/jvacek/renovate-report-html",
+    "stargazers_count": 3,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 7,
+    "created_at": "2026-11-26T11:30:21Z",
+    "updated_at": "2026-12-01T18:29:54Z",
+    "pushed_at": "2026-12-01T16:05:11Z"
+  },
+  {
+    "id": 1477726803,
+    "name": "gitlab-runner-clever-cloud",
+    "full_name": "IndigoReemploi/gitlab-runner-clever-cloud",
+    "owner": {
+      "login": "IndigoReemploi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/363040094?v=4"
+    },
+    "description": "On-demand GitLab CI runners on Clever Cloud (docker executor), with a dispatcher that starts and stops them. Unofficial proof of concept.",
+    "topics": [
+      "ci-cd",
+      "clever-cloud",
+      "clevercloud",
+      "docker",
+      "gitlab",
+      "gitlab-ci",
+      "gitlab-runner",
+      "self-hosted-runner",
+      "typescript"
+    ],
+    "html_url": "https://github.com/IndigoReemploi/gitlab-runner-clever-cloud",
+    "stargazers_count": 2,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T10:55:16Z",
+    "updated_at": "2026-11-30T14:28:13Z",
+    "pushed_at": "2026-11-30T13:40:27Z"
+  },
+  {
+    "id": 1472862047,
+    "name": "gitlab-for-mac",
+    "full_name": "minhpham2309-micheal/gitlab-for-mac",
+    "owner": {
+      "login": "minhpham2309-micheal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/175072513?v=4"
+    },
+    "description": "Native macOS GitLab client built with GPUI",
+    "topics": [
+      "desktop-app",
+      "devtools",
+      "gitlab",
+      "gpui",
+      "macos",
+      "open-source",
+      "rust"
+    ],
+    "html_url": "https://github.com/minhpham2309-micheal/gitlab-for-mac",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 7,
+    "created_at": "2026-11-26T08:14:00Z",
+    "updated_at": "2026-11-27T10:17:43Z",
+    "pushed_at": "2026-12-01T09:13:01Z"
+  },
+  {
+    "id": 1477085312,
+    "name": "yolont",
+    "full_name": "srcgrp/yolont",
+    "owner": {
+      "login": "srcgrp",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16266551?v=4"
+    },
+    "description": "LLM pull request reviewer for GitHub and GitLab: your team's conventions, risky code zones, a 0-100 score, memory that learns from your corrections.",
+    "topics": [
+      "ai-code-review",
+      "cli",
+      "code-review",
+      "developer-tools",
+      "github-actions",
+      "gitlab",
+      "gitlab-ci",
+      "llm",
+      "merge-request",
+      "pull-request"
+    ],
+    "html_url": "https://github.com/srcgrp/yolont",
+    "stargazers_count": 2,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T21:40:22Z",
+    "updated_at": "2026-11-30T20:33:12Z",
+    "pushed_at": "2026-12-01T19:05:31Z"
+  },
+  {
+    "id": 1478070209,
+    "name": "mergewise",
+    "full_name": "sajjadRabiee/mergewise",
+    "owner": {
+      "login": "sajjadRabiee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71874588?v=4"
+    },
+    "description": "Automatic, learning code review for GitLab merge requests and GitHub pull requests, powered by Claude Code",
+    "topics": [
+      "ai-code-review",
+      "claude-code",
+      "code-review",
+      "developer-tools",
+      "github",
+      "gitlab",
+      "merge-requests",
+      "pull-requests",
+      "python"
+    ],
+    "html_url": "https://github.com/sajjadRabiee/mergewise",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T15:46:01Z",
+    "updated_at": "2026-12-01T17:10:38Z",
+    "pushed_at": "2026-12-01T09:34:16Z"
+  },
+  {
+    "id": 1474618877,
+    "name": "backup-manager",
+    "full_name": "garretpatten/backup-manager",
+    "owner": {
+      "login": "garretpatten",
+      "avatar_url": "https://avatars.githubusercontent.com/u/30151334?v=4"
+    },
+    "description": "TypeScript backup tooling: GitHub repository archives, GitLab mirrors, Notion and Obsidian exports, browser bookmarks, and Google service exports, run individually or through one orchestrator.",
+    "topics": [
+      "automation",
+      "backup",
+      "gitlab",
+      "google-calendar",
+      "google-contacts",
+      "google-takeout",
+      "google-tasks",
+      "linux",
+      "macos",
+      "nodejs",
+      "notion",
+      "obsidian",
+      "typescript"
+    ],
+    "html_url": "https://github.com/garretpatten/backup-manager",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 4,
+    "created_at": "2026-11-27T15:46:24Z",
+    "updated_at": "2026-11-30T15:55:34Z",
+    "pushed_at": "2026-12-02T00:30:59Z"
+  },
+  {
+    "id": 1478070425,
+    "name": "mergewise-dashboard",
+    "full_name": "sajjadRabiee/mergewise-dashboard",
+    "owner": {
+      "login": "sajjadRabiee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71874588?v=4"
+    },
+    "description": "Web dashboard for mergewise",
+    "topics": [
+      "claude-code",
+      "code-review",
+      "dashboard",
+      "github",
+      "gitlab",
+      "react",
+      "typescript"
+    ],
+    "html_url": "https://github.com/sajjadRabiee/mergewise-dashboard",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T15:46:12Z",
+    "updated_at": "2026-12-01T17:10:44Z",
+    "pushed_at": "2026-12-01T08:49:35Z"
+  },
+  {
+    "id": 1478927085,
+    "name": "devard",
+    "full_name": "devard-asoc/devard",
+    "owner": {
+      "login": "devard-asoc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/363372728?v=4"
+    },
+    "description": "Application security orchestration: SAST, SCA, Secrets, DAST and GitLab CI/CD",
+    "topics": [
+      "appsec",
+      "dast",
+      "devsecops",
+      "gitlab",
+      "sast",
+      "sca",
+      "security"
+    ],
+    "html_url": "https://github.com/devard-asoc/devard",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T06:53:28Z",
+    "updated_at": "2026-12-01T09:55:24Z",
+    "pushed_at": "2026-12-01T17:20:58Z"
+  },
+  {
+    "id": 1474605156,
+    "name": "omnis-guardian",
+    "full_name": "benji282007/omnis-guardian",
+    "owner": {
+      "login": "benji282007",
+      "avatar_url": "https://avatars.githubusercontent.com/u/261391279?v=4"
+    },
+    "description": "Omnis Guardian: assisted release guardian for GitLab (GitLab Transcend hackathon entry)",
+    "topics": [
+      "ai-agents",
+      "devsecops",
+      "gitlab",
+      "hackathon",
+      "release-management"
+    ],
+    "html_url": "https://github.com/benji282007/omnis-guardian",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-27T15:33:25Z",
+    "updated_at": "2026-11-27T16:01:01Z",
+    "pushed_at": "2026-11-27T15:36:17Z"
+  },
+  {
+    "id": 1478487401,
+    "name": "gitlab-backup-explorer",
+    "full_name": "russlank/gitlab-backup-explorer",
+    "owner": {
+      "login": "russlank",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4741428?v=4"
+    },
+    "description": "A standalone Go CLI for exploring GitLab backup archives, resolving project names, verifying repository integrity and selectively recovering Git repositories without a running GitLab instance.",
+    "topics": [
+      "backup",
+      "backup-restore",
+      "backup-verification",
+      "cli",
+      "cli-tool",
+      "cross-platform",
+      "data-recovery",
+      "devops",
+      "disaster-recovery",
+      "git",
+      "git-bundle",
+      "gitlab",
+      "gitlab-backup",
+      "go",
+      "golang",
+      "migration",
+      "offline",
+      "repository-recovery",
+      "self-hosted",
+      "tar"
+    ],
+    "html_url": "https://github.com/russlank/gitlab-backup-explorer",
+    "stargazers_count": 0,
+    "language": "Go",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T21:50:02Z",
+    "updated_at": "2026-11-30T22:24:41Z",
+    "pushed_at": "2026-11-30T23:09:49Z"
+  },
+  {
+    "id": 1471775051,
+    "name": "basement-autopilot",
+    "full_name": "mayorXBT/basement-autopilot",
+    "owner": {
+      "login": "mayorXBT",
+      "avatar_url": "https://avatars.githubusercontent.com/u/166148559?v=4"
+    },
+    "description": "GitLab AI Hackathon (Life After Code) entry: a supervised, agent-assisted software lifecycle around the Basement speaking app. CI runs on GitLab. 9/9 stages evidenced; Duo/AI Catalog execution pending.",
+    "topics": [
+      "ai-agents",
+      "ci-cd",
+      "devops",
+      "express",
+      "gitlab",
+      "gitlab-ci",
+      "hackathon",
+      "nodejs",
+      "privacy",
+      "software-lifecycle"
+    ],
+    "html_url": "https://github.com/mayorXBT/basement-autopilot",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-25T12:51:41Z",
+    "updated_at": "2026-11-25T12:54:20Z",
+    "pushed_at": "2026-11-25T12:54:18Z"
+  },
+  {
+    "id": 1477726611,
+    "name": "snacks-gitlab.nvim",
+    "full_name": "bassepeder/snacks-gitlab.nvim",
+    "owner": {
+      "login": "bassepeder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58905488?v=4"
+    },
+    "description": "GitLab merge requests and issues in Neovim: Snacks pickers, MR diff review with inline comments and suggestions, threads, approve and merge. Powered by glab.",
+    "topics": [
+      "code-review",
+      "gitlab",
+      "glab",
+      "lazyvim",
+      "lua",
+      "merge-requests",
+      "neovim",
+      "neovim-plugin",
+      "nvim",
+      "snacks-nvim"
+    ],
+    "html_url": "https://github.com/bassepeder/snacks-gitlab.nvim",
+    "stargazers_count": 0,
+    "language": "Lua",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T10:55:06Z",
+    "updated_at": "2026-11-30T10:55:22Z",
+    "pushed_at": "2026-11-30T10:55:18Z"
+  },
+  {
+    "id": 1476233881,
+    "name": "delivery-engineer-ai",
+    "full_name": "ahmedbadawy4/delivery-engineer-ai",
+    "owner": {
+      "login": "ahmedbadawy4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18551056?v=4"
+    },
+    "description": "An AI delivery engineer: from a chat message to a deployed change, with people at the decisions. Slack, Jira, GitLab, pipeline. An idea with a working skeleton.",
+    "topics": [
+      "chatops",
+      "ci-cd",
+      "gitlab",
+      "jira",
+      "llm",
+      "platform-engineering",
+      "slack"
+    ],
+    "html_url": "https://github.com/ahmedbadawy4/delivery-engineer-ai",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-11-29T03:50:59Z",
+    "updated_at": "2026-11-29T21:21:19Z",
+    "pushed_at": "2026-11-30T00:31:07Z"
+  },
+  {
+    "id": 1473097253,
+    "name": "CVE-2026-105777",
+    "full_name": "googlesky/CVE-2026-105777",
+    "owner": {
+      "login": "googlesky",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4094347?v=4"
+    },
+    "description": "GitLab CE/EE: internal response headers expose sensitive server credentials to unauthenticated users. Fixed in 19.3.6 / 19.4.3 / 19.5.1. Differential: credential exposed on vuln, stripped on fixed",
+    "topics": [
+      "credential-exposure",
+      "cve-2026-105777",
+      "cwe-200",
+      "gitlab",
+      "poc",
+      "proof-of-concept",
+      "python",
+      "response-headers",
+      "security-research",
+      "vulnerability-research"
+    ],
+    "html_url": "https://github.com/googlesky/CVE-2026-105777",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-26T11:56:03Z",
+    "updated_at": "2026-11-26T12:12:27Z",
+    "pushed_at": "2026-11-26T12:12:25Z"
+  },
+  {
+    "id": 1475339451,
+    "name": "work1c-product",
+    "full_name": "OlegVAkulov/work1c-product",
+    "owner": {
+      "login": "OlegVAkulov",
+      "avatar_url": "https://avatars.githubusercontent.com/u/92242605?v=4"
+    },
+    "description": "AI-native development platform for 1C teams. MCP, AI agents, GitLab, shared engineering knowledge, quality gates and software delivery.",
+    "topics": [
+      "1c",
+      "1c-enterprise",
+      "ai-agents",
+      "ai-engineering",
+      "bsl",
+      "code-quality",
+      "developer-platform",
+      "devsecops",
+      "enterprise-automation",
+      "gitlab",
+      "llm",
+      "mcp",
+      "platform-engineering"
+    ],
+    "html_url": "https://github.com/OlegVAkulov/work1c-product",
+    "stargazers_count": 0,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-28T07:52:37Z",
+    "updated_at": "2026-11-28T08:05:33Z",
+    "pushed_at": "2026-11-30T07:51:56Z"
+  },
+  {
+    "id": 1476929452,
+    "name": "go-config-reader",
+    "full_name": "hamidabdul1994/go-config-reader",
+    "owner": {
+      "login": "hamidabdul1994",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11094540?v=4"
+    },
+    "description": "Config Reader using .env,Config file, Flag. It is useful for CLI , CICD pipeline and sdk",
+    "topics": [
+      "cicd",
+      "cicd-feature",
+      "cicd-pipeline",
+      "cli",
+      "config",
+      "configs",
+      "configuration",
+      "gitlab",
+      "gitlab-ci"
+    ],
+    "html_url": "https://github.com/hamidabdul1994/go-config-reader",
+    "stargazers_count": 0,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T18:21:58Z",
+    "updated_at": "2026-11-30T07:47:03Z",
+    "pushed_at": "2026-11-29T18:40:22Z"
+  },
+  {
+    "id": 1472192580,
+    "name": "gitlab-achievements-pack",
+    "full_name": "llgasparino/gitlab-achievements-pack",
+    "owner": {
+      "login": "llgasparino",
+      "avatar_url": "https://avatars.githubusercontent.com/u/151036621?v=4"
+    },
+    "description": "🦊 A ready-to-use collection of 26 lighthearted, <200KB WebP badges and GraphQL automation tips to gamify GitLab (including Free Self-Managed).",
+    "topics": [
+      "achievements",
+      "badges",
+      "gitlab"
+    ],
+    "html_url": "https://github.com/llgasparino/gitlab-achievements-pack",
+    "stargazers_count": 0,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-11-25T18:31:37Z",
+    "updated_at": "2026-11-25T18:50:02Z",
+    "pushed_at": "2026-11-26T15:23:54Z"
+  },
+  {
+    "id": 1473912573,
+    "name": "fleet-ops",
+    "full_name": "zaccesss/fleet-ops",
+    "owner": {
+      "login": "zaccesss",
+      "avatar_url": "https://avatars.githubusercontent.com/u/190771985?v=4"
+    },
+    "description": "Automation for a fleet of GitHub repositories: a UK-time scheduler, repo governance, GitLab mirroring and metadata backup on Cloudflare Workers",
+    "topics": [
+      "automation",
+      "chatops",
+      "cloudflare-workers",
+      "devops",
+      "github-app",
+      "gitlab",
+      "gitops",
+      "python",
+      "typescript"
+    ],
+    "html_url": "https://github.com/zaccesss/fleet-ops",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-27T03:00:51Z",
+    "updated_at": "2026-11-27T04:07:58Z",
+    "pushed_at": "2026-11-27T06:36:29Z"
+  },
+  {
+    "id": 1478070615,
+    "name": "mergewise-herdr",
+    "full_name": "sajjadRabiee/mergewise-herdr",
+    "owner": {
+      "login": "sajjadRabiee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71874588?v=4"
+    },
+    "description": "Herdr desktop app mod for mergewise",
+    "topics": [
+      "claude-code",
+      "code-review",
+      "github",
+      "gitlab",
+      "herdr",
+      "herdr-mod"
+    ],
+    "html_url": "https://github.com/sajjadRabiee/mergewise-herdr",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T15:46:21Z",
+    "updated_at": "2026-12-01T09:03:04Z",
+    "pushed_at": "2026-12-01T09:02:48Z"
+  },
+  {
+    "id": 1472887575,
+    "name": "CVE-2026-17194",
+    "full_name": "googlesky/CVE-2026-17194",
+    "owner": {
+      "login": "googlesky",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4094347?v=4"
+    },
+    "description": "GitLab CE/EE 16.7-19.6.1: a weak hash in merge request approval change detection lets a developer merge into protected branches without approval resets. Fixed in 19.4.11 / 19.5.9 / 19.6.2 with SHA-256. Differential: colliding merge on vuln, detected on fixed",
+    "topics": [
+      "approval-bypass",
+      "cve-2026-17194",
+      "cwe-328",
+      "gitlab",
+      "merge-request",
+      "poc",
+      "proof-of-concept",
+      "python",
+      "security-research",
+      "vulnerability-research",
+      "weak-hash"
+    ],
+    "html_url": "https://github.com/googlesky/CVE-2026-17194",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-26T08:38:32Z",
+    "updated_at": "2026-11-26T08:38:45Z",
+    "pushed_at": "2026-11-26T08:38:40Z"
+  }
+]
