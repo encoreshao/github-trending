@@ -1,0 +1,582 @@
+[
+  {
+    "id": 1481731731,
+    "name": "lakeserve",
+    "full_name": "contrastdata/lakeserve",
+    "owner": {
+      "login": "contrastdata",
+      "avatar_url": "https://avatars.githubusercontent.com/u/291897001?v=4"
+    },
+    "description": "Lakeserve: Ultrafast, realtime database on Iceberg, Spark Connect compatible.",
+    "topics": [
+      "apache-iceberg",
+      "database",
+      "datafusion",
+      "iceberg",
+      "lakehouse",
+      "rust",
+      "spark-connect",
+      "sql"
+    ],
+    "html_url": "https://github.com/contrastdata/lakeserve",
+    "stargazers_count": 49,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 4,
+    "created_at": "2026-12-03T06:19:36Z",
+    "updated_at": "2026-12-04T01:52:39Z",
+    "pushed_at": "2026-12-04T01:44:06Z"
+  },
+  {
+    "id": 1479494180,
+    "name": "Schemagate",
+    "full_name": "Spemakqy10k/Schemagate",
+    "owner": {
+      "login": "Spemakqy10k",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9411556?v=4"
+    },
+    "description": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
+    "topics": [
+      "database",
+      "llm",
+      "mcp",
+      "security",
+      "text-to-sql"
+    ],
+    "html_url": "https://github.com/Spemakqy10k/Schemagate",
+    "stargazers_count": 38,
+    "language": "Python",
+    "forks_count": 12,
+    "open_issues_count": 3,
+    "created_at": "2026-12-01T15:20:22Z",
+    "updated_at": "2026-12-01T21:35:57Z",
+    "pushed_at": "2026-12-01T16:04:01Z"
+  },
+  {
+    "id": 1478817707,
+    "name": "MuseAi-Group-Relay",
+    "full_name": "MuseAiBot/MuseAi-Group-Relay",
+    "owner": {
+      "login": "MuseAiBot",
+      "avatar_url": "https://avatars.githubusercontent.com/u/247653357?v=4"
+    },
+    "description": "Relay Room — a Cloudflare Worker + D1 shared, moderated chat room with channels, threads, attachments, and push.",
+    "topics": [
+      "chat",
+      "cloudflare",
+      "cloudflare-workers",
+      "d1",
+      "database",
+      "muse-ai",
+      "museai",
+      "museaiagent",
+      "museaiagentic",
+      "museaiagents",
+      "museaibymeta",
+      "museaichat",
+      "museaicodes",
+      "museaimeta",
+      "museaimodel",
+      "museair",
+      "museaiusa",
+      "realtime",
+      "relay",
+      "web"
+    ],
+    "html_url": "https://github.com/MuseAiBot/MuseAi-Group-Relay",
+    "stargazers_count": 20,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T04:51:49Z",
+    "updated_at": "2026-12-02T14:40:49Z",
+    "pushed_at": "2026-12-02T01:24:25Z"
+  },
+  {
+    "id": 1478886210,
+    "name": "TinyDB",
+    "full_name": "DakshSingh-GitHub/TinyDB",
+    "owner": {
+      "login": "DakshSingh-GitHub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89600673?v=4"
+    },
+    "description": "TinyDB is a zero-dependency C++23 embedded ACID relational database engine built from scratch. It features 4KB slotted pages with forwarding pointers, an RAII page-latched buffer pool, CRC32 WAL with ARIES-style crash recovery, disk-backed B+ Tree indexes, a Volcano SQL engine, and an interactive CLI.",
+    "topics": [
+      "cpp23",
+      "database",
+      "system-design"
+    ],
+    "html_url": "https://github.com/DakshSingh-GitHub/TinyDB",
+    "stargazers_count": 6,
+    "language": "C++",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T06:11:02Z",
+    "updated_at": "2026-12-03T17:51:48Z",
+    "pushed_at": "2026-12-02T14:02:12Z"
+  },
+  {
+    "id": 1481026759,
+    "name": "database-deslop",
+    "full_name": "reylosql/database-deslop",
+    "owner": {
+      "login": "reylosql",
+      "avatar_url": "https://avatars.githubusercontent.com/u/341121079?v=4"
+    },
+    "description": "Agent skill for auditing and designing SQL schemas, migrations, queries, and TypeScript ORM/driver layers across Postgres, MySQL, and SQLite.",
+    "topics": [
+      "agent-skills",
+      "database",
+      "mysql",
+      "orm",
+      "postgresql",
+      "sql",
+      "sqlite",
+      "typescript"
+    ],
+    "html_url": "https://github.com/reylosql/database-deslop",
+    "stargazers_count": 5,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T16:52:00Z",
+    "updated_at": "2026-12-03T18:06:35Z",
+    "pushed_at": "2026-12-02T18:06:02Z"
+  },
+  {
+    "id": 1478979506,
+    "name": "medicore-api",
+    "full_name": "umar-sayyed/medicore-api",
+    "owner": {
+      "login": "umar-sayyed",
+      "avatar_url": "https://avatars.githubusercontent.com/u/246535580?v=4"
+    },
+    "description": "A RESTful Patient Management API built with FastAPI, SQLAlchemy, Pydantic and SQLite, featuring CRUD operations, data validation and structured API responses.",
+    "topics": [
+      "api-design",
+      "api-development",
+      "backend-development",
+      "crud",
+      "database",
+      "fastapi",
+      "healthcare",
+      "openapi",
+      "pydantic",
+      "python",
+      "rest-api",
+      "sqlalchemy",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/umar-sayyed/medicore-api",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T07:46:14Z",
+    "updated_at": "2026-12-02T04:29:31Z",
+    "pushed_at": "2026-12-02T06:24:38Z"
+  },
+  {
+    "id": 1480592433,
+    "name": "kaleidb",
+    "full_name": "sudiptacmd/kaleidb",
+    "owner": {
+      "login": "sudiptacmd",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56980003?v=4"
+    },
+    "description": "Fast, lightweight, open-source database viewer for SQL, NoSQL, Redis and vector databases, with a built-in MCP server for AI agents.",
+    "topics": [
+      "database",
+      "database-viewer",
+      "mcp",
+      "mongodb",
+      "mysql",
+      "postgresql",
+      "redis",
+      "rust",
+      "sql",
+      "sqlite",
+      "svelte",
+      "tauri",
+      "vector-database"
+    ],
+    "html_url": "https://github.com/sudiptacmd/kaleidb",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T10:46:15Z",
+    "updated_at": "2026-12-02T19:57:38Z",
+    "pushed_at": "2026-12-02T16:24:26Z"
+  },
+  {
+    "id": 1481669065,
+    "name": "cscart-autobackup",
+    "full_name": "webgraphiq/cscart-autobackup",
+    "owner": {
+      "login": "webgraphiq",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23551489?v=4"
+    },
+    "description": "Scheduled database backup, optimize, and optional pCloud upload for CS-Cart and Multi-Vendor. Official WebGraphiq listing for Autobackup. This repository does not contain the add-on code.",
+    "topics": [
+      "backup",
+      "cs-cart",
+      "cscart-addon",
+      "cscart-extension",
+      "database",
+      "e-commerce",
+      "multi-vendor",
+      "pcloud"
+    ],
+    "html_url": "https://github.com/webgraphiq/cscart-autobackup",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T05:03:22Z",
+    "updated_at": "2026-12-03T05:05:17Z",
+    "pushed_at": "2026-12-03T05:03:29Z"
+  },
+  {
+    "id": 1474328049,
+    "name": "basecraft",
+    "full_name": "ripleyXLR8/basecraft",
+    "owner": {
+      "login": "ripleyXLR8",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4702185?v=4"
+    },
+    "description": "BaseCraft: an open-source desktop database in pure Rust that opens and saves FileMaker .fmp12 files. Not affiliated with Claris.",
+    "topics": [
+      "ai-agents",
+      "cli",
+      "database",
+      "desktop-database",
+      "egui",
+      "file-format",
+      "filemaker",
+      "fmp12",
+      "gui",
+      "interoperability",
+      "low-code",
+      "mcp",
+      "mcp-server",
+      "no-code",
+      "open-source",
+      "reverse-engineering",
+      "rust",
+      "wasm",
+      "webassembly"
+    ],
+    "html_url": "https://github.com/ripleyXLR8/basecraft",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-27T11:07:31Z",
+    "updated_at": "2026-12-02T21:52:31Z",
+    "pushed_at": "2026-12-03T18:30:38Z"
+  },
+  {
+    "id": 1476152644,
+    "name": "thermodb",
+    "full_name": "Knexyce-Co/thermodb",
+    "owner": {
+      "login": "Knexyce-Co",
+      "avatar_url": "https://avatars.githubusercontent.com/u/249642693?v=4"
+    },
+    "description": "Open the thermos.",
+    "topics": [
+      "database",
+      "knexyce",
+      "secure"
+    ],
+    "html_url": "https://github.com/Knexyce-Co/thermodb",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T01:27:42Z",
+    "updated_at": "2026-11-29T14:02:59Z",
+    "pushed_at": "2026-11-29T01:32:22Z"
+  },
+  {
+    "id": 1482122064,
+    "name": "cretula",
+    "full_name": "cretula/cretula",
+    "owner": {
+      "login": "cretula",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362214365?v=4"
+    },
+    "description": "Dependency-free Rust storage engine: content-addressed store, Prolly trees, verifiable frozen packs. Standard library only. AGPL-3.0 or commercial license.",
+    "topics": [
+      "content-addressable",
+      "database",
+      "embedded-database",
+      "merkle-tree",
+      "prolly-tree",
+      "rust",
+      "storage-engine"
+    ],
+    "html_url": "https://github.com/cretula/cretula",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T12:40:42Z",
+    "updated_at": "2026-12-03T23:01:04Z",
+    "pushed_at": "2026-12-04T01:49:50Z"
+  },
+  {
+    "id": 1481233576,
+    "name": "laravel-rust-teams",
+    "full_name": "jeffersongoncalves/laravel-rust-teams",
+    "owner": {
+      "login": "jeffersongoncalves",
+      "avatar_url": "https://avatars.githubusercontent.com/u/411493?v=4"
+    },
+    "description": "Teams for Laravel for Rust: personal teams, memberships, invitations and a current team per user",
+    "topics": [
+      "database",
+      "laravel",
+      "laravel-rust",
+      "multi-tenancy",
+      "rust",
+      "saas",
+      "teams"
+    ],
+    "html_url": "https://github.com/jeffersongoncalves/laravel-rust-teams",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T19:58:11Z",
+    "updated_at": "2026-12-02T20:42:03Z",
+    "pushed_at": "2026-12-03T03:53:40Z"
+  },
+  {
+    "id": 1481260666,
+    "name": "VeloKV",
+    "full_name": "Software-Cookie/VeloKV",
+    "owner": {
+      "login": "Software-Cookie",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108282915?v=4"
+    },
+    "description": "Distributed, strongly consistent key-value database from scratch in Java 21: LSM-tree, Raft consensus, sharding, linearizability checker.",
+    "topics": [
+      "consensus",
+      "consistent-hashing",
+      "database",
+      "distributed-systems",
+      "grpc",
+      "java",
+      "key-value-store",
+      "lsm-tree",
+      "raft"
+    ],
+    "html_url": "https://github.com/Software-Cookie/VeloKV",
+    "stargazers_count": 1,
+    "language": "Java",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T20:24:58Z",
+    "updated_at": "2026-12-02T21:06:05Z",
+    "pushed_at": "2026-12-02T21:02:08Z"
+  },
+  {
+    "id": 1476476760,
+    "name": "dripgrep-vscode-db",
+    "full_name": "jonasfoe/dripgrep-vscode-db",
+    "owner": {
+      "login": "jonasfoe",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9588?v=4"
+    },
+    "description": "Secure MySQL & PostgreSQL connection manager powering live database search in DripGrep and SQL browsing/joins in DripView",
+    "topics": [
+      "database",
+      "dripgrep",
+      "dripview",
+      "duckdb",
+      "mysql",
+      "postgresql",
+      "vscode-extension"
+    ],
+    "html_url": "https://github.com/jonasfoe/dripgrep-vscode-db",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-11-29T09:57:35Z",
+    "updated_at": "2026-12-01T11:04:15Z",
+    "pushed_at": "2026-12-04T00:18:35Z"
+  },
+  {
+    "id": 1481751611,
+    "name": "ZynSchema",
+    "full_name": "praneethilluru/ZynSchema",
+    "owner": {
+      "login": "praneethilluru",
+      "avatar_url": "https://avatars.githubusercontent.com/u/125046967?v=4"
+    },
+    "description": "Client-side visual database ER diagramming and multi-dialect SQL DDL studio",
+    "topics": [
+      "client-side",
+      "database",
+      "database-design",
+      "database-schema",
+      "sql",
+      "sqlite",
+      "sqlite-database",
+      "sqlite3"
+    ],
+    "html_url": "https://github.com/praneethilluru/ZynSchema",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T06:42:02Z",
+    "updated_at": "2026-12-03T12:00:17Z",
+    "pushed_at": "2026-12-03T07:06:59Z"
+  },
+  {
+    "id": 1475464773,
+    "name": "sentidb",
+    "full_name": "Gavin-aa/sentidb",
+    "owner": {
+      "login": "Gavin-aa",
+      "avatar_url": "https://avatars.githubusercontent.com/u/278040364?v=4"
+    },
+    "description": "社交平台研究数据库：行 / 图 / 向量三份投影共享同一提交点的样本库（纯 Python + numpy）",
+    "topics": [
+      "database",
+      "graph-database",
+      "python",
+      "research-data",
+      "vector-search"
+    ],
+    "html_url": "https://github.com/Gavin-aa/sentidb",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-28T10:36:09Z",
+    "updated_at": "2026-11-29T05:44:12Z",
+    "pushed_at": "2026-11-29T06:25:21Z"
+  },
+  {
+    "id": 1482166148,
+    "name": "Community-Discussion-Forum-with-Real-Time-Chat",
+    "full_name": "erchandkujra-ai/Community-Discussion-Forum-with-Real-Time-Chat",
+    "owner": {
+      "login": "erchandkujra-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/340251119?v=4"
+    },
+    "description": "Community Discussion Forum with Real-Time Chat is a full-stack web application designed to help users connect, communicate, share ideas, and participate in online communities.",
+    "topics": [
+      "backend",
+      "database",
+      "docker",
+      "frontend",
+      "nestjs",
+      "nextjs",
+      "nodejs",
+      "orm",
+      "postgresql",
+      "priism",
+      "real-time-chat",
+      "rectjs",
+      "redis",
+      "socket-io",
+      "tailwindcss"
+    ],
+    "html_url": "https://github.com/erchandkujra-ai/Community-Discussion-Forum-with-Real-Time-Chat",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T13:19:29Z",
+    "updated_at": "2026-12-03T15:14:04Z",
+    "pushed_at": "2026-12-03T13:21:59Z"
+  },
+  {
+    "id": 1482066018,
+    "name": "ZynErdx",
+    "full_name": "praneethilluru/ZynErdx",
+    "owner": {
+      "login": "praneethilluru",
+      "avatar_url": "https://avatars.githubusercontent.com/u/125046967?v=4"
+    },
+    "description": "Collaborative database reverse-engineering, Smart Query ER visualizer, and real-time team schema studio",
+    "topics": [
+      "database",
+      "database-design",
+      "database-management",
+      "database-migrations",
+      "database-schema",
+      "schema",
+      "visualizer"
+    ],
+    "html_url": "https://github.com/praneethilluru/ZynErdx",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T11:48:54Z",
+    "updated_at": "2026-12-03T11:59:17Z",
+    "pushed_at": "2026-12-03T11:51:38Z"
+  },
+  {
+    "id": 1479692995,
+    "name": "ambitdb",
+    "full_name": "ambitdb/ambitdb",
+    "owner": {
+      "login": "ambitdb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/363651418?v=4"
+    },
+    "description": "Who can reach what: today, or on any day in the past. A small, fast access graph database.",
+    "topics": [
+      "access-control",
+      "authorization",
+      "database",
+      "graph-database",
+      "iam",
+      "rust",
+      "time-travel"
+    ],
+    "html_url": "https://github.com/ambitdb/ambitdb",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 2,
+    "created_at": "2026-12-01T18:04:41Z",
+    "updated_at": "2026-12-02T09:07:13Z",
+    "pushed_at": "2026-12-03T15:33:38Z"
+  },
+  {
+    "id": 1473842818,
+    "name": "oracle-core-banking",
+    "full_name": "BerkanAtik/oracle-core-banking",
+    "owner": {
+      "login": "BerkanAtik",
+      "avatar_url": "https://avatars.githubusercontent.com/u/187545519?v=4"
+    },
+    "description": "Oracle üzerinde çift taraflı kayıtlı mini çekirdek bankacılık veritabanı: eşzamanlı havale, gün sonu ve faiz işleri, AML, satır güvenliği ve maskeleme, RMAN yedek ve geri dönüş, demo internet şubesi.",
+    "topics": [
+      "banking",
+      "database",
+      "double-entry",
+      "flask",
+      "oracle",
+      "plsql",
+      "rman",
+      "sql"
+    ],
+    "html_url": "https://github.com/BerkanAtik/oracle-core-banking",
+    "stargazers_count": 1,
+    "language": "PLSQL",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-27T01:22:13Z",
+    "updated_at": "2026-11-29T15:30:20Z",
+    "pushed_at": "2026-11-29T15:26:29Z"
+  }
+]
