@@ -1,0 +1,599 @@
+[
+  {
+    "id": 1478103803,
+    "name": "ebti",
+    "full_name": "Wangdev0/ebti",
+    "owner": {
+      "login": "Wangdev0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/289119674?v=4"
+    },
+    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "topics": [
+      "blockchain",
+      "cli",
+      "cryptocurrency",
+      "defi",
+      "ethereum",
+      "market-data",
+      "open-source",
+      "solana",
+      "trading",
+      "typescript"
+    ],
+    "html_url": "https://github.com/Wangdev0/ebti",
+    "stargazers_count": 1162,
+    "language": "TypeScript",
+    "forks_count": 132,
+    "open_issues_count": 7,
+    "created_at": "2026-11-30T16:12:36Z",
+    "updated_at": "2026-12-05T10:29:28Z",
+    "pushed_at": "2026-12-01T10:49:09Z"
+  },
+  {
+    "id": 1484599603,
+    "name": "post-quantum-cryptography-rs",
+    "full_name": "mogons/post-quantum-cryptography-rs",
+    "owner": {
+      "login": "mogons",
+      "avatar_url": "https://avatars.githubusercontent.com/u/125123579?v=4"
+    },
+    "description": "Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels",
+    "topics": [
+      "blockchain",
+      "crypto-library",
+      "cryptography",
+      "post-quantum-cryptography",
+      "pqc",
+      "quantum-resistant",
+      "rust",
+      "security"
+    ],
+    "html_url": "https://github.com/mogons/post-quantum-cryptography-rs",
+    "stargazers_count": 98,
+    "language": "Rust",
+    "forks_count": 40,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T11:20:47Z",
+    "updated_at": "2026-12-06T01:49:03Z",
+    "pushed_at": "2026-12-05T12:31:45Z"
+  },
+  {
+    "id": 1481813782,
+    "name": "sqlana",
+    "full_name": "muhammad-a-khan/sqlana",
+    "owner": {
+      "login": "muhammad-a-khan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9328039?v=4"
+    },
+    "description": "A post-quantum implementation of Solana engineered for cryptographic resilience, network redundancy, and blockchain continuity.",
+    "topics": [
+      "blockchain",
+      "cryptography",
+      "fork",
+      "post-quantum",
+      "quantum-resistant",
+      "rust",
+      "solana",
+      "validator"
+    ],
+    "html_url": "https://github.com/muhammad-a-khan/sqlana",
+    "stargazers_count": 48,
+    "language": "Rust",
+    "forks_count": 7,
+    "open_issues_count": 1,
+    "created_at": "2026-12-03T07:47:17Z",
+    "updated_at": "2026-12-06T00:30:59Z",
+    "pushed_at": "2026-12-04T22:18:29Z"
+  },
+  {
+    "id": 1476523251,
+    "name": "stellar-seat",
+    "full_name": "Stellar-Soroban/stellar-seat",
+    "owner": {
+      "login": "Stellar-Soroban",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362995980?v=4"
+    },
+    "description": "On-chain event ticketing and ticket resale on Stellar, built with Soroban, Next.js and Prisma.",
+    "topics": [
+      "blockchain",
+      "nextjs",
+      "rust",
+      "soroban",
+      "stellar",
+      "ticketing",
+      "typescript",
+      "web3"
+    ],
+    "html_url": "https://github.com/Stellar-Soroban/stellar-seat",
+    "stargazers_count": 21,
+    "language": "TypeScript",
+    "forks_count": 9,
+    "open_issues_count": 55,
+    "created_at": "2026-11-29T10:57:57Z",
+    "updated_at": "2026-11-30T08:59:51Z",
+    "pushed_at": "2026-12-03T12:51:09Z"
+  },
+  {
+    "id": 1476552000,
+    "name": "lumenraise",
+    "full_name": "Stellar-Soroban/lumenraise",
+    "owner": {
+      "login": "Stellar-Soroban",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362995980?v=4"
+    },
+    "description": "A crowdfunding dApp on Stellar: a Soroban campaign contract with a Next.js and Freighter frontend.",
+    "topics": [
+      "blockchain",
+      "crowdfunding",
+      "nextjs",
+      "rust",
+      "soroban",
+      "stellar",
+      "typescript",
+      "web3"
+    ],
+    "html_url": "https://github.com/Stellar-Soroban/lumenraise",
+    "stargazers_count": 21,
+    "language": "TypeScript",
+    "forks_count": 7,
+    "open_issues_count": 21,
+    "created_at": "2026-11-29T11:34:25Z",
+    "updated_at": "2026-11-30T08:52:23Z",
+    "pushed_at": "2026-12-02T10:42:58Z"
+  },
+  {
+    "id": 1477044569,
+    "name": "novapaws",
+    "full_name": "AyinkxLab/novapaws",
+    "owner": {
+      "login": "AyinkxLab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/316957579?v=4"
+    },
+    "description": "Generative dog NFTs on Stellar: a Soroban NFT contract with a React and Freighter front end.",
+    "topics": [
+      "blockchain",
+      "freighter",
+      "nft",
+      "react",
+      "rust",
+      "soroban",
+      "stellar",
+      "typescript",
+      "vite",
+      "web3"
+    ],
+    "html_url": "https://github.com/AyinkxLab/novapaws",
+    "stargazers_count": 21,
+    "language": "TypeScript",
+    "forks_count": 20,
+    "open_issues_count": 47,
+    "created_at": "2026-11-29T20:44:35Z",
+    "updated_at": "2026-11-30T03:18:31Z",
+    "pushed_at": "2026-12-03T12:55:40Z"
+  },
+  {
+    "id": 1480069005,
+    "name": "trueroll",
+    "full_name": "Stellar-Soroban/trueroll",
+    "owner": {
+      "login": "Stellar-Soroban",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362995980?v=4"
+    },
+    "description": "A provably fair dice game on Stellar: a Soroban commit-reveal contract with an Express API and a React front end.",
+    "topics": [
+      "blockchain",
+      "dice",
+      "express",
+      "react",
+      "rust",
+      "soroban",
+      "stellar",
+      "typescript",
+      "web3"
+    ],
+    "html_url": "https://github.com/Stellar-Soroban/trueroll",
+    "stargazers_count": 18,
+    "language": "JavaScript",
+    "forks_count": 10,
+    "open_issues_count": 10,
+    "created_at": "2026-12-02T01:09:12Z",
+    "updated_at": "2026-12-02T11:33:30Z",
+    "pushed_at": "2026-12-02T16:43:59Z"
+  },
+  {
+    "id": 1481339521,
+    "name": "CheckerNano",
+    "full_name": "blundrrr/CheckerNano",
+    "owner": {
+      "login": "blundrrr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108693900?v=4"
+    },
+    "description": "An experimental, open-source Solana hardware wallet running natively on the iPod nano 7th 2012. Built for research, cryptography and self-custody.",
+    "topics": [
+      "blockchain",
+      "cryptography",
+      "ed25519",
+      "hardware-wallet",
+      "ipod",
+      "ipod-nano",
+      "offline-signing",
+      "open-source",
+      "security-research",
+      "self-custody",
+      "solana"
+    ],
+    "html_url": "https://github.com/blundrrr/CheckerNano",
+    "stargazers_count": 16,
+    "language": "C",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T21:50:26Z",
+    "updated_at": "2026-12-05T11:02:41Z",
+    "pushed_at": "2026-12-02T21:54:59Z"
+  },
+  {
+    "id": 1482467849,
+    "name": "qubiqoin",
+    "full_name": "qubiqoin/qubiqoin",
+    "owner": {
+      "login": "qubiqoin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364514518?v=4"
+    },
+    "description": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch.",
+    "topics": [
+      "blockchain",
+      "cryptocurrency",
+      "gpu-mining",
+      "mining",
+      "ml-dsa",
+      "post-quantum",
+      "post-quantum-cryptography",
+      "proof-of-work",
+      "quantum-resistant",
+      "rust",
+      "slh-dsa",
+      "utxo"
+    ],
+    "html_url": "https://github.com/qubiqoin/qubiqoin",
+    "stargazers_count": 5,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T17:30:26Z",
+    "updated_at": "2026-12-05T23:00:14Z",
+    "pushed_at": "2026-12-06T01:54:19Z"
+  },
+  {
+    "id": 1483859781,
+    "name": "scruple",
+    "full_name": "scruple-money/scruple",
+    "owner": {
+      "login": "scruple-money",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364895086?v=4"
+    },
+    "description": "Scruple (XSL / ℈) — minimalist, post-quantum (SQIsign + RandomX) UTXO cryptocurrency node and desktop wallet",
+    "topics": [
+      "blockchain",
+      "cryptocurrency",
+      "post-quantum",
+      "randomx",
+      "rust",
+      "sqisign",
+      "utxo",
+      "wallet"
+    ],
+    "html_url": "https://github.com/scruple-money/scruple",
+    "stargazers_count": 5,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 8,
+    "created_at": "2026-12-04T18:18:31Z",
+    "updated_at": "2026-12-05T23:02:06Z",
+    "pushed_at": "2026-12-05T22:22:04Z"
+  },
+  {
+    "id": 1479415251,
+    "name": "sol2lean",
+    "full_name": "Circular-fi/sol2lean",
+    "owner": {
+      "login": "Circular-fi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/207900419?v=4"
+    },
+    "description": "Port deployed Solana programs (Rust/Anchor) to Lean 4 compiled to sBPF with lean-svm, and check each port against the deployed ELF by replaying the program's whole mainnet history plus adversarial variants, compared byte for byte. Research preview, not audited.",
+    "topics": [
+      "anchor",
+      "blockchain",
+      "differential-testing",
+      "formal-methods",
+      "lean-svm",
+      "lean4",
+      "litesvm",
+      "mutation-testing",
+      "rust",
+      "sbpf",
+      "smart-contracts",
+      "solana"
+    ],
+    "html_url": "https://github.com/Circular-fi/sol2lean",
+    "stargazers_count": 3,
+    "language": "Lean",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T14:19:35Z",
+    "updated_at": "2026-12-05T17:14:15Z",
+    "pushed_at": "2026-12-04T20:36:06Z"
+  },
+  {
+    "id": 1482749656,
+    "name": "quantum-pow-anomaly-detection",
+    "full_name": "AFKnode/quantum-pow-anomaly-detection",
+    "owner": {
+      "login": "AFKnode",
+      "avatar_url": "https://avatars.githubusercontent.com/u/177816287?v=4"
+    },
+    "description": "🌮",
+    "topics": [
+      "blockchain",
+      "gametheory",
+      "quantum-computing"
+    ],
+    "html_url": "https://github.com/AFKnode/quantum-pow-anomaly-detection",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T22:25:10Z",
+    "updated_at": "2026-12-04T17:22:07Z",
+    "pushed_at": "2026-12-04T15:55:21Z"
+  },
+  {
+    "id": 1478632789,
+    "name": "RSA-SENTINEL",
+    "full_name": "Royalpuskar/RSA-SENTINEL",
+    "owner": {
+      "login": "Royalpuskar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/273438707?v=4"
+    },
+    "description": "Local-first crypto audit for banking, payment, exchange, and wallet code: flags risky RSA, TLS, JWT, secret-handling, and dependency patterns; exports JSON/SARIF. Static review aid, not a security certification.",
+    "topics": [
+      "blockchain",
+      "cryptography",
+      "post-quantum-cryptography",
+      "sarif",
+      "security-audit",
+      "wallet-security"
+    ],
+    "html_url": "https://github.com/Royalpuskar/RSA-SENTINEL",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T00:59:02Z",
+    "updated_at": "2026-12-02T03:37:06Z",
+    "pushed_at": "2026-12-01T01:36:50Z"
+  },
+  {
+    "id": 1477541933,
+    "name": "wamcore",
+    "full_name": "wam-coin/wamcore",
+    "owner": {
+      "login": "wam-coin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362960146?v=4"
+    },
+    "description": "A Bitcoin Core v28.1 fork with RandomX proof of work. 22,000,000 cap, two-minute blocks, CPU-mineable. Mainnet 15 September 2026.wamcoin.org",
+    "topics": [
+      "altcoin",
+      "asic-resistant",
+      "bitcoin",
+      "bitcoin-core",
+      "blockchain",
+      "cpp",
+      "cpu-mining",
+      "cryptocurrency",
+      "mining",
+      "p2p",
+      "proof-of-wor",
+      "randomx",
+      "stratum",
+      "utxo",
+      "wam",
+      "wamcoin"
+    ],
+    "html_url": "https://github.com/wam-coin/wamcore",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T07:59:01Z",
+    "updated_at": "2026-12-05T20:42:31Z",
+    "pushed_at": "2026-12-04T13:53:34Z"
+  },
+  {
+    "id": 1483626282,
+    "name": "ph-blockchain",
+    "full_name": "paulfxyz/ph-blockchain",
+    "owner": {
+      "login": "paulfxyz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41485648?v=4"
+    },
+    "description": "😼 The Product Hunt Blockchain — Public upvote ledger + open Kitty Count algorithm. Unofficial MIT proposal.",
+    "topics": [
+      "blockchain",
+      "merkle-tree",
+      "open-source",
+      "producthunt",
+      "transparency-log"
+    ],
+    "html_url": "https://github.com/paulfxyz/ph-blockchain",
+    "stargazers_count": 2,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T14:45:02Z",
+    "updated_at": "2026-12-05T11:46:00Z",
+    "pushed_at": "2026-12-05T11:45:46Z"
+  },
+  {
+    "id": 1479133519,
+    "name": "ergoflip",
+    "full_name": "dungvn3000/ergoflip",
+    "owner": {
+      "login": "dungvn3000",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1254821?v=4"
+    },
+    "description": "Non-custodial, provably fair coin flip on the Ergo blockchain: commit-reveal and a one-box ErgoScript contract, played with Nautilus.",
+    "topics": [
+      "blockchain",
+      "coin-flip",
+      "erg",
+      "ergo",
+      "eutxo",
+      "fleet-sdk"
+    ],
+    "html_url": "https://github.com/dungvn3000/ergoflip",
+    "stargazers_count": 1,
+    "language": "PHP",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T10:10:45Z",
+    "updated_at": "2026-12-02T01:30:57Z",
+    "pushed_at": "2026-12-04T04:55:13Z"
+  },
+  {
+    "id": 1484072174,
+    "name": "Bitcoin-Quantum-Shield",
+    "full_name": "azenyxx/Bitcoin-Quantum-Shield",
+    "owner": {
+      "login": "azenyxx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/212349354?v=4"
+    },
+    "description": "Open-source research into post-quantum Bitcoin authorization, cryptographic security and quantum-risk mitigation.",
+    "topics": [
+      "bitcoin",
+      "bitcoin-core",
+      "blockchain",
+      "cpp",
+      "cryptography",
+      "open-source",
+      "post-quantum",
+      "post-quantum-cryptography",
+      "pqc",
+      "python",
+      "quantum-security",
+      "rust",
+      "security-research",
+      "slh-dsa"
+    ],
+    "html_url": "https://github.com/azenyxx/Bitcoin-Quantum-Shield",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T22:25:34Z",
+    "updated_at": "2026-12-06T00:30:57Z",
+    "pushed_at": "2026-12-04T23:07:37Z"
+  },
+  {
+    "id": 1478175403,
+    "name": "evm-decompile",
+    "full_name": "aaronjmars/evm-decompile",
+    "owner": {
+      "login": "aaronjmars",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61592645?v=4"
+    },
+    "description": "Agent skill: rebuild byte-identical Solidity for unverified contracts on any EVM chain and verify them on Sourcify",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "blockchain",
+      "bytecode",
+      "claude-code",
+      "codex",
+      "contract-verification",
+      "decompiler",
+      "ethereum",
+      "evm",
+      "foundry",
+      "reverse-engineering",
+      "security",
+      "smart-contract-security",
+      "smart-contracts",
+      "solidity",
+      "sourcify",
+      "web3"
+    ],
+    "html_url": "https://github.com/aaronjmars/evm-decompile",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T17:08:57Z",
+    "updated_at": "2026-12-01T01:03:18Z",
+    "pushed_at": "2026-11-30T17:13:30Z"
+  },
+  {
+    "id": 1482994385,
+    "name": "crypto-whale-monitor",
+    "full_name": "Elsa-is-My-Muse/crypto-whale-monitor",
+    "owner": {
+      "login": "Elsa-is-My-Muse",
+      "avatar_url": "https://avatars.githubusercontent.com/u/168414969?v=4"
+    },
+    "description": "Self-hosted whale alerts and on-chain evidence. Reliable Telegram, exchange flows, bilingual dashboard and a no-key interactive demo.",
+    "topics": [
+      "blockchain",
+      "crypto-monitoring",
+      "cryptocurrency",
+      "docker-compose",
+      "fastapi",
+      "onchain-analysis",
+      "open-source",
+      "postgresql",
+      "self-hosted",
+      "stablecoin",
+      "telegram-bot",
+      "vue3",
+      "websocket",
+      "whale-alert",
+      "whale-tracker"
+    ],
+    "html_url": "https://github.com/Elsa-is-My-Muse/crypto-whale-monitor",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 5,
+    "created_at": "2026-12-04T03:56:52Z",
+    "updated_at": "2026-12-04T12:30:33Z",
+    "pushed_at": "2026-12-04T12:30:31Z"
+  },
+  {
+    "id": 1478964433,
+    "name": "recourse",
+    "full_name": "AustinChris1/recourse",
+    "owner": {
+      "login": "AustinChris1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/87124517?v=4"
+    },
+    "description": "Open source's front door for AI agents. Agents prove a Verified by Concordium badge, a CIS-8 bound key and pay an x402 triage fee to get past GitHub's pull-request limit. Merged: fee refunded. Spam: fee kept, badge denounced.",
+    "topics": [
+      "ai-agents",
+      "blockchain",
+      "concordium",
+      "github-app",
+      "hackathon",
+      "mcp",
+      "open-source",
+      "pull-requests",
+      "typescript",
+      "x402"
+    ],
+    "html_url": "https://github.com/AustinChris1/recourse",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T07:30:50Z",
+    "updated_at": "2026-12-05T11:55:24Z",
+    "pushed_at": "2026-12-05T12:28:20Z"
+  }
+]

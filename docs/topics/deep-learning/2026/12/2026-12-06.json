@@ -1,0 +1,586 @@
+[
+  {
+    "id": 1479105237,
+    "name": "how-to-train-your-gpt-zh",
+    "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
+    "owner": {
+      "login": "l0K1ngg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/91655766?v=4"
+    },
+    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "topics": [
+      "chinese",
+      "deep-learning",
+      "from-scratch",
+      "gpt",
+      "llm",
+      "lora",
+      "pytorch",
+      "transformer",
+      "tutorial"
+    ],
+    "html_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "stargazers_count": 437,
+    "language": "Jupyter Notebook",
+    "forks_count": 39,
+    "open_issues_count": 1,
+    "created_at": "2026-12-01T09:45:30Z",
+    "updated_at": "2026-12-06T01:50:45Z",
+    "pushed_at": "2026-12-04T08:29:01Z"
+  },
+  {
+    "id": 1478131482,
+    "name": "CleanJepa",
+    "full_name": "HappyFox001/CleanJepa",
+    "owner": {
+      "login": "HappyFox001",
+      "avatar_url": "https://avatars.githubusercontent.com/u/170191990?v=4"
+    },
+    "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+    "topics": [
+      "deep-learning",
+      "i-jepa",
+      "jepa",
+      "model-based-rl",
+      "python",
+      "pytorch",
+      "representation-learning",
+      "self-supervised-learning",
+      "v-jepa",
+      "vision-transformer",
+      "world-models"
+    ],
+    "html_url": "https://github.com/HappyFox001/CleanJepa",
+    "stargazers_count": 427,
+    "language": "Python",
+    "forks_count": 35,
+    "open_issues_count": 17,
+    "created_at": "2026-11-30T16:35:05Z",
+    "updated_at": "2026-12-06T01:54:06Z",
+    "pushed_at": "2026-12-05T16:40:12Z"
+  },
+  {
+    "id": 1476591992,
+    "name": "Revela-Studio",
+    "full_name": "Aaronstanley78/Revela-Studio",
+    "owner": {
+      "login": "Aaronstanley78",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285165741?v=4"
+    },
+    "description": "Revela Studio is an open-source, portable AI image restoration and upscaling application powered by SeedVR2. Features advanced diffusion-based enhancement, up to 8x upscaling, batch processing, built-in model management, and automatic GPU memory optimization.",
+    "topics": [
+      "cuda",
+      "deep-learning",
+      "desktop-application",
+      "gguf",
+      "image-enhancement",
+      "image-restoration",
+      "image-upscaling",
+      "portable-applications",
+      "revela-studio",
+      "seedvr",
+      "seedvr2",
+      "super-resolution"
+    ],
+    "html_url": "https://github.com/Aaronstanley78/Revela-Studio",
+    "stargazers_count": 29,
+    "language": "Python",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T12:22:12Z",
+    "updated_at": "2026-12-05T13:35:24Z",
+    "pushed_at": "2026-12-03T18:33:56Z"
+  },
+  {
+    "id": 1482551155,
+    "name": "PENNe-pytorch",
+    "full_name": "lucidrains/PENNe-pytorch",
+    "owner": {
+      "login": "lucidrains",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108653?v=4"
+    },
+    "description": "Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+    "topics": [
+      "artificial-intelligence",
+      "deep-learning",
+      "equivariant-neural-networks"
+    ],
+    "html_url": "https://github.com/lucidrains/PENNe-pytorch",
+    "stargazers_count": 12,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T18:49:22Z",
+    "updated_at": "2026-12-06T01:20:11Z",
+    "pushed_at": "2026-12-05T17:29:23Z"
+  },
+  {
+    "id": 1479401022,
+    "name": "drop-the-ffn",
+    "full_name": "jiaminres/drop-the-ffn",
+    "owner": {
+      "login": "jiaminres",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102413859?v=4"
+    },
+    "description": "A 107M TinyStories Transformer with per-token column attention in place of FFNs. Checkpoint, validation loss and perplexity vs. the official TinyStories-2Layers-33M.",
+    "topics": [
+      "channel-attention",
+      "channel-mixing",
+      "deep-learning",
+      "dynamic-weights",
+      "feed-forward-network",
+      "language-model",
+      "pytorch",
+      "rope",
+      "tinystories",
+      "transformer",
+      "triton"
+    ],
+    "html_url": "https://github.com/jiaminres/drop-the-ffn",
+    "stargazers_count": 11,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T14:08:12Z",
+    "updated_at": "2026-12-05T21:32:32Z",
+    "pushed_at": "2026-12-05T17:22:08Z"
+  },
+  {
+    "id": 1484881531,
+    "name": "mimir-visual-decoder",
+    "full_name": "Alpha9584/mimir-visual-decoder",
+    "owner": {
+      "login": "Alpha9584",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65111592?v=4"
+    },
+    "description": "Decoding seen images from 7T fMRI on one consumer GPU (98.5% single-run / 99.2% 10-run 300-way retrieval on NSD)",
+    "topics": [
+      "brain-decoding",
+      "contrastive-learning",
+      "deep-learning",
+      "fmri",
+      "neuroscience",
+      "nsd",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/Alpha9584/mimir-visual-decoder",
+    "stargazers_count": 7,
+    "language": "Jupyter Notebook",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T16:32:17Z",
+    "updated_at": "2026-12-06T00:42:38Z",
+    "pushed_at": "2026-12-05T16:37:34Z"
+  },
+  {
+    "id": 1479419066,
+    "name": "awesome-ml-roadmap",
+    "full_name": "EgeSoysal/awesome-ml-roadmap",
+    "owner": {
+      "login": "EgeSoysal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/209260333?v=4"
+    },
+    "description": "A curated, step-by-step roadmap to learn Artificial Intelligence, Machine Learning, Deep Learning, and LLMs from scratch.",
+    "topics": [
+      "artificial-intelligence",
+      "awesome-list",
+      "deep-learning",
+      "llm",
+      "machine-learning",
+      "roadmap"
+    ],
+    "html_url": "https://github.com/EgeSoysal/awesome-ml-roadmap",
+    "stargazers_count": 7,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T14:22:36Z",
+    "updated_at": "2026-12-02T10:00:51Z",
+    "pushed_at": "2026-12-01T14:43:58Z"
+  },
+  {
+    "id": 1482043410,
+    "name": "VietTrans-model",
+    "full_name": "Mphong-4210/VietTrans-model",
+    "owner": {
+      "login": "Mphong-4210",
+      "avatar_url": "https://avatars.githubusercontent.com/u/236514732?v=4"
+    },
+    "description": "A Deep Learning-based Machine Translation System for Black Tai (Tai Dam) to Vietnamese.",
+    "topics": [
+      "ai",
+      "deep-learning",
+      "low-resource-languages",
+      "translation"
+    ],
+    "html_url": "https://github.com/Mphong-4210/VietTrans-model",
+    "stargazers_count": 7,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T11:27:13Z",
+    "updated_at": "2026-12-05T04:50:13Z",
+    "pushed_at": "2026-12-03T14:12:25Z"
+  },
+  {
+    "id": 1481829572,
+    "name": "sanqixian-llm-atlas",
+    "full_name": "XingXingYuoos/sanqixian-llm-atlas",
+    "owner": {
+      "login": "XingXingYuoos",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184952999?v=4"
+    },
+    "description": "三七弦 · 大模型图鉴 — Config- & paper-verified LLM architecture atlas (154 interactive plates, 136-model VRAM/KV-Cache roofline estimator, 7 frontier labs).",
+    "topics": [
+      "ai-engineering",
+      "deep-learning",
+      "deepseek",
+      "kv-cache",
+      "llm",
+      "llm-architecture",
+      "mla",
+      "model-architecture",
+      "moe",
+      "open-source-knowledge-base",
+      "transformer",
+      "vram"
+    ],
+    "html_url": "https://github.com/XingXingYuoos/sanqixian-llm-atlas",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 4,
+    "created_at": "2026-12-03T08:03:19Z",
+    "updated_at": "2026-12-04T17:15:19Z",
+    "pushed_at": "2026-12-04T17:15:08Z"
+  },
+  {
+    "id": 1476229228,
+    "name": "melody-generator-neural-network",
+    "full_name": "smartlegionlab/melody-generator-neural-network",
+    "owner": {
+      "login": "smartlegionlab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/90581597?v=4"
+    },
+    "description": "An interactive Melody Generator - a from-scratch gated recurrent neural network (GRU 13 → 24 → 13) in pure JavaScript that learns the melody you draw on a 16 x 13 piano roll and composes improvised variations. Sound is synthesized offline in the browser with the Web Audio API - no samples, no external libraries.",
+    "topics": [
+      "deep-learning",
+      "from-scratch",
+      "javascript",
+      "machine-learning",
+      "melody-generator",
+      "music-generator",
+      "neural-network",
+      "smartlegionlab",
+      "vanilla-js"
+    ],
+    "html_url": "https://github.com/smartlegionlab/melody-generator-neural-network",
+    "stargazers_count": 4,
+    "language": "JavaScript",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T03:43:24Z",
+    "updated_at": "2026-11-30T09:57:20Z",
+    "pushed_at": "2026-11-29T04:05:13Z"
+  },
+  {
+    "id": 1476227582,
+    "name": "satellite-parking-segmentation",
+    "full_name": "ranajahanzaib/satellite-parking-segmentation",
+    "owner": {
+      "login": "ranajahanzaib",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28682772?v=4"
+    },
+    "description": "Reproducible Earth observation benchmark for parking lot segmentation featuring Next.js dashboard, FastAPI, PyTorch multispectral models, and georeferenced raster inference.",
+    "topics": [
+      "benchmark",
+      "computer-vision",
+      "deep-learning",
+      "earth-observation",
+      "geospatial",
+      "geotiff",
+      "multispectral",
+      "parkseg12k",
+      "pytorch",
+      "remote-sensing",
+      "reproducible-research",
+      "satellite-imagery",
+      "semantic-segmentation"
+    ],
+    "html_url": "https://github.com/ranajahanzaib/satellite-parking-segmentation",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T03:40:30Z",
+    "updated_at": "2026-11-29T07:19:27Z",
+    "pushed_at": "2026-11-29T06:43:27Z"
+  },
+  {
+    "id": 1479479222,
+    "name": "dex-mimic-anything",
+    "full_name": "lucidrains/dex-mimic-anything",
+    "owner": {
+      "login": "lucidrains",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108653?v=4"
+    },
+    "description": "Implementation of DexMimicAnything, Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations, out of Wuji Technologies",
+    "topics": [
+      "artficial-intelligence",
+      "deep-learning",
+      "dexterous-manipulation",
+      "mbrl",
+      "world-models"
+    ],
+    "html_url": "https://github.com/lucidrains/dex-mimic-anything",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T15:08:45Z",
+    "updated_at": "2026-12-05T14:23:07Z",
+    "pushed_at": "2026-12-02T16:58:21Z"
+  },
+  {
+    "id": 1476559258,
+    "name": "zyren-nr",
+    "full_name": "MONaser04/zyren-nr",
+    "owner": {
+      "login": "MONaser04",
+      "avatar_url": "https://avatars.githubusercontent.com/u/196979084?v=4"
+    },
+    "description": "ŽYREN NR (ZNR) — Real-Time Depth- & Geometry-Guided Neural Rendering Pipeline for DirectX 11 (TensorRT 11.5 FP16 · CUDA Graph · SVGF · Coupled Koschmieder · GTX 1650 sm_75)",
+    "topics": [
+      "computer-graphics",
+      "computer-vision",
+      "cuda",
+      "deep-learning",
+      "directx11",
+      "hlsl",
+      "neural-rendering",
+      "oklab",
+      "post-processing",
+      "pytorch",
+      "real-time-rendering",
+      "reshade",
+      "svgf",
+      "tensorrt",
+      "turing-gpu"
+    ],
+    "html_url": "https://github.com/MONaser04/zyren-nr",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T11:43:21Z",
+    "updated_at": "2026-11-30T10:38:12Z",
+    "pushed_at": "2026-11-29T21:59:08Z"
+  },
+  {
+    "id": 1477015548,
+    "name": "vimod",
+    "full_name": "luke-the-builder/vimod",
+    "owner": {
+      "login": "luke-the-builder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/359962927?v=4"
+    },
+    "description": "A minimal collection of Vision Modules",
+    "topics": [
+      "attention",
+      "computer-vision",
+      "deep-learning",
+      "image-classification",
+      "neural-networks",
+      "python",
+      "python3",
+      "transformers",
+      "vimod",
+      "vision-transformer"
+    ],
+    "html_url": "https://github.com/luke-the-builder/vimod",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T20:06:41Z",
+    "updated_at": "2026-12-05T13:49:14Z",
+    "pushed_at": "2026-12-02T17:22:20Z"
+  },
+  {
+    "id": 1484385648,
+    "name": "deep-learning-paper-writing",
+    "full_name": "fengyizhou0816/deep-learning-paper-writing",
+    "owner": {
+      "login": "fengyizhou0816",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365096322?v=4"
+    },
+    "description": "A Codex skill for writing and reviewing deep learning papers, from methods and ablations to scientific figures and submission checks.",
+    "topics": [
+      "academic-writing",
+      "codex-skill",
+      "deep-learning",
+      "scientific-writing"
+    ],
+    "html_url": "https://github.com/fengyizhou0816/deep-learning-paper-writing",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T06:41:10Z",
+    "updated_at": "2026-12-05T08:55:22Z",
+    "pushed_at": "2026-12-05T06:41:17Z"
+  },
+  {
+    "id": 1484821296,
+    "name": "stepzero",
+    "full_name": "petrenk0n/stepzero",
+    "owner": {
+      "login": "petrenk0n",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23615606?v=4"
+    },
+    "description": "StepZero - an agentic-first, visual local LLM training lab",
+    "topics": [
+      "deep-learning",
+      "llm",
+      "machine-learning",
+      "pytorch",
+      "rlvr",
+      "transformers"
+    ],
+    "html_url": "https://github.com/petrenk0n/stepzero",
+    "stargazers_count": 2,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T15:28:40Z",
+    "updated_at": "2026-12-05T17:34:46Z",
+    "pushed_at": "2026-12-05T19:14:11Z"
+  },
+  {
+    "id": 1479219641,
+    "name": "Thermal-Animal-Detector",
+    "full_name": "Y-K-SAI-SRIKAR/Thermal-Animal-Detector",
+    "owner": {
+      "login": "Y-K-SAI-SRIKAR",
+      "avatar_url": "https://avatars.githubusercontent.com/u/220674894?v=4"
+    },
+    "description": "Thermal Animal Image Classisifier with YOLO v8m.",
+    "topics": [
+      "cnns",
+      "computer-vision",
+      "dagshub",
+      "deep-learning",
+      "deep-neural-networks",
+      "dvc",
+      "fastapi",
+      "gan",
+      "opencv-python",
+      "python",
+      "pytorch",
+      "yolov8"
+    ],
+    "html_url": "https://github.com/Y-K-SAI-SRIKAR/Thermal-Animal-Detector",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T11:30:31Z",
+    "updated_at": "2026-12-03T15:55:08Z",
+    "pushed_at": "2026-12-03T10:48:17Z"
+  },
+  {
+    "id": 1482383967,
+    "name": "wiener-muon",
+    "full_name": "sarsvankelsion/wiener-muon",
+    "owner": {
+      "login": "sarsvankelsion",
+      "avatar_url": "https://avatars.githubusercontent.com/u/242940220?v=4"
+    },
+    "description": "Wiener-Muon: An SVD-Free Polar Matrix Optimizer with Adaptive Tikhonov Regularization (PyTorch + Paper, DOI: 10.5281/zenodo.24818666)",
+    "topics": [
+      "deep-learning",
+      "machine-learning",
+      "muon",
+      "newton-schulz",
+      "optimizer",
+      "pytorch",
+      "stochastic-optimization",
+      "tikhonov-regularization",
+      "wiener-muon"
+    ],
+    "html_url": "https://github.com/sarsvankelsion/wiener-muon",
+    "stargazers_count": 2,
+    "language": "TeX",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T16:17:06Z",
+    "updated_at": "2026-12-04T07:52:37Z",
+    "pushed_at": "2026-12-04T07:52:35Z"
+  },
+  {
+    "id": 1476623196,
+    "name": "polymerge",
+    "full_name": "ehristoforu/polymerge",
+    "owner": {
+      "login": "ehristoforu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/136880927?v=4"
+    },
+    "description": "Merge anything. No model classes. No waiting for support.",
+    "topics": [
+      "asr",
+      "automatic-speech-recognition",
+      "deep-learning",
+      "gguf",
+      "huggingface",
+      "llm",
+      "lora",
+      "mergekit",
+      "mixture-of-experts",
+      "model-merging",
+      "model-pruning",
+      "model-upcycling",
+      "moe",
+      "python",
+      "pytorch",
+      "quantization",
+      "safetensors",
+      "text-to-speech",
+      "transformers",
+      "tts"
+    ],
+    "html_url": "https://github.com/ehristoforu/polymerge",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T12:57:59Z",
+    "updated_at": "2026-11-29T13:24:16Z",
+    "pushed_at": "2026-11-29T13:44:16Z"
+  },
+  {
+    "id": 1476837684,
+    "name": "filter-lab",
+    "full_name": "Vineetha1602/filter-lab",
+    "owner": {
+      "login": "Vineetha1602",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51338713?v=4"
+    },
+    "description": "See what your model sees. Tune image preprocessing live in your browser, then export it to Python.",
+    "topics": [
+      "deep-learning",
+      "filter",
+      "image-processing",
+      "jpeg",
+      "machine-learning",
+      "png"
+    ],
+    "html_url": "https://github.com/Vineetha1602/filter-lab",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T16:40:45Z",
+    "updated_at": "2026-11-29T17:21:17Z",
+    "pushed_at": "2026-11-29T16:56:30Z"
+  }
+]

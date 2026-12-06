@@ -1,0 +1,595 @@
+[
+  {
+    "id": 1482827428,
+    "name": "Claude-BugHunter-Lite",
+    "full_name": "AvalancheTurkey/Claude-BugHunter-Lite",
+    "owner": {
+      "login": "AvalancheTurkey",
+      "avatar_url": "https://avatars.githubusercontent.com/u/338476163?v=4"
+    },
+    "description": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
+    "topics": [
+      "ai-security",
+      "bug-bounty",
+      "claude-code",
+      "claude-skills",
+      "fork",
+      "pentesting",
+      "red-team",
+      "security",
+      "skills"
+    ],
+    "html_url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
+    "stargazers_count": 210,
+    "language": null,
+    "forks_count": 155,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T00:15:49Z",
+    "updated_at": "2026-12-04T08:09:52Z",
+    "pushed_at": "2026-12-04T00:54:09Z"
+  },
+  {
+    "id": 1477102804,
+    "name": "Clean_your_phone",
+    "full_name": "Mingo07-dev/Clean_your_phone",
+    "owner": {
+      "login": "Mingo07-dev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/57068725?v=4"
+    },
+    "description": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
+    "topics": [
+      "adb",
+      "adware",
+      "agent-skills",
+      "android",
+      "anthropic",
+      "bloatware",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "debloat",
+      "iphone",
+      "no-root",
+      "privacy",
+      "security"
+    ],
+    "html_url": "https://github.com/Mingo07-dev/Clean_your_phone",
+    "stargazers_count": 172,
+    "language": "Shell",
+    "forks_count": 11,
+    "open_issues_count": 0,
+    "created_at": "2026-11-29T22:06:05Z",
+    "updated_at": "2026-12-04T23:50:57Z",
+    "pushed_at": "2026-12-03T20:57:19Z"
+  },
+  {
+    "id": 1475443911,
+    "name": "declaude",
+    "full_name": "tornikeo/declaude",
+    "owner": {
+      "login": "tornikeo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56438982?v=4"
+    },
+    "description": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
+    "topics": [
+      "agent-skill",
+      "ai-agents",
+      "claude",
+      "code-audit",
+      "codex",
+      "gemini",
+      "security"
+    ],
+    "html_url": "https://github.com/tornikeo/declaude",
+    "stargazers_count": 84,
+    "language": "Python",
+    "forks_count": 5,
+    "open_issues_count": 0,
+    "created_at": "2026-11-28T10:09:31Z",
+    "updated_at": "2026-12-04T18:15:16Z",
+    "pushed_at": "2026-11-28T12:37:30Z"
+  },
+  {
+    "id": 1479079290,
+    "name": "josjis",
+    "full_name": "mroyyan/josjis",
+    "owner": {
+      "login": "mroyyan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22737421?v=4"
+    },
+    "description": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+    "topics": [
+      "devops",
+      "hosting-panel",
+      "security",
+      "self-hosted",
+      "server-panel",
+      "sysadmin"
+    ],
+    "html_url": "https://github.com/mroyyan/josjis",
+    "stargazers_count": 62,
+    "language": "Go",
+    "forks_count": 6,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T09:21:31Z",
+    "updated_at": "2026-12-04T21:40:30Z",
+    "pushed_at": "2026-12-04T09:52:11Z"
+  },
+  {
+    "id": 1475704148,
+    "name": "mcp-bench",
+    "full_name": "Adjureee/mcp-bench",
+    "owner": {
+      "login": "Adjureee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/167066974?v=4"
+    },
+    "description": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
+    "topics": [
+      "benchmark",
+      "cli",
+      "mcp",
+      "model-context-protocol",
+      "security",
+      "tool-poisoning",
+      "typescript"
+    ],
+    "html_url": "https://github.com/Adjureee/mcp-bench",
+    "stargazers_count": 59,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-28T15:11:31Z",
+    "updated_at": "2026-12-04T19:20:54Z",
+    "pushed_at": "2026-11-28T15:11:38Z"
+  },
+  {
+    "id": 1479494180,
+    "name": "Schemagate",
+    "full_name": "Spemakqy10k/Schemagate",
+    "owner": {
+      "login": "Spemakqy10k",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9411556?v=4"
+    },
+    "description": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
+    "topics": [
+      "database",
+      "llm",
+      "mcp",
+      "security",
+      "text-to-sql"
+    ],
+    "html_url": "https://github.com/Spemakqy10k/Schemagate",
+    "stargazers_count": 38,
+    "language": "Python",
+    "forks_count": 12,
+    "open_issues_count": 3,
+    "created_at": "2026-12-01T15:20:22Z",
+    "updated_at": "2026-12-01T21:35:57Z",
+    "pushed_at": "2026-12-01T16:04:01Z"
+  },
+  {
+    "id": 1480953056,
+    "name": "CVE-2026-124827",
+    "full_name": "joshuavanderpoll/CVE-2026-124827",
+    "owner": {
+      "login": "joshuavanderpoll",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16516497?v=4"
+    },
+    "description": "CVE-2026-124827 (Django4Shell): Arbitrary file write to RCE via GeoDjango RasterField. PoC exploit, Nmap NSE, Nuclei template, Docker lab.",
+    "topics": [
+      "cve",
+      "cve-2026-124827",
+      "django",
+      "django4shell",
+      "exploit",
+      "file-write",
+      "geodjango",
+      "nmap-script",
+      "nuclei-template",
+      "poc",
+      "python",
+      "rce",
+      "security"
+    ],
+    "html_url": "https://github.com/joshuavanderpoll/CVE-2026-124827",
+    "stargazers_count": 32,
+    "language": "Python",
+    "forks_count": 10,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T15:52:12Z",
+    "updated_at": "2026-12-04T22:50:28Z",
+    "pushed_at": "2026-12-02T22:47:00Z"
+  },
+  {
+    "id": 1478643670,
+    "name": "sandbox-runtime-rs",
+    "full_name": "KonghaYao/sandbox-runtime-rs",
+    "owner": {
+      "login": "KonghaYao",
+      "avatar_url": "https://avatars.githubusercontent.com/u/68177907?v=4"
+    },
+    "description": "Rust port of Anthropic's sandbox-runtime (srt): single-binary macOS/Linux sandboxing, Windows x64 build (runtime unverified)",
+    "topics": [
+      "bubblewrap",
+      "mise",
+      "rust",
+      "sandbox",
+      "seatbelt",
+      "security"
+    ],
+    "html_url": "https://github.com/KonghaYao/sandbox-runtime-rs",
+    "stargazers_count": 17,
+    "language": "TypeScript",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T01:14:03Z",
+    "updated_at": "2026-12-04T06:11:50Z",
+    "pushed_at": "2026-12-02T02:30:48Z"
+  },
+  {
+    "id": 1477706050,
+    "name": "pre-push-secret-scanner",
+    "full_name": "rubyruby1512-cmd/pre-push-secret-scanner",
+    "owner": {
+      "login": "rubyruby1512-cmd",
+      "avatar_url": "https://avatars.githubusercontent.com/u/296824565?v=4"
+    },
+    "description": "A lightweight pre-push git hook that scans staged files for exposed API keys, tokens, passwords, and sensitive files before they reach the remote. Zero dependencies — Python only.",
+    "topics": [
+      "git-hook",
+      "git-hooks",
+      "git-hooks-",
+      "python",
+      "security",
+      "security-tools"
+    ],
+    "html_url": "https://github.com/rubyruby1512-cmd/pre-push-secret-scanner",
+    "stargazers_count": 14,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T10:35:37Z",
+    "updated_at": "2026-12-03T22:12:13Z",
+    "pushed_at": "2026-11-30T10:38:04Z"
+  },
+  {
+    "id": 1480700090,
+    "name": "ai-code-review-prompts",
+    "full_name": "AI-Prompt-Development/ai-code-review-prompts",
+    "owner": {
+      "login": "AI-Prompt-Development",
+      "avatar_url": "https://avatars.githubusercontent.com/u/363904895?v=4"
+    },
+    "description": "Code review, debugging, refactoring, and security analysis prompts for GPT-4, Claude, and open-source LLMs",
+    "topics": [
+      "ai",
+      "ai-tools",
+      "claude",
+      "code-analysis",
+      "code-review",
+      "debugging",
+      "gpt",
+      "llm",
+      "open-source",
+      "prompt-engineering",
+      "refactoring",
+      "security",
+      "software-engineering",
+      "static-analysis"
+    ],
+    "html_url": "https://github.com/AI-Prompt-Development/ai-code-review-prompts",
+    "stargazers_count": 11,
+    "language": null,
+    "forks_count": 5,
+    "open_issues_count": 2,
+    "created_at": "2026-12-02T12:25:33Z",
+    "updated_at": "2026-12-02T15:53:12Z",
+    "pushed_at": "2026-12-02T12:25:53Z"
+  },
+  {
+    "id": 1480754894,
+    "name": "prompt-injection-defense",
+    "full_name": "AI-Prompt-Development/prompt-injection-defense",
+    "owner": {
+      "login": "AI-Prompt-Development",
+      "avatar_url": "https://avatars.githubusercontent.com/u/363904895?v=4"
+    },
+    "description": "Security patterns for LLM applications — prompt injection attacks, defense strategies, red-teaming",
+    "topics": [
+      "ai-safety",
+      "ai-security",
+      "jailbreak",
+      "llm-security",
+      "open-source",
+      "prompt-engineering",
+      "prompt-injection",
+      "red-teaming",
+      "security",
+      "system-prompt"
+    ],
+    "html_url": "https://github.com/AI-Prompt-Development/prompt-injection-defense",
+    "stargazers_count": 11,
+    "language": null,
+    "forks_count": 6,
+    "open_issues_count": 1,
+    "created_at": "2026-12-02T13:12:45Z",
+    "updated_at": "2026-12-02T15:50:58Z",
+    "pushed_at": "2026-12-02T13:13:00Z"
+  },
+  {
+    "id": 1477824658,
+    "name": "vip-stream-resolver",
+    "full_name": "yangyi-student/vip-stream-resolver",
+    "owner": {
+      "login": "yangyi-student",
+      "avatar_url": "https://avatars.githubusercontent.com/u/320053671?v=4"
+    },
+    "description": "Windows desktop video-link resolver with a loopback HLS player, offline-tested security boundaries and bilingual documentation.",
+    "topics": [
+      "desktop-app",
+      "hls",
+      "python",
+      "security",
+      "tkinter",
+      "video"
+    ],
+    "html_url": "https://github.com/yangyi-student/vip-stream-resolver",
+    "stargazers_count": 10,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T12:26:29Z",
+    "updated_at": "2026-12-04T16:42:24Z",
+    "pushed_at": "2026-11-30T17:46:52Z"
+  },
+  {
+    "id": 1483559777,
+    "name": "soroban-guard",
+    "full_name": "Steller-Base/soroban-guard",
+    "owner": {
+      "login": "Steller-Base",
+      "avatar_url": "https://avatars.githubusercontent.com/u/363964500?v=4"
+    },
+    "description": "A fast, dependency-free static security linter for Soroban smart contracts on Stellar.",
+    "topics": [
+      "code-scanning",
+      "linter",
+      "rust",
+      "sarif",
+      "security",
+      "smart-contracts",
+      "soroban",
+      "static-analysis",
+      "stellar"
+    ],
+    "html_url": "https://github.com/Steller-Base/soroban-guard",
+    "stargazers_count": 10,
+    "language": "Rust",
+    "forks_count": 12,
+    "open_issues_count": 26,
+    "created_at": "2026-12-04T13:46:22Z",
+    "updated_at": "2026-12-04T18:06:21Z",
+    "pushed_at": "2026-12-04T15:55:02Z"
+  },
+  {
+    "id": 1475533633,
+    "name": "mindlayer",
+    "full_name": "miladinovst/mindlayer",
+    "owner": {
+      "login": "miladinovst",
+      "avatar_url": "https://avatars.githubusercontent.com/u/361984337?v=4"
+    },
+    "description": "Know what breaks before you ship. Engineering intelligence for AI coding agents - 12 portable Agent Skills, Engineering Truth Graph, and deterministic verification.",
+    "topics": [
+      "agent-skills",
+      "ai-coding-agents",
+      "azure",
+      "blast-radius",
+      "cloud-contracts",
+      "devops",
+      "engineering-intelligence",
+      "security"
+    ],
+    "html_url": "https://github.com/miladinovst/mindlayer",
+    "stargazers_count": 7,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-28T12:02:08Z",
+    "updated_at": "2026-11-29T12:58:27Z",
+    "pushed_at": "2026-11-28T12:10:10Z"
+  },
+  {
+    "id": 1475870952,
+    "name": "roster",
+    "full_name": "myroster-ai/roster",
+    "owner": {
+      "login": "myroster-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362358748?v=4"
+    },
+    "description": "One MCP server for every account your AI assistant uses. Self-hosted and open source.",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "cloudflare",
+      "gmail",
+      "linear",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "oauth",
+      "security",
+      "self-hosted",
+      "slack",
+      "typescript"
+    ],
+    "html_url": "https://github.com/myroster-ai/roster",
+    "stargazers_count": 6,
+    "language": "TypeScript",
+    "forks_count": 1,
+    "open_issues_count": 1,
+    "created_at": "2026-11-28T18:14:20Z",
+    "updated_at": "2026-12-04T12:01:08Z",
+    "pushed_at": "2026-12-04T20:13:23Z"
+  },
+  {
+    "id": 1477487877,
+    "name": "branex-sdk",
+    "full_name": "branex-teqbahn/branex-sdk",
+    "owner": {
+      "login": "branex-teqbahn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/360143563?v=4"
+    },
+    "description": "Platforms, assembled from messages. The Actor is its state space. The Message is the boundary.",
+    "topics": [
+      "actor-model",
+      "ai-agents",
+      "low-code",
+      "message-passing",
+      "multi-agent-systems",
+      "python",
+      "security",
+      "semantic-memory"
+    ],
+    "html_url": "https://github.com/branex-teqbahn/branex-sdk",
+    "stargazers_count": 6,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T07:03:00Z",
+    "updated_at": "2026-12-03T10:22:32Z",
+    "pushed_at": "2026-12-04T20:21:26Z"
+  },
+  {
+    "id": 1481061060,
+    "name": "OMNI-SADA",
+    "full_name": "Solitude-Echoes/OMNI-SADA",
+    "owner": {
+      "login": "Solitude-Echoes",
+      "avatar_url": "https://avatars.githubusercontent.com/u/287022449?v=4"
+    },
+    "description": "OMNI-SADA 全域安全攻防智能体：兼容 Agent Skills 开放格式的授权安全测试智能体，覆盖 Web/API 渗透、微信小程序审计、SRC 漏洞赏金、九语言源码白盒四大入口，zc1-zc5 五阶段 × 五轮递进交付证据化报告与复测脚本。仅供合法授权的安全测试使用。",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "bug-bounty",
+      "claude-code",
+      "code-audit",
+      "opencode",
+      "penetration-testing",
+      "security",
+      "security-audit",
+      "vulnerability-management"
+    ],
+    "html_url": "https://github.com/Solitude-Echoes/OMNI-SADA",
+    "stargazers_count": 6,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T17:20:16Z",
+    "updated_at": "2026-12-04T03:08:26Z",
+    "pushed_at": "2026-12-03T06:28:11Z"
+  },
+  {
+    "id": 1481793366,
+    "name": "pq-inventory",
+    "full_name": "mvdmanish4/pq-inventory",
+    "owner": {
+      "login": "mvdmanish4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8985621?v=4"
+    },
+    "description": "Open-source, self-hosted cryptography inventory. Finds every use of RSA and elliptic-curve cryptography, shows what must change for post-quantum, and how to fix it.",
+    "topics": [
+      "cbom",
+      "certificates",
+      "crypto-agility",
+      "cryptography",
+      "cryptography-inventory",
+      "cybersecurity",
+      "cyclonedx",
+      "devsecops",
+      "golang",
+      "ml-kem",
+      "nsa",
+      "pki",
+      "post-quantum-cryptography",
+      "pqc",
+      "quantum-safe",
+      "security",
+      "security-tools",
+      "self-hosted",
+      "tls",
+      "tls13"
+    ],
+    "html_url": "https://github.com/mvdmanish4/pq-inventory",
+    "stargazers_count": 6,
+    "language": "Go",
+    "forks_count": 2,
+    "open_issues_count": 6,
+    "created_at": "2026-12-03T07:26:10Z",
+    "updated_at": "2026-12-04T17:34:20Z",
+    "pushed_at": "2026-12-03T22:53:54Z"
+  },
+  {
+    "id": 1476328087,
+    "name": "chakshu",
+    "full_name": "qdevmahesh/chakshu",
+    "owner": {
+      "login": "qdevmahesh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/90838761?v=4"
+    },
+    "description": "Local-first observability, security guardrails, token & cost intelligence dashboard for AI coding agents (Codex, Claude Code, Gemini CLI, Antigravity).",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "cost-monitoring",
+      "developer-tools",
+      "gemini",
+      "golang",
+      "harness",
+      "observability",
+      "security"
+    ],
+    "html_url": "https://github.com/qdevmahesh/chakshu",
+    "stargazers_count": 6,
+    "language": "Go",
+    "forks_count": 1,
+    "open_issues_count": 2,
+    "created_at": "2026-11-29T06:28:12Z",
+    "updated_at": "2026-12-03T17:19:39Z",
+    "pushed_at": "2026-12-04T11:43:44Z"
+  },
+  {
+    "id": 1478724449,
+    "name": "artexpot-rs",
+    "full_name": "ericjuta/artexpot-rs",
+    "owner": {
+      "login": "ericjuta",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3833339?v=4"
+    },
+    "description": "Formally verified Rust defensive deception stack and self-hosted web Shield (TLA+ / everystate)",
+    "topics": [
+      "deception",
+      "defensive-security",
+      "everystate",
+      "formal-verification",
+      "honeypot",
+      "rust",
+      "security",
+      "tla-plus",
+      "waf"
+    ],
+    "html_url": "https://github.com/ericjuta/artexpot-rs",
+    "stargazers_count": 5,
+    "language": "Rust",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T02:57:09Z",
+    "updated_at": "2026-12-03T19:49:59Z",
+    "pushed_at": "2026-12-01T23:29:46Z"
+  }
+]
