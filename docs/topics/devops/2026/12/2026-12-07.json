@@ -1,0 +1,605 @@
+[
+  {
+    "id": 1478448747,
+    "name": "ARCOS-Platform",
+    "full_name": "taiwoyewole/ARCOS-Platform",
+    "owner": {
+      "login": "taiwoyewole",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56822133?v=4"
+    },
+    "description": "ARCOS: Autonomous Cloud Resilience and Carbon Optimization — closed-loop predictive failure scoring, governed remediation, deployment governance, traffic optimization, and carbon-aware scheduling",
+    "topics": [
+      "aiops",
+      "autonomous-remediation",
+      "carbon-aware",
+      "cloud-resilience",
+      "devops",
+      "kubernetes",
+      "observability",
+      "sre"
+    ],
+    "html_url": "https://github.com/taiwoyewole/ARCOS-Platform",
+    "stargazers_count": 82,
+    "language": "Python",
+    "forks_count": 93,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T21:08:53Z",
+    "updated_at": "2026-12-06T14:21:07Z",
+    "pushed_at": "2026-12-06T04:11:14Z"
+  },
+  {
+    "id": 1479079290,
+    "name": "josjis",
+    "full_name": "mroyyan/josjis",
+    "owner": {
+      "login": "mroyyan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22737421?v=4"
+    },
+    "description": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+    "topics": [
+      "devops",
+      "hosting-panel",
+      "security",
+      "self-hosted",
+      "server-panel",
+      "sysadmin"
+    ],
+    "html_url": "https://github.com/mroyyan/josjis",
+    "stargazers_count": 77,
+    "language": "Go",
+    "forks_count": 11,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T09:21:31Z",
+    "updated_at": "2026-12-07T01:28:30Z",
+    "pushed_at": "2026-12-04T09:52:11Z"
+  },
+  {
+    "id": 1477241619,
+    "name": "lensAI",
+    "full_name": "DevanshChoubey/lensAI",
+    "owner": {
+      "login": "DevanshChoubey",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41795585?v=4"
+    },
+    "description": "Local-first Kubernetes desktop app in Rust, with a propose-only AI assistant",
+    "topics": [
+      "ai-assistant",
+      "desktop-app",
+      "devops",
+      "egui",
+      "kubernetes",
+      "mcp",
+      "rust",
+      "sre"
+    ],
+    "html_url": "https://github.com/DevanshChoubey/lensAI",
+    "stargazers_count": 17,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-11-30T01:45:41Z",
+    "updated_at": "2026-12-01T08:11:29Z",
+    "pushed_at": "2026-12-07T00:17:05Z"
+  },
+  {
+    "id": 1479160838,
+    "name": "agent-skills",
+    "full_name": "beginwithu/agent-skills",
+    "owner": {
+      "login": "beginwithu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/219140648?v=4"
+    },
+    "description": "Agent Skills Collection for Claude Code, Cursor, Codex, Gemini CLI, and Antigravity.",
+    "topics": [
+      "agent",
+      "agent-skill",
+      "agent-skills",
+      "agents",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "devops",
+      "gemini-cli",
+      "image-generation",
+      "linux",
+      "server-maintenance",
+      "skill-md",
+      "software-engineering",
+      "sre",
+      "video-generation"
+    ],
+    "html_url": "https://github.com/beginwithu/agent-skills",
+    "stargazers_count": 13,
+    "language": "Python",
+    "forks_count": 3,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T10:35:20Z",
+    "updated_at": "2026-12-05T11:10:30Z",
+    "pushed_at": "2026-12-04T09:53:03Z"
+  },
+  {
+    "id": 1482486088,
+    "name": "terraform-production-checklist",
+    "full_name": "oreondev/terraform-production-checklist",
+    "owner": {
+      "login": "oreondev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/104616576?v=4"
+    },
+    "description": "A 36-line production checklist for Terraform, and tfchecklist, a CLI and GitHub Action that checks a repository against it",
+    "topics": [
+      "checklist",
+      "cli",
+      "devops",
+      "github-actions",
+      "infrastructure-as-code",
+      "opentofu",
+      "terraform"
+    ],
+    "html_url": "https://github.com/oreondev/terraform-production-checklist",
+    "stargazers_count": 12,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 2,
+    "created_at": "2026-12-03T17:47:03Z",
+    "updated_at": "2026-12-05T17:11:17Z",
+    "pushed_at": "2026-12-04T15:17:48Z"
+  },
+  {
+    "id": 1477653669,
+    "name": "orca-bot-factory",
+    "full_name": "ngoclinh93qt/orca-bot-factory",
+    "owner": {
+      "login": "ngoclinh93qt",
+      "avatar_url": "https://avatars.githubusercontent.com/u/55199882?v=4"
+    },
+    "description": "A team of Orca bots that builds, reviews, tests and ships a real product from GitHub issues",
+    "topics": [
+      "ai-agents",
+      "autonomous-agents",
+      "devops",
+      "orca",
+      "software-factory"
+    ],
+    "html_url": "https://github.com/ngoclinh93qt/orca-bot-factory",
+    "stargazers_count": 8,
+    "language": "Shell",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T09:46:06Z",
+    "updated_at": "2026-12-06T00:45:43Z",
+    "pushed_at": "2026-12-06T10:02:08Z"
+  },
+  {
+    "id": 1479794639,
+    "name": "greenci",
+    "full_name": "EL4CTEO/greenci",
+    "owner": {
+      "login": "EL4CTEO",
+      "avatar_url": "https://avatars.githubusercontent.com/u/215285446?v=4"
+    },
+    "description": "Run your GitHub Actions workflows on your machine, then re-run from the step that broke. For people and coding agents.",
+    "topics": [
+      "ci",
+      "cli",
+      "developer-tools",
+      "devops",
+      "github-actions",
+      "mcp",
+      "rust"
+    ],
+    "html_url": "https://github.com/EL4CTEO/greenci",
+    "stargazers_count": 8,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T19:37:44Z",
+    "updated_at": "2026-12-06T15:50:23Z",
+    "pushed_at": "2026-12-05T22:43:41Z"
+  },
+  {
+    "id": 1480651351,
+    "name": "PrepStack",
+    "full_name": "jeetsavsani1173/PrepStack",
+    "owner": {
+      "login": "jeetsavsani1173",
+      "avatar_url": "https://avatars.githubusercontent.com/u/87079541?v=4"
+    },
+    "description": "A developer's personal knowledge and interview revision library.",
+    "topics": [
+      "backend-development",
+      "cloud-computing",
+      "database",
+      "devops",
+      "front-end-development",
+      "interview-knowledgebase",
+      "interview-preparation",
+      "interview-questions",
+      "software-engineering"
+    ],
+    "html_url": "https://github.com/jeetsavsani1173/PrepStack",
+    "stargazers_count": 7,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T11:40:45Z",
+    "updated_at": "2026-12-04T03:13:16Z",
+    "pushed_at": "2026-12-04T08:40:06Z"
+  },
+  {
+    "id": 1479506659,
+    "name": "runbox",
+    "full_name": "bigbadbyte/runbox",
+    "owner": {
+      "login": "bigbadbyte",
+      "avatar_url": "https://avatars.githubusercontent.com/u/183804191?v=4"
+    },
+    "description": "Single-use, sandboxed GitHub Actions runners on one host. A Go daemon, Docker and Sysbox. No Kubernetes. Apache-2.0.",
+    "topics": [
+      "bare-metal",
+      "ci-cd",
+      "devops",
+      "docker",
+      "github-actions",
+      "go",
+      "golang",
+      "prometheus",
+      "sandbox",
+      "self-hosted-runners",
+      "sysbox"
+    ],
+    "html_url": "https://github.com/bigbadbyte/runbox",
+    "stargazers_count": 6,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-01T15:29:51Z",
+    "updated_at": "2026-12-02T16:33:41Z",
+    "pushed_at": "2026-12-04T11:04:44Z"
+  },
+  {
+    "id": 1483734110,
+    "name": "issue-to-merge",
+    "full_name": "sosajseba/issue-to-merge",
+    "owner": {
+      "login": "sosajseba",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20545122?v=4"
+    },
+    "description": "From issue to merged PR: a CLI that lets your coding agent (Claude Code, Codex, Cursor…) branch, commit, open the PR, pass CI and merge — behind fail-closed git hooks, masked secrets and guarded credentials.",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "devops",
+      "git-hooks"
+    ],
+    "html_url": "https://github.com/sosajseba/issue-to-merge",
+    "stargazers_count": 6,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 6,
+    "created_at": "2026-12-04T16:19:28Z",
+    "updated_at": "2026-12-06T22:53:12Z",
+    "pushed_at": "2026-12-07T00:54:43Z"
+  },
+  {
+    "id": 1483601567,
+    "name": "opscairn",
+    "full_name": "naluoxi/opscairn",
+    "owner": {
+      "login": "naluoxi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89726674?v=4"
+    },
+    "description": "Self-hosted console for server management, database operations, and AI-assisted troubleshooting.",
+    "topics": [
+      "ai-agent",
+      "database-management",
+      "devops",
+      "docker",
+      "homelab",
+      "remote-access",
+      "self-hosted",
+      "server-management",
+      "server-monitoring",
+      "ssh"
+    ],
+    "html_url": "https://github.com/naluoxi/opscairn",
+    "stargazers_count": 5,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T14:23:31Z",
+    "updated_at": "2026-12-06T12:32:57Z",
+    "pushed_at": "2026-12-06T22:46:55Z"
+  },
+  {
+    "id": 1483578746,
+    "name": "fleet",
+    "full_name": "kirchik95/fleet",
+    "owner": {
+      "login": "kirchik95",
+      "avatar_url": "https://avatars.githubusercontent.com/u/154007553?v=4"
+    },
+    "description": "Offload heavy builds, tests, and Docker workloads to remote SSH workers — CLI, AI agent skill, and macOS GPUI monitor",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "devops",
+      "gpui",
+      "macos",
+      "rust",
+      "ssh"
+    ],
+    "html_url": "https://github.com/kirchik95/fleet",
+    "stargazers_count": 4,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T14:03:24Z",
+    "updated_at": "2026-12-06T11:41:51Z",
+    "pushed_at": "2026-12-05T11:24:54Z"
+  },
+  {
+    "id": 1482575350,
+    "name": "cloud-ops-skills",
+    "full_name": "Panahifarah/cloud-ops-skills",
+    "owner": {
+      "login": "Panahifarah",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58610475?v=4"
+    },
+    "description": "Safe Cloud Operations via MCP",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cloud",
+      "devops",
+      "infrastructure",
+      "mcp"
+    ],
+    "html_url": "https://github.com/Panahifarah/cloud-ops-skills",
+    "stargazers_count": 4,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T19:12:48Z",
+    "updated_at": "2026-12-04T10:55:07Z",
+    "pushed_at": "2026-12-03T19:14:36Z"
+  },
+  {
+    "id": 1477812643,
+    "name": "jump-ssh",
+    "full_name": "denniseilander/jump-ssh",
+    "owner": {
+      "login": "denniseilander",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3907144?v=4"
+    },
+    "description": "Jump SSH: a native macOS app and CLI for finding, managing and opening SSH connections",
+    "topics": [
+      "bastion",
+      "cli",
+      "devops",
+      "launcher",
+      "macos",
+      "openssh",
+      "ssh",
+      "ssh-config",
+      "swift",
+      "swiftui"
+    ],
+    "html_url": "https://github.com/denniseilander/jump-ssh",
+    "stargazers_count": 3,
+    "language": "Swift",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T12:15:37Z",
+    "updated_at": "2026-12-02T07:17:08Z",
+    "pushed_at": "2026-11-30T15:00:11Z"
+  },
+  {
+    "id": 1477791266,
+    "name": "TaosBrain",
+    "full_name": "JoseMHR/TaosBrain",
+    "owner": {
+      "login": "JoseMHR",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4849803?v=4"
+    },
+    "description": "Multilingual educational portal and technical blog on AI, Backend, Frontend, DevOps, and IT Business | TaosBrain",
+    "topics": [
+      "ai",
+      "architecture",
+      "cheatsheet",
+      "devops",
+      "education",
+      "java"
+    ],
+    "html_url": "https://github.com/JoseMHR/TaosBrain",
+    "stargazers_count": 3,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T11:55:50Z",
+    "updated_at": "2026-12-01T17:33:37Z",
+    "pushed_at": "2026-11-30T15:33:45Z"
+  },
+  {
+    "id": 1483788528,
+    "name": "cachedaddy",
+    "full_name": "yashau/cachedaddy",
+    "owner": {
+      "login": "yashau",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2152657?v=4"
+    },
+    "description": "Let cachedaddy speed up your CI/CD: one small Rust binary that caches every package, image and download your builds pull, plus a self-hosted GitHub Actions cache.",
+    "topics": [
+      "actions-cache",
+      "cache",
+      "caching-proxy",
+      "cargo",
+      "ci-cd",
+      "devops",
+      "docker-registry-mirror",
+      "github-actions",
+      "go-modules",
+      "maven",
+      "npm",
+      "package-mirror",
+      "pull-through-cache",
+      "pypi",
+      "rust",
+      "s3",
+      "self-hosted"
+    ],
+    "html_url": "https://github.com/yashau/cachedaddy",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T17:09:30Z",
+    "updated_at": "2026-12-06T11:47:24Z",
+    "pushed_at": "2026-12-06T18:34:01Z"
+  },
+  {
+    "id": 1484239544,
+    "name": "agent-security-skills",
+    "full_name": "gethacked-ai/agent-security-skills",
+    "owner": {
+      "login": "gethacked-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365062520?v=4"
+    },
+    "description": "Eleven defensive security skills for coding agents, with stage routing, opt-in enforcement gates and a one-command installer. MIT licensed.",
+    "topics": [
+      "agent-skills",
+      "agent-skills-format",
+      "ai-security",
+      "appsec",
+      "claude-code",
+      "codex",
+      "copilot",
+      "cryptography",
+      "devops",
+      "gemini-cli",
+      "llm-security",
+      "post-quantum",
+      "security",
+      "supply-chain",
+      "threat-modeling"
+    ],
+    "html_url": "https://github.com/gethacked-ai/agent-security-skills",
+    "stargazers_count": 2,
+    "language": "PowerShell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T02:57:59Z",
+    "updated_at": "2026-12-06T13:20:06Z",
+    "pushed_at": "2026-12-06T20:35:34Z"
+  },
+  {
+    "id": 1482099180,
+    "name": "bracodev.github.io",
+    "full_name": "bracodev/bracodev.github.io",
+    "owner": {
+      "login": "bracodev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/25647752?v=4"
+    },
+    "description": null,
+    "topics": [
+      "aws",
+      "devops",
+      "elementor",
+      "full",
+      "full-stack",
+      "laravel",
+      "mongodb",
+      "mysql",
+      "nodejs",
+      "php",
+      "redis",
+      "typescript",
+      "vue",
+      "wordpress"
+    ],
+    "html_url": "https://github.com/bracodev/bracodev.github.io",
+    "stargazers_count": 2,
+    "language": "Astro",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T12:19:43Z",
+    "updated_at": "2026-12-06T19:49:34Z",
+    "pushed_at": "2026-12-06T23:13:53Z"
+  },
+  {
+    "id": 1478422796,
+    "name": "kates",
+    "full_name": "kevin-shelaga/kates",
+    "owner": {
+      "login": "kevin-shelaga",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65769106?v=4"
+    },
+    "description": "A k9s-style terminal UI for Agent Substrate (kubectl ate)",
+    "topics": [
+      "agent-substrate",
+      "agents",
+      "bubbletea",
+      "cli",
+      "devops",
+      "golang",
+      "k9s",
+      "kubernetes",
+      "terminal",
+      "tui"
+    ],
+    "html_url": "https://github.com/kevin-shelaga/kates",
+    "stargazers_count": 2,
+    "language": "Go",
+    "forks_count": 1,
+    "open_issues_count": 1,
+    "created_at": "2026-11-30T20:43:20Z",
+    "updated_at": "2026-12-01T16:22:58Z",
+    "pushed_at": "2026-12-05T02:36:22Z"
+  },
+  {
+    "id": 1481794808,
+    "name": "eap",
+    "full_name": "anatse/eap",
+    "owner": {
+      "login": "anatse",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7846571?v=4"
+    },
+    "description": "Self-hosted AI software engineering platform: coordinate coding agents, turn specifications into code, enforce verification gates, and track delivery evidence.",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "ai-coding",
+      "ai-software-engineering",
+      "ci-cd",
+      "code-review",
+      "code-reviews",
+      "developer-tools",
+      "devops",
+      "devops-tools",
+      "devsecops",
+      "kubernetes",
+      "llm",
+      "mcp",
+      "multi-agent",
+      "openspec",
+      "platform-engineering",
+      "rust",
+      "self-hosted",
+      "spec-driven-development"
+    ],
+    "html_url": "https://github.com/anatse/eap",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 2,
+    "created_at": "2026-12-03T07:27:46Z",
+    "updated_at": "2026-12-03T16:14:49Z",
+    "pushed_at": "2026-12-06T12:32:16Z"
+  }
+]

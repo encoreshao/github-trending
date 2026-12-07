@@ -1,0 +1,456 @@
+[
+  {
+    "id": 1481116531,
+    "name": "forma",
+    "full_name": "wrong-nebula/forma",
+    "owner": {
+      "login": "wrong-nebula",
+      "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4"
+    },
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "topics": [
+      "3d",
+      "3mf",
+      "ai-agents",
+      "cad",
+      "gltf",
+      "mcp",
+      "rust",
+      "step"
+    ],
+    "html_url": "https://github.com/wrong-nebula/forma",
+    "stargazers_count": 11312,
+    "language": "Rust",
+    "forks_count": 914,
+    "open_issues_count": 136,
+    "created_at": "2026-12-02T18:09:07Z",
+    "updated_at": "2026-12-07T01:59:39Z",
+    "pushed_at": "2026-12-06T19:17:18Z"
+  },
+  {
+    "id": 1484590534,
+    "name": "larp",
+    "full_name": "larpcity/larp",
+    "owner": {
+      "login": "larpcity",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365798485?v=4"
+    },
+    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "topics": [],
+    "html_url": "https://github.com/larpcity/larp",
+    "stargazers_count": 5995,
+    "language": "HLSL",
+    "forks_count": 1105,
+    "open_issues_count": 851,
+    "created_at": "2026-12-05T11:09:19Z",
+    "updated_at": "2026-12-07T01:59:29Z",
+    "pushed_at": "2026-12-07T01:37:26Z"
+  },
+  {
+    "id": 1480450111,
+    "name": "WSM",
+    "full_name": "mxhm11cr/WSM",
+    "owner": {
+      "login": "mxhm11cr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/100222176?v=4"
+    },
+    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "topics": [],
+    "html_url": "https://github.com/mxhm11cr/WSM",
+    "stargazers_count": 4496,
+    "language": "C++",
+    "forks_count": 285,
+    "open_issues_count": 35,
+    "created_at": "2026-12-02T08:36:55Z",
+    "updated_at": "2026-12-07T01:59:54Z",
+    "pushed_at": "2026-12-06T18:15:46Z"
+  },
+  {
+    "id": 1479971891,
+    "name": "mcpfs",
+    "full_name": "openai/mcpfs",
+    "owner": {
+      "login": "openai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14957082?v=4"
+    },
+    "description": "MCP Filesystem Tools",
+    "topics": [],
+    "html_url": "https://github.com/openai/mcpfs",
+    "stargazers_count": 2582,
+    "language": "Rust",
+    "forks_count": 140,
+    "open_issues_count": 36,
+    "created_at": "2026-12-01T22:52:12Z",
+    "updated_at": "2026-12-07T01:54:27Z",
+    "pushed_at": "2026-12-01T22:52:24Z"
+  },
+  {
+    "id": 1477558518,
+    "name": "skills",
+    "full_name": "ibelick/skills",
+    "owner": {
+      "login": "ibelick",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14288396?v=4"
+    },
+    "description": "Making things with agents.",
+    "topics": [
+      "skills"
+    ],
+    "html_url": "https://github.com/ibelick/skills",
+    "stargazers_count": 1814,
+    "language": "Markdown",
+    "forks_count": 69,
+    "open_issues_count": 1,
+    "created_at": "2026-11-30T08:15:42Z",
+    "updated_at": "2026-12-07T01:57:40Z",
+    "pushed_at": "2026-12-04T08:41:04Z"
+  },
+  {
+    "id": 1481287807,
+    "name": "Lyra",
+    "full_name": "luka0x12/Lyra",
+    "owner": {
+      "login": "luka0x12",
+      "avatar_url": "https://avatars.githubusercontent.com/u/218414541?v=4"
+    },
+    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "topics": [],
+    "html_url": "https://github.com/luka0x12/Lyra",
+    "stargazers_count": 1725,
+    "language": "Python",
+    "forks_count": 194,
+    "open_issues_count": 8,
+    "created_at": "2026-12-02T20:52:39Z",
+    "updated_at": "2026-12-07T01:52:41Z",
+    "pushed_at": "2026-12-03T20:44:32Z"
+  },
+  {
+    "id": 1483664307,
+    "name": "blender-ai-mcp-addon",
+    "full_name": "okimesem1983/blender-ai-mcp-addon",
+    "owner": {
+      "login": "okimesem1983",
+      "avatar_url": "https://avatars.githubusercontent.com/u/356377441?v=4"
+    },
+    "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+    "topics": [
+      "ai-agents",
+      "ai-assistant",
+      "blender",
+      "blender-addon",
+      "blender-ai",
+      "blender-automation",
+      "blender-mcp",
+      "blender-plugin",
+      "blender-scripting",
+      "bpy",
+      "chatgpt",
+      "claude",
+      "gemini",
+      "llm",
+      "mcp",
+      "mcp-for-blender",
+      "mcp-server",
+      "model-context-protocol",
+      "ollama",
+      "opencode"
+    ],
+    "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "stargazers_count": 1576,
+    "language": null,
+    "forks_count": 4,
+    "open_issues_count": 39,
+    "created_at": "2026-12-04T15:18:15Z",
+    "updated_at": "2026-12-07T00:38:51Z",
+    "pushed_at": "2026-12-04T15:19:32Z"
+  },
+  {
+    "id": 1479234983,
+    "name": "uncensored-nsfw-ai-zh",
+    "full_name": "paipiange/uncensored-nsfw-ai-zh",
+    "owner": {
+      "login": "paipiange",
+      "avatar_url": "https://avatars.githubusercontent.com/u/133310917?v=4"
+    },
+    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "topics": [],
+    "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "stargazers_count": 1292,
+    "language": "HTML",
+    "forks_count": 264,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T11:45:03Z",
+    "updated_at": "2026-12-07T01:20:52Z",
+    "pushed_at": "2026-12-06T03:55:19Z"
+  },
+  {
+    "id": 1477787589,
+    "name": "fuck_baidunetdisk",
+    "full_name": "Futureppo/fuck_baidunetdisk",
+    "owner": {
+      "login": "Futureppo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/180109455?v=4"
+    },
+    "description": "去你妈的限速，百度网盘不限速下载！",
+    "topics": [
+      "baidu",
+      "baidu-api",
+      "baidu-netdisk",
+      "baidu-pan",
+      "baidunetdisk",
+      "baidupan"
+    ],
+    "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "stargazers_count": 1276,
+    "language": "Go",
+    "forks_count": 328,
+    "open_issues_count": 2,
+    "created_at": "2026-11-30T11:52:19Z",
+    "updated_at": "2026-12-07T01:46:32Z",
+    "pushed_at": "2026-12-06T17:50:45Z"
+  },
+  {
+    "id": 1477246405,
+    "name": "kstuff-ng",
+    "full_name": "EchoStretch/kstuff-ng",
+    "owner": {
+      "login": "EchoStretch",
+      "avatar_url": "https://avatars.githubusercontent.com/u/98502641?v=4"
+    },
+    "description": null,
+    "topics": [],
+    "html_url": "https://github.com/EchoStretch/kstuff-ng",
+    "stargazers_count": 1214,
+    "language": "C",
+    "forks_count": 45,
+    "open_issues_count": 6,
+    "created_at": "2026-11-30T01:52:39Z",
+    "updated_at": "2026-12-07T00:34:29Z",
+    "pushed_at": "2026-12-04T23:19:31Z"
+  },
+  {
+    "id": 1479797392,
+    "name": "keystone",
+    "full_name": "seeARMS/keystone",
+    "owner": {
+      "login": "seeARMS",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3957773?v=4"
+    },
+    "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+    "topics": [
+      "ai-key",
+      "computer-vision",
+      "home-assistant",
+      "homelab",
+      "local-ai",
+      "nvr",
+      "ollama",
+      "onvif",
+      "pgvector",
+      "proxmox",
+      "security-camera",
+      "self-hosted",
+      "ubiquiti",
+      "unifi",
+      "unifi-protect",
+      "unraid"
+    ],
+    "html_url": "https://github.com/seeARMS/keystone",
+    "stargazers_count": 1203,
+    "language": "Python",
+    "forks_count": 136,
+    "open_issues_count": 45,
+    "created_at": "2026-12-01T19:40:17Z",
+    "updated_at": "2026-12-07T01:11:44Z",
+    "pushed_at": "2026-12-07T01:57:37Z"
+  },
+  {
+    "id": 1478103803,
+    "name": "ebti",
+    "full_name": "Wangdev0/ebti",
+    "owner": {
+      "login": "Wangdev0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/289119674?v=4"
+    },
+    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "topics": [
+      "blockchain",
+      "cli",
+      "cryptocurrency",
+      "defi",
+      "ethereum",
+      "market-data",
+      "open-source",
+      "solana",
+      "trading",
+      "typescript"
+    ],
+    "html_url": "https://github.com/Wangdev0/ebti",
+    "stargazers_count": 1151,
+    "language": "TypeScript",
+    "forks_count": 129,
+    "open_issues_count": 7,
+    "created_at": "2026-11-30T16:12:36Z",
+    "updated_at": "2026-12-06T13:36:58Z",
+    "pushed_at": "2026-12-01T10:49:09Z"
+  },
+  {
+    "id": 1481773725,
+    "name": "MiniMax-M4",
+    "full_name": "MiniMax-AI/MiniMax-M4",
+    "owner": {
+      "login": "MiniMax-AI",
+      "avatar_url": "https://avatars.githubusercontent.com/u/194880281?v=4"
+    },
+    "description": null,
+    "topics": [],
+    "html_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "stargazers_count": 1106,
+    "language": null,
+    "forks_count": 49,
+    "open_issues_count": 2,
+    "created_at": "2026-12-03T07:05:26Z",
+    "updated_at": "2026-12-07T01:29:20Z",
+    "pushed_at": "2026-12-04T07:22:21Z"
+  },
+  {
+    "id": 1478572029,
+    "name": "ArtexPot",
+    "full_name": "NebuSec/ArtexPot",
+    "owner": {
+      "login": "NebuSec",
+      "avatar_url": "https://avatars.githubusercontent.com/u/263135446?v=4"
+    },
+    "description": "Honeypots that hack the hacking agent back",
+    "topics": [],
+    "html_url": "https://github.com/NebuSec/ArtexPot",
+    "stargazers_count": 1053,
+    "language": "Python",
+    "forks_count": 304,
+    "open_issues_count": 4,
+    "created_at": "2026-11-30T23:33:35Z",
+    "updated_at": "2026-12-07T01:51:36Z",
+    "pushed_at": "2026-12-01T15:02:46Z"
+  },
+  {
+    "id": 1477883191,
+    "name": "Lumine2",
+    "full_name": "LumineResearch/Lumine2",
+    "owner": {
+      "login": "LumineResearch",
+      "avatar_url": "https://avatars.githubusercontent.com/u/363091470?v=4"
+    },
+    "description": null,
+    "topics": [],
+    "html_url": "https://github.com/LumineResearch/Lumine2",
+    "stargazers_count": 979,
+    "language": "Python",
+    "forks_count": 108,
+    "open_issues_count": 11,
+    "created_at": "2026-11-30T13:16:58Z",
+    "updated_at": "2026-12-07T01:58:27Z",
+    "pushed_at": "2026-12-07T01:28:58Z"
+  },
+  {
+    "id": 1482299968,
+    "name": "g1-multiline-research",
+    "full_name": "RX-003/g1-multiline-research",
+    "owner": {
+      "login": "RX-003",
+      "avatar_url": "https://avatars.githubusercontent.com/u/81676535?v=4"
+    },
+    "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+    "topics": [],
+    "html_url": "https://github.com/RX-003/g1-multiline-research",
+    "stargazers_count": 969,
+    "language": "Python",
+    "forks_count": 430,
+    "open_issues_count": 3,
+    "created_at": "2026-12-03T15:07:52Z",
+    "updated_at": "2026-12-07T01:55:25Z",
+    "pushed_at": "2026-12-04T09:36:43Z"
+  },
+  {
+    "id": 1477542128,
+    "name": "img-auto-parallax",
+    "full_name": "antfu/img-auto-parallax",
+    "owner": {
+      "login": "antfu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11247099?v=4"
+    },
+    "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+    "topics": [
+      "depth-estimation",
+      "photo-gallery",
+      "vgpu",
+      "webcomponents",
+      "webgl",
+      "webgpu"
+    ],
+    "html_url": "https://github.com/antfu/img-auto-parallax",
+    "stargazers_count": 931,
+    "language": "TypeScript",
+    "forks_count": 39,
+    "open_issues_count": 6,
+    "created_at": "2026-11-30T07:59:14Z",
+    "updated_at": "2026-12-06T22:27:38Z",
+    "pushed_at": "2026-12-03T02:48:14Z"
+  },
+  {
+    "id": 1483794163,
+    "name": "formal-papers",
+    "full_name": "google-deepmind/formal-papers",
+    "owner": {
+      "login": "google-deepmind",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8596759?v=4"
+    },
+    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "topics": [],
+    "html_url": "https://github.com/google-deepmind/formal-papers",
+    "stargazers_count": 912,
+    "language": "Lean",
+    "forks_count": 101,
+    "open_issues_count": 13,
+    "created_at": "2026-12-04T17:14:54Z",
+    "updated_at": "2026-12-07T01:53:27Z",
+    "pushed_at": "2026-12-05T22:52:04Z"
+  },
+  {
+    "id": 1477388943,
+    "name": "truss",
+    "full_name": "finiteloop/truss",
+    "owner": {
+      "login": "finiteloop",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58667?v=4"
+    },
+    "description": "Truss is a programming language designed for agent-written software",
+    "topics": [],
+    "html_url": "https://github.com/finiteloop/truss",
+    "stargazers_count": 859,
+    "language": "Rust",
+    "forks_count": 59,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T05:06:40Z",
+    "updated_at": "2026-12-07T00:03:12Z",
+    "pushed_at": "2026-12-04T17:44:13Z"
+  },
+  {
+    "id": 1482853152,
+    "name": "pixelcore",
+    "full_name": "xikhar/pixelcore",
+    "owner": {
+      "login": "xikhar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/215908419?v=4"
+    },
+    "description": "An Agent Skill for making pixel art games and animations",
+    "topics": [],
+    "html_url": "https://github.com/xikhar/pixelcore",
+    "stargazers_count": 820,
+    "language": "JavaScript",
+    "forks_count": 76,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T00:52:37Z",
+    "updated_at": "2026-12-07T01:57:47Z",
+    "pushed_at": "2026-12-05T21:00:14Z"
+  }
+]

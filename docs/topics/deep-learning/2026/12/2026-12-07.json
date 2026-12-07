@@ -1,0 +1,575 @@
+[
+  {
+    "id": 1479105237,
+    "name": "how-to-train-your-gpt-zh",
+    "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
+    "owner": {
+      "login": "l0K1ngg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/91655766?v=4"
+    },
+    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "topics": [
+      "chinese",
+      "deep-learning",
+      "from-scratch",
+      "gpt",
+      "llm",
+      "lora",
+      "pytorch",
+      "transformer",
+      "tutorial"
+    ],
+    "html_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "stargazers_count": 472,
+    "language": "Jupyter Notebook",
+    "forks_count": 42,
+    "open_issues_count": 1,
+    "created_at": "2026-12-01T09:45:30Z",
+    "updated_at": "2026-12-07T02:00:15Z",
+    "pushed_at": "2026-12-04T08:29:01Z"
+  },
+  {
+    "id": 1478131482,
+    "name": "CleanJepa",
+    "full_name": "HappyFox001/CleanJepa",
+    "owner": {
+      "login": "HappyFox001",
+      "avatar_url": "https://avatars.githubusercontent.com/u/170191990?v=4"
+    },
+    "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+    "topics": [
+      "deep-learning",
+      "i-jepa",
+      "jepa",
+      "model-based-rl",
+      "python",
+      "pytorch",
+      "representation-learning",
+      "self-supervised-learning",
+      "v-jepa",
+      "vision-transformer",
+      "world-models"
+    ],
+    "html_url": "https://github.com/HappyFox001/CleanJepa",
+    "stargazers_count": 442,
+    "language": "Python",
+    "forks_count": 39,
+    "open_issues_count": 21,
+    "created_at": "2026-11-30T16:35:05Z",
+    "updated_at": "2026-12-06T18:28:35Z",
+    "pushed_at": "2026-12-06T17:29:10Z"
+  },
+  {
+    "id": 1485598667,
+    "name": "ai-vision-lab",
+    "full_name": "borealisalastor-byte/ai-vision-lab",
+    "owner": {
+      "login": "borealisalastor-byte",
+      "avatar_url": "https://avatars.githubusercontent.com/u/254399535?v=4"
+    },
+    "description": "Vestra-MNIST apparel classification benchmarks - CNN vs classical ML baselines (TensorFlow/Keras)",
+    "topics": [
+      "cnn",
+      "deep-learning",
+      "fashion-mnist",
+      "image-classification",
+      "keras",
+      "machine-learning",
+      "neural-networks",
+      "tensorflow",
+      "vestra"
+    ],
+    "html_url": "https://github.com/borealisalastor-byte/ai-vision-lab",
+    "stargazers_count": 36,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T09:33:49Z",
+    "updated_at": "2026-12-07T01:46:48Z",
+    "pushed_at": "2026-12-06T11:41:09Z"
+  },
+  {
+    "id": 1482551155,
+    "name": "PENNe-pytorch",
+    "full_name": "lucidrains/PENNe-pytorch",
+    "owner": {
+      "login": "lucidrains",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108653?v=4"
+    },
+    "description": "Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+    "topics": [
+      "artificial-intelligence",
+      "biomolecules",
+      "deep-learning",
+      "equivariant-neural-networks"
+    ],
+    "html_url": "https://github.com/lucidrains/PENNe-pytorch",
+    "stargazers_count": 15,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T18:49:22Z",
+    "updated_at": "2026-12-06T21:16:42Z",
+    "pushed_at": "2026-12-06T18:07:47Z"
+  },
+  {
+    "id": 1479401022,
+    "name": "drop-the-ffn",
+    "full_name": "jiaminres/drop-the-ffn",
+    "owner": {
+      "login": "jiaminres",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102413859?v=4"
+    },
+    "description": "A 107M TinyStories Transformer with per-token column attention in place of FFNs. Checkpoint, validation loss and perplexity vs. the official TinyStories-2Layers-33M.",
+    "topics": [
+      "channel-attention",
+      "channel-mixing",
+      "deep-learning",
+      "dynamic-weights",
+      "feed-forward-network",
+      "language-model",
+      "pytorch",
+      "rope",
+      "tinystories",
+      "transformer",
+      "triton"
+    ],
+    "html_url": "https://github.com/jiaminres/drop-the-ffn",
+    "stargazers_count": 14,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T14:08:12Z",
+    "updated_at": "2026-12-06T20:04:43Z",
+    "pushed_at": "2026-12-05T17:22:08Z"
+  },
+  {
+    "id": 1484821296,
+    "name": "stepzero",
+    "full_name": "petrenk0n/stepzero",
+    "owner": {
+      "login": "petrenk0n",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23615606?v=4"
+    },
+    "description": "Train small LLMs on your own GPU, with lessons and a live dashboard.",
+    "topics": [
+      "deep-learning",
+      "llm",
+      "machine-learning",
+      "pytorch",
+      "rlvr",
+      "transformers"
+    ],
+    "html_url": "https://github.com/petrenk0n/stepzero",
+    "stargazers_count": 12,
+    "language": "TypeScript",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T15:28:40Z",
+    "updated_at": "2026-12-07T01:53:25Z",
+    "pushed_at": "2026-12-07T00:42:20Z"
+  },
+  {
+    "id": 1484907786,
+    "name": "colab-gpu-grabber",
+    "full_name": "liraelcelebrate-beep/colab-gpu-grabber",
+    "owner": {
+      "login": "liraelcelebrate-beep",
+      "avatar_url": "https://avatars.githubusercontent.com/u/323435482?v=4"
+    },
+    "description": "⚡ 免油猴一键自动轮换抢 Google Colab H100 / G4 (96GB) / A100 Chrome 扩展，降级秒释放防白扣费 | One-click Colab GPU Grabber Chrome Extension",
+    "topics": [
+      "a100",
+      "chrome-extension",
+      "colab",
+      "deep-learning",
+      "google-colab",
+      "gpu",
+      "h100",
+      "llm",
+      "manifest-v3"
+    ],
+    "html_url": "https://github.com/liraelcelebrate-beep/colab-gpu-grabber",
+    "stargazers_count": 10,
+    "language": "JavaScript",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T17:00:20Z",
+    "updated_at": "2026-12-06T19:02:33Z",
+    "pushed_at": "2026-12-06T07:16:15Z"
+  },
+  {
+    "id": 1484881531,
+    "name": "mimir-visual-decoder",
+    "full_name": "Alpha9584/mimir-visual-decoder",
+    "owner": {
+      "login": "Alpha9584",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65111592?v=4"
+    },
+    "description": "Decoding seen images from 7T fMRI on one consumer GPU (98.5% single-run / 99.2% 10-run 300-way retrieval on NSD)",
+    "topics": [
+      "brain-decoding",
+      "contrastive-learning",
+      "deep-learning",
+      "fmri",
+      "neuroscience",
+      "nsd",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/Alpha9584/mimir-visual-decoder",
+    "stargazers_count": 8,
+    "language": "Jupyter Notebook",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T16:32:17Z",
+    "updated_at": "2026-12-06T08:51:27Z",
+    "pushed_at": "2026-12-07T00:56:37Z"
+  },
+  {
+    "id": 1479419066,
+    "name": "awesome-ml-roadmap",
+    "full_name": "EgeSoysal/awesome-ml-roadmap",
+    "owner": {
+      "login": "EgeSoysal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/209260333?v=4"
+    },
+    "description": "A curated, step-by-step roadmap to learn Artificial Intelligence, Machine Learning, Deep Learning, and LLMs from scratch.",
+    "topics": [
+      "artificial-intelligence",
+      "awesome-list",
+      "deep-learning",
+      "llm",
+      "machine-learning",
+      "roadmap"
+    ],
+    "html_url": "https://github.com/EgeSoysal/awesome-ml-roadmap",
+    "stargazers_count": 7,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T14:22:36Z",
+    "updated_at": "2026-12-02T10:00:51Z",
+    "pushed_at": "2026-12-01T14:43:58Z"
+  },
+  {
+    "id": 1482043410,
+    "name": "VietTrans-model",
+    "full_name": "Mphong-4210/VietTrans-model",
+    "owner": {
+      "login": "Mphong-4210",
+      "avatar_url": "https://avatars.githubusercontent.com/u/236514732?v=4"
+    },
+    "description": "A Deep Learning-based Machine Translation System for Black Tai (Tai Dam) to Vietnamese.",
+    "topics": [
+      "ai",
+      "deep-learning",
+      "low-resource-languages",
+      "translation"
+    ],
+    "html_url": "https://github.com/Mphong-4210/VietTrans-model",
+    "stargazers_count": 7,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T11:27:13Z",
+    "updated_at": "2026-12-05T04:50:13Z",
+    "pushed_at": "2026-12-03T14:12:25Z"
+  },
+  {
+    "id": 1481829572,
+    "name": "sanqixian-llm-atlas",
+    "full_name": "XingXingYuoos/sanqixian-llm-atlas",
+    "owner": {
+      "login": "XingXingYuoos",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184952999?v=4"
+    },
+    "description": "三七弦 · 大模型图鉴 — Config- & paper-verified LLM architecture atlas (154 interactive plates, 136-model VRAM/KV-Cache roofline estimator, 7 frontier labs).",
+    "topics": [
+      "ai-engineering",
+      "deep-learning",
+      "deepseek",
+      "kv-cache",
+      "llm",
+      "llm-architecture",
+      "mla",
+      "model-architecture",
+      "moe",
+      "open-source-knowledge-base",
+      "transformer",
+      "vram"
+    ],
+    "html_url": "https://github.com/XingXingYuoos/sanqixian-llm-atlas",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 4,
+    "created_at": "2026-12-03T08:03:19Z",
+    "updated_at": "2026-12-04T17:15:19Z",
+    "pushed_at": "2026-12-04T17:15:08Z"
+  },
+  {
+    "id": 1479479222,
+    "name": "dex-mimic-anything",
+    "full_name": "lucidrains/dex-mimic-anything",
+    "owner": {
+      "login": "lucidrains",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108653?v=4"
+    },
+    "description": "Implementation of DexMimicAnything, Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations, out of Wuji Technologies",
+    "topics": [
+      "artficial-intelligence",
+      "deep-learning",
+      "dexterous-manipulation",
+      "mbrl",
+      "world-models"
+    ],
+    "html_url": "https://github.com/lucidrains/dex-mimic-anything",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T15:08:45Z",
+    "updated_at": "2026-12-05T14:23:07Z",
+    "pushed_at": "2026-12-02T16:58:21Z"
+  },
+  {
+    "id": 1484385648,
+    "name": "deep-learning-paper-writing",
+    "full_name": "fengyizhou0816/deep-learning-paper-writing",
+    "owner": {
+      "login": "fengyizhou0816",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365096322?v=4"
+    },
+    "description": "A Codex skill for writing and reviewing deep learning papers, from methods and ablations to scientific figures and submission checks.",
+    "topics": [
+      "academic-writing",
+      "codex-skill",
+      "deep-learning",
+      "scientific-writing"
+    ],
+    "html_url": "https://github.com/fengyizhou0816/deep-learning-paper-writing",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T06:41:10Z",
+    "updated_at": "2026-12-05T08:55:22Z",
+    "pushed_at": "2026-12-05T06:41:17Z"
+  },
+  {
+    "id": 1479219641,
+    "name": "Thermal-Animal-Detector",
+    "full_name": "Y-K-SAI-SRIKAR/Thermal-Animal-Detector",
+    "owner": {
+      "login": "Y-K-SAI-SRIKAR",
+      "avatar_url": "https://avatars.githubusercontent.com/u/220674894?v=4"
+    },
+    "description": "Thermal Animal Image Classisifier with YOLO v8m.",
+    "topics": [
+      "cnns",
+      "computer-vision",
+      "dagshub",
+      "deep-learning",
+      "deep-neural-networks",
+      "dvc",
+      "fastapi",
+      "gan",
+      "opencv-python",
+      "python",
+      "pytorch",
+      "yolov8"
+    ],
+    "html_url": "https://github.com/Y-K-SAI-SRIKAR/Thermal-Animal-Detector",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T11:30:31Z",
+    "updated_at": "2026-12-03T15:55:08Z",
+    "pushed_at": "2026-12-03T10:48:17Z"
+  },
+  {
+    "id": 1482383967,
+    "name": "wiener-muon",
+    "full_name": "sarsvankelsion/wiener-muon",
+    "owner": {
+      "login": "sarsvankelsion",
+      "avatar_url": "https://avatars.githubusercontent.com/u/242940220?v=4"
+    },
+    "description": "Wiener-Muon: An SVD-Free Polar Matrix Optimizer with Adaptive Tikhonov Regularization (PyTorch + Paper, DOI: 10.5281/zenodo.24818666)",
+    "topics": [
+      "deep-learning",
+      "machine-learning",
+      "muon",
+      "newton-schulz",
+      "optimizer",
+      "pytorch",
+      "stochastic-optimization",
+      "tikhonov-regularization",
+      "wiener-muon"
+    ],
+    "html_url": "https://github.com/sarsvankelsion/wiener-muon",
+    "stargazers_count": 2,
+    "language": "TeX",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T16:17:06Z",
+    "updated_at": "2026-12-04T07:52:37Z",
+    "pushed_at": "2026-12-04T07:52:35Z"
+  },
+  {
+    "id": 1485644351,
+    "name": "GlucoPRISM",
+    "full_name": "genmilab/GlucoPRISM",
+    "owner": {
+      "login": "genmilab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285129667?v=4"
+    },
+    "description": "GlucoPRISM: a continuous glucose monitoring (CGM) foundation model with protocol-supervised bands. Official code.",
+    "topics": [
+      "cgm",
+      "continuous-glucose-monitoring",
+      "deep-learning",
+      "diabetes",
+      "digital-health",
+      "foundation-model",
+      "glucoprism",
+      "glucose",
+      "healthcare-ai",
+      "medical-ai",
+      "physiological-signals",
+      "pytorch",
+      "time-series",
+      "time-series-foundation-model",
+      "wearables"
+    ],
+    "html_url": "https://github.com/genmilab/GlucoPRISM",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T10:31:20Z",
+    "updated_at": "2026-12-06T12:24:27Z",
+    "pushed_at": "2026-12-06T12:20:42Z"
+  },
+  {
+    "id": 1482329005,
+    "name": "Smart-Grocery-List-Inventory-Manager",
+    "full_name": "erchandkujra-ai/Smart-Grocery-List-Inventory-Manager",
+    "owner": {
+      "login": "erchandkujra-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/340251119?v=4"
+    },
+    "description": "Smart Grocery List & Inventory Manager is a modern web application built with Next.js, React, and TypeScript to organize grocery shopping, manage product lists, track purchased and pending items, and estimate shopping budgets.",
+    "topics": [
+      "data",
+      "data-visualization",
+      "database",
+      "deep-learning",
+      "deepseek-harness",
+      "nodejs",
+      "rectangle",
+      "rectjs"
+    ],
+    "html_url": "https://github.com/erchandkujra-ai/Smart-Grocery-List-Inventory-Manager",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T15:31:25Z",
+    "updated_at": "2026-12-04T15:12:35Z",
+    "pushed_at": "2026-12-03T15:35:42Z"
+  },
+  {
+    "id": 1482134786,
+    "name": "DL-Prediksi-Resiko-Kredit",
+    "full_name": "habibiputrar/DL-Prediksi-Resiko-Kredit",
+    "owner": {
+      "login": "habibiputrar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/182589612?v=4"
+    },
+    "description": "Eksperimen prediksi risiko gagal bayar kredit dengan DNN dan regularisasi, serta XGBoost sebagai model pembanding.",
+    "topics": [
+      "classification",
+      "credit-risk",
+      "deep-learning",
+      "python",
+      "tensorflow",
+      "xgboost"
+    ],
+    "html_url": "https://github.com/habibiputrar/DL-Prediksi-Resiko-Kredit",
+    "stargazers_count": 1,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T12:52:19Z",
+    "updated_at": "2026-12-05T04:27:58Z",
+    "pushed_at": "2026-12-04T04:27:22Z"
+  },
+  {
+    "id": 1481743253,
+    "name": "shiraa-2026-ids",
+    "full_name": "AI-Engineering-2026/shiraa-2026-ids",
+    "owner": {
+      "login": "AI-Engineering-2026",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364281817?v=4"
+    },
+    "description": "Real-time network intrusion detection: TCN + Patch Transformer NN with a source-level scan-detection layer — SHIRAA Hackathon 2026, team AI Engineering",
+    "topics": [
+      "cicflowmeter",
+      "deep-learning",
+      "fastapi",
+      "hackathon",
+      "intrusion-detection",
+      "network-security",
+      "onnx"
+    ],
+    "html_url": "https://github.com/AI-Engineering-2026/shiraa-2026-ids",
+    "stargazers_count": 1,
+    "language": "Jupyter Notebook",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T06:32:47Z",
+    "updated_at": "2026-12-03T09:55:15Z",
+    "pushed_at": "2026-12-03T10:42:41Z"
+  },
+  {
+    "id": 1478225589,
+    "name": "Multimodal-Elephant-Detection-System",
+    "full_name": "ganagallamohan/Multimodal-Elephant-Detection-System",
+    "owner": {
+      "login": "ganagallamohan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/233652945?v=4"
+    },
+    "description": "Raspberry Pi-based multimodal elephant detection system integrating YOLO11n-NCNN, CNN and YAMNet audio classification, GPIO warning control and Telegram alerts for intelligent wildlife monitoring.",
+    "topics": [
+      "audio",
+      "audio-classification",
+      "cnn",
+      "computer-vision",
+      "deep-learning",
+      "edge-ai",
+      "embedded-systems",
+      "multimodal",
+      "ncnn",
+      "opencv",
+      "python",
+      "raspberry-pi",
+      "signal-processing",
+      "tensorflow",
+      "tensorflow-lite",
+      "wildlife-monitoring",
+      "yamnet",
+      "yolo",
+      "yolov11"
+    ],
+    "html_url": "https://github.com/ganagallamohan/Multimodal-Elephant-Detection-System",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-11-30T17:48:39Z",
+    "updated_at": "2026-12-05T13:53:21Z",
+    "pushed_at": "2026-11-30T23:06:42Z"
+  }
+]
