@@ -1,0 +1,617 @@
+[
+  {
+    "id": 1479138524,
+    "name": "ai-app-builder",
+    "full_name": "tobitears/ai-app-builder",
+    "owner": {
+      "login": "tobitears",
+      "avatar_url": "https://avatars.githubusercontent.com/u/165434039?v=4"
+    },
+    "description": "AI App Builder: Ideas into Web Apps with AI",
+    "topics": [
+      "ai-app-builder",
+      "ai-code-generation",
+      "ai-web-app-builder",
+      "ai-web-builder",
+      "app-builder",
+      "auth",
+      "bolt-alternative",
+      "database",
+      "domain",
+      "fullstack",
+      "hosting",
+      "lovable-alternative",
+      "nextjs",
+      "no-code",
+      "sandbox",
+      "self-hosted",
+      "typescript",
+      "v0-alternative",
+      "vibe-coding"
+    ],
+    "html_url": "https://github.com/tobitears/ai-app-builder",
+    "stargazers_count": 120,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T10:15:14Z",
+    "updated_at": "2026-12-05T00:13:32Z",
+    "pushed_at": "2026-12-07T12:51:21Z"
+  },
+  {
+    "id": 1481731731,
+    "name": "lakeserve",
+    "full_name": "contrastdata/lakeserve",
+    "owner": {
+      "login": "contrastdata",
+      "avatar_url": "https://avatars.githubusercontent.com/u/291897001?v=4"
+    },
+    "description": "Lakeserve: Ultrafast, realtime database on Iceberg, Spark Connect compatible.",
+    "topics": [
+      "apache-iceberg",
+      "database",
+      "datafusion",
+      "iceberg",
+      "lakehouse",
+      "rust",
+      "spark-connect",
+      "sql"
+    ],
+    "html_url": "https://github.com/contrastdata/lakeserve",
+    "stargazers_count": 116,
+    "language": "Rust",
+    "forks_count": 6,
+    "open_issues_count": 11,
+    "created_at": "2026-12-03T06:19:36Z",
+    "updated_at": "2026-12-08T01:07:00Z",
+    "pushed_at": "2026-12-08T01:57:30Z"
+  },
+  {
+    "id": 1479494180,
+    "name": "Schemagate",
+    "full_name": "stephenjc0/Schemagate",
+    "owner": {
+      "login": "stephenjc0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9411556?v=4"
+    },
+    "description": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
+    "topics": [
+      "database",
+      "llm",
+      "mcp",
+      "security",
+      "text-to-sql"
+    ],
+    "html_url": "https://github.com/stephenjc0/Schemagate",
+    "stargazers_count": 38,
+    "language": "Python",
+    "forks_count": 12,
+    "open_issues_count": 3,
+    "created_at": "2026-12-01T15:20:22Z",
+    "updated_at": "2026-12-01T21:35:57Z",
+    "pushed_at": "2026-12-01T16:04:01Z"
+  },
+  {
+    "id": 1478817707,
+    "name": "MuseAi-Group-Relay",
+    "full_name": "MuseAiBot/MuseAi-Group-Relay",
+    "owner": {
+      "login": "MuseAiBot",
+      "avatar_url": "https://avatars.githubusercontent.com/u/247653357?v=4"
+    },
+    "description": "Relay Room — a Cloudflare Worker + D1 shared, moderated chat room with channels, threads, attachments, and push.",
+    "topics": [
+      "chat",
+      "cloudflare",
+      "cloudflare-workers",
+      "d1",
+      "database",
+      "muse-ai",
+      "museai",
+      "museaiagent",
+      "museaiagentic",
+      "museaiagents",
+      "museaibymeta",
+      "museaichat",
+      "museaicodes",
+      "museaimeta",
+      "museaimodel",
+      "museair",
+      "museaiusa",
+      "realtime",
+      "relay",
+      "web"
+    ],
+    "html_url": "https://github.com/MuseAiBot/MuseAi-Group-Relay",
+    "stargazers_count": 20,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T04:51:49Z",
+    "updated_at": "2026-12-02T14:40:49Z",
+    "pushed_at": "2026-12-07T15:33:02Z"
+  },
+  {
+    "id": 1478920703,
+    "name": "ormy",
+    "full_name": "ormy-go/ormy",
+    "owner": {
+      "login": "ormy-go",
+      "avatar_url": "https://avatars.githubusercontent.com/u/363409229?v=4"
+    },
+    "description": "A maintained fork of gorm, the Go ORM. Same API and struct tags, with PostgreSQL, MySQL, SQLite and SQL Server drivers.",
+    "topics": [
+      "database",
+      "go",
+      "golang",
+      "gorm",
+      "mysql",
+      "orm",
+      "orm-library",
+      "ormy",
+      "postgresql",
+      "sql",
+      "sqlite",
+      "sqlserver"
+    ],
+    "html_url": "https://github.com/ormy-go/ormy",
+    "stargazers_count": 13,
+    "language": "Go",
+    "forks_count": 4,
+    "open_issues_count": 11,
+    "created_at": "2026-12-01T06:47:08Z",
+    "updated_at": "2026-12-08T00:43:05Z",
+    "pushed_at": "2026-12-08T00:41:35Z"
+  },
+  {
+    "id": 1483853824,
+    "name": "burrowdb",
+    "full_name": "test-zeus-ai/burrowdb",
+    "owner": {
+      "login": "test-zeus-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/178647201?v=4"
+    },
+    "description": "PocketBase on PostgreSQL, scaled out. Same API, dashboard, SDKs and JS hooks, with many replicas, realtime across all of them, and one-command deploys to Docker, Kubernetes, AWS, GCP and Azure.",
+    "topics": [
+      "baas",
+      "backend",
+      "database",
+      "firebase-alternative",
+      "golang",
+      "helm",
+      "horizontal-scaling",
+      "kubernetes",
+      "mcp",
+      "open-source",
+      "pocketbase",
+      "postgres",
+      "postgresql",
+      "realtime",
+      "self-hosted",
+      "supabase-alternative"
+    ],
+    "html_url": "https://github.com/test-zeus-ai/burrowdb",
+    "stargazers_count": 10,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T18:12:28Z",
+    "updated_at": "2026-12-07T10:43:00Z",
+    "pushed_at": "2026-12-05T10:55:17Z"
+  },
+  {
+    "id": 1480651351,
+    "name": "PrepStack",
+    "full_name": "jeetsavsani1173/PrepStack",
+    "owner": {
+      "login": "jeetsavsani1173",
+      "avatar_url": "https://avatars.githubusercontent.com/u/87079541?v=4"
+    },
+    "description": "A developer's personal knowledge and interview revision library.",
+    "topics": [
+      "backend-development",
+      "cloud-computing",
+      "database",
+      "devops",
+      "front-end-development",
+      "interview-knowledgebase",
+      "interview-preparation",
+      "interview-questions",
+      "software-engineering"
+    ],
+    "html_url": "https://github.com/jeetsavsani1173/PrepStack",
+    "stargazers_count": 7,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T11:40:45Z",
+    "updated_at": "2026-12-04T03:13:16Z",
+    "pushed_at": "2026-12-04T08:40:06Z"
+  },
+  {
+    "id": 1478886210,
+    "name": "TinyDB",
+    "full_name": "DakshSingh-GitHub/TinyDB",
+    "owner": {
+      "login": "DakshSingh-GitHub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89600673?v=4"
+    },
+    "description": "TinyDB is a zero-dependency C++23 embedded ACID relational database engine built from scratch. It features 4KB slotted pages with forwarding pointers, an RAII page-latched buffer pool, CRC32 WAL with ARIES-style crash recovery, disk-backed B+ Tree indexes, a Volcano SQL engine, and an interactive CLI.",
+    "topics": [
+      "cpp23",
+      "database",
+      "system-design"
+    ],
+    "html_url": "https://github.com/DakshSingh-GitHub/TinyDB",
+    "stargazers_count": 6,
+    "language": "C++",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T06:11:02Z",
+    "updated_at": "2026-12-03T17:51:48Z",
+    "pushed_at": "2026-12-06T14:48:20Z"
+  },
+  {
+    "id": 1485307350,
+    "name": "pgpressagio",
+    "full_name": "leofmarciano/pgpressagio",
+    "owner": {
+      "login": "leofmarciano",
+      "avatar_url": "https://avatars.githubusercontent.com/u/131293652?v=4"
+    },
+    "description": "Strictly consistent PostgreSQL cache: microsecond reads next to your app, zero stale reads. 12.6× faster reads on Supabase, 4.6× on Aurora, 0 stale in 9.9M checks.",
+    "topics": [
+      "cache",
+      "caching",
+      "consistency",
+      "database",
+      "nodejs",
+      "postgresql",
+      "proxy",
+      "rust"
+    ],
+    "html_url": "https://github.com/leofmarciano/pgpressagio",
+    "stargazers_count": 6,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T02:17:50Z",
+    "updated_at": "2026-12-07T16:21:02Z",
+    "pushed_at": "2026-12-07T15:25:31Z"
+  },
+  {
+    "id": 1481026759,
+    "name": "database-deslop",
+    "full_name": "reylosql/database-deslop",
+    "owner": {
+      "login": "reylosql",
+      "avatar_url": "https://avatars.githubusercontent.com/u/341121079?v=4"
+    },
+    "description": "Agent skill for auditing and designing SQL schemas, migrations, queries, and TypeScript ORM/driver layers across Postgres, MySQL, and SQLite.",
+    "topics": [
+      "agent-skills",
+      "database",
+      "mysql",
+      "orm",
+      "postgresql",
+      "sql",
+      "sqlite",
+      "typescript"
+    ],
+    "html_url": "https://github.com/reylosql/database-deslop",
+    "stargazers_count": 5,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T16:52:00Z",
+    "updated_at": "2026-12-03T18:06:35Z",
+    "pushed_at": "2026-12-07T20:17:55Z"
+  },
+  {
+    "id": 1481379180,
+    "name": "oliviadb",
+    "full_name": "OliviaDB/oliviadb",
+    "owner": {
+      "login": "OliviaDB",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364132304?v=4"
+    },
+    "description": "The hierarchical database that stores your business the way your app sees it. One read per customer, ACID transactions, field-level grants for AI agents, IMS DL/I compatible.",
+    "topics": [
+      "acid",
+      "ai-agents",
+      "cobol",
+      "database",
+      "dli",
+      "hierarchical-database",
+      "ims",
+      "rust"
+    ],
+    "html_url": "https://github.com/OliviaDB/oliviadb",
+    "stargazers_count": 4,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-02T22:41:08Z",
+    "updated_at": "2026-12-04T16:04:46Z",
+    "pushed_at": "2026-12-07T22:04:01Z"
+  },
+  {
+    "id": 1482122064,
+    "name": "cretula",
+    "full_name": "cretula/cretula",
+    "owner": {
+      "login": "cretula",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362214365?v=4"
+    },
+    "description": "Dependency-free Rust storage engine: content-addressed store, Prolly trees, verifiable frozen packs. Standard library only. AGPL-3.0 or commercial license.",
+    "topics": [
+      "content-addressable",
+      "database",
+      "embedded-database",
+      "merkle-tree",
+      "prolly-tree",
+      "rust",
+      "storage-engine"
+    ],
+    "html_url": "https://github.com/cretula/cretula",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T12:40:42Z",
+    "updated_at": "2026-12-04T06:02:03Z",
+    "pushed_at": "2026-12-07T16:17:49Z"
+  },
+  {
+    "id": 1485163468,
+    "name": "ddlgate",
+    "full_name": "QidarSarhan/ddlgate",
+    "owner": {
+      "login": "QidarSarhan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18348217?v=4"
+    },
+    "description": "Lock-risk linter for Laravel and PostgreSQL migrations. Agent Skill + plugin.",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "database",
+      "developer-tools",
+      "gemini-cli",
+      "laravel",
+      "linter",
+      "migrations",
+      "postgresql",
+      "python",
+      "skills-sh",
+      "zero-downtime"
+    ],
+    "html_url": "https://github.com/QidarSarhan/ddlgate",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T22:14:55Z",
+    "updated_at": "2026-12-06T15:58:30Z",
+    "pushed_at": "2026-12-05T23:56:15Z"
+  },
+  {
+    "id": 1482659948,
+    "name": "revertdb",
+    "full_name": "WellyngtomBarcellos/revertdb",
+    "owner": {
+      "login": "WellyngtomBarcellos",
+      "avatar_url": "https://avatars.githubusercontent.com/u/95945231?v=4"
+    },
+    "description": "Versionamento e rollback para banco de dados Mysql",
+    "topics": [
+      "change-data-capture",
+      "database",
+      "history",
+      "mysql",
+      "rollback",
+      "undo",
+      "versioning"
+    ],
+    "html_url": "https://github.com/WellyngtomBarcellos/revertdb",
+    "stargazers_count": 2,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T20:40:24Z",
+    "updated_at": "2026-12-08T01:37:05Z",
+    "pushed_at": "2026-12-07T20:23:08Z"
+  },
+  {
+    "id": 1480592433,
+    "name": "kaleidb",
+    "full_name": "sudiptacmd/kaleidb",
+    "owner": {
+      "login": "sudiptacmd",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56980003?v=4"
+    },
+    "description": "Fast, lightweight, open-source database viewer for SQL, NoSQL, Redis and vector databases, with a built-in MCP server for AI agents.",
+    "topics": [
+      "database",
+      "database-viewer",
+      "mcp",
+      "mongodb",
+      "mysql",
+      "postgresql",
+      "redis",
+      "rust",
+      "sql",
+      "sqlite",
+      "svelte",
+      "tauri",
+      "vector-database"
+    ],
+    "html_url": "https://github.com/sudiptacmd/kaleidb",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T10:46:15Z",
+    "updated_at": "2026-12-02T19:57:38Z",
+    "pushed_at": "2026-12-02T16:24:26Z"
+  },
+  {
+    "id": 1483435355,
+    "name": "PHP-MySQL-Vocational-Training-Center",
+    "full_name": "sajadkalantari40-crypto/PHP-MySQL-Vocational-Training-Center",
+    "owner": {
+      "login": "sajadkalantari40-crypto",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364794564?v=4"
+    },
+    "description": "A Persian vocational training center website built with PHP, MySQL, HTML and CSS. Includes user registration, course management, teacher listings and course enrollment.",
+    "topics": [
+      "course-management",
+      "css",
+      "database",
+      "education-website",
+      "html",
+      "mysql",
+      "persian-website",
+      "php",
+      "php-project",
+      "student-management",
+      "web-development"
+    ],
+    "html_url": "https://github.com/sajadkalantari40-crypto/PHP-MySQL-Vocational-Training-Center",
+    "stargazers_count": 2,
+    "language": "PHP",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T11:50:05Z",
+    "updated_at": "2026-12-04T12:25:38Z",
+    "pushed_at": "2026-12-04T12:07:11Z"
+  },
+  {
+    "id": 1484664810,
+    "name": "dsh-dbcheck",
+    "full_name": "souvc/dsh-dbcheck",
+    "owner": {
+      "login": "souvc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13128267?v=4"
+    },
+    "description": "DeepSeek Harness 数据库巡检插件：只读巡检 MySQL、PostgreSQL、Oracle、SQL Server、MongoDB、达梦、Redis 等 23 种数据库，157 条规则，出健康评分、五维得分、风险清单和修复 SQL；报告导出 Markdown/HTML/Word/PDF，内置五套可交付模板，规则可维护、支持定时巡检。",
+    "topics": [
+      "database",
+      "database-inspection",
+      "database-monitoring",
+      "dba",
+      "deepseek",
+      "devops",
+      "dsh",
+      "health-check",
+      "mongodb",
+      "mysql",
+      "nodejs",
+      "oracle",
+      "plugin",
+      "postgresql",
+      "redis",
+      "sql-server"
+    ],
+    "html_url": "https://github.com/souvc/dsh-dbcheck",
+    "stargazers_count": 2,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T12:39:27Z",
+    "updated_at": "2026-12-05T18:34:01Z",
+    "pushed_at": "2026-12-05T14:25:37Z"
+  },
+  {
+    "id": 1478979506,
+    "name": "medicore-api",
+    "full_name": "umar-sayyed/medicore-api",
+    "owner": {
+      "login": "umar-sayyed",
+      "avatar_url": "https://avatars.githubusercontent.com/u/246535580?v=4"
+    },
+    "description": "A RESTful Patient Management API built with FastAPI, SQLAlchemy, Pydantic and SQLite, featuring CRUD operations, data validation and structured API responses.",
+    "topics": [
+      "api-design",
+      "api-development",
+      "backend-development",
+      "crud",
+      "database",
+      "fastapi",
+      "healthcare",
+      "openapi",
+      "pydantic",
+      "python",
+      "rest-api",
+      "sqlalchemy",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/umar-sayyed/medicore-api",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T07:46:14Z",
+    "updated_at": "2026-12-02T04:29:31Z",
+    "pushed_at": "2026-12-02T06:24:38Z"
+  },
+  {
+    "id": 1481669065,
+    "name": "cscart-autobackup",
+    "full_name": "webgraphiq/cscart-autobackup",
+    "owner": {
+      "login": "webgraphiq",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23551489?v=4"
+    },
+    "description": "Scheduled database backup, optimize, and optional pCloud upload for CS-Cart and Multi-Vendor. Official WebGraphiq listing for Autobackup. This repository does not contain the add-on code.",
+    "topics": [
+      "backup",
+      "cs-cart",
+      "cscart-addon",
+      "cscart-extension",
+      "database",
+      "e-commerce",
+      "multi-vendor",
+      "pcloud"
+    ],
+    "html_url": "https://github.com/webgraphiq/cscart-autobackup",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T05:03:22Z",
+    "updated_at": "2026-12-03T05:05:17Z",
+    "pushed_at": "2026-12-03T05:03:29Z"
+  },
+  {
+    "id": 1480559635,
+    "name": "casSQL",
+    "full_name": "cas1260/casSQL",
+    "owner": {
+      "login": "cas1260",
+      "avatar_url": "https://avatars.githubusercontent.com/u/44868860?v=4"
+    },
+    "description": "Banco de dados relacional em Rust compatível com Microsoft SQL Server (MS-TDS 7.4/8.0, T-SQL, WAL, MVCC, backup .bak) + cas Management Studio",
+    "topics": [
+      "database",
+      "rdbms",
+      "rust",
+      "sql-server",
+      "ssms",
+      "tds",
+      "tsql"
+    ],
+    "html_url": "https://github.com/cas1260/casSQL",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T10:16:18Z",
+    "updated_at": "2026-12-04T16:10:12Z",
+    "pushed_at": "2026-12-04T12:35:21Z"
+  }
+]

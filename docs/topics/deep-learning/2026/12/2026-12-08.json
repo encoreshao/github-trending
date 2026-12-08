@@ -1,0 +1,598 @@
+[
+  {
+    "id": 1479105237,
+    "name": "how-to-train-your-gpt-zh",
+    "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
+    "owner": {
+      "login": "l0K1ngg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/91655766?v=4"
+    },
+    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "topics": [
+      "chinese",
+      "deep-learning",
+      "from-scratch",
+      "gpt",
+      "llm",
+      "lora",
+      "pytorch",
+      "transformer",
+      "tutorial"
+    ],
+    "html_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "stargazers_count": 565,
+    "language": "Jupyter Notebook",
+    "forks_count": 46,
+    "open_issues_count": 1,
+    "created_at": "2026-12-01T09:45:30Z",
+    "updated_at": "2026-12-08T01:55:23Z",
+    "pushed_at": "2026-12-04T08:29:01Z"
+  },
+  {
+    "id": 1485598667,
+    "name": "ai-vision-lab",
+    "full_name": "borealisalastor-byte/ai-vision-lab",
+    "owner": {
+      "login": "borealisalastor-byte",
+      "avatar_url": "https://avatars.githubusercontent.com/u/254399535?v=4"
+    },
+    "description": "Vestra: garment classification you can try in the browser. Fashion-MNIST benchmarks, CNN + TTA ensemble, ONNX + WebAssembly demo.",
+    "topics": [
+      "browser-demo",
+      "cnn",
+      "deep-learning",
+      "fashion-mnist",
+      "github-pages",
+      "image-classification",
+      "keras",
+      "machine-learning",
+      "neural-networks",
+      "onnx",
+      "tensorflow",
+      "vestra",
+      "webassembly"
+    ],
+    "html_url": "https://github.com/borealisalastor-byte/ai-vision-lab",
+    "stargazers_count": 88,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T09:33:49Z",
+    "updated_at": "2026-12-08T01:55:20Z",
+    "pushed_at": "2026-12-08T01:54:21Z"
+  },
+  {
+    "id": 1484821296,
+    "name": "stepzero",
+    "full_name": "petrenk0n/stepzero",
+    "owner": {
+      "login": "petrenk0n",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23615606?v=4"
+    },
+    "description": "Train small LLMs on your own GPU, with lessons and a live dashboard.",
+    "topics": [
+      "deep-learning",
+      "llm",
+      "machine-learning",
+      "pytorch",
+      "rlvr",
+      "transformers"
+    ],
+    "html_url": "https://github.com/petrenk0n/stepzero",
+    "stargazers_count": 24,
+    "language": "TypeScript",
+    "forks_count": 4,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T15:28:40Z",
+    "updated_at": "2026-12-08T01:47:48Z",
+    "pushed_at": "2026-12-07T22:22:32Z"
+  },
+  {
+    "id": 1482551155,
+    "name": "PENNe-pytorch",
+    "full_name": "lucidrains/PENNe-pytorch",
+    "owner": {
+      "login": "lucidrains",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108653?v=4"
+    },
+    "description": "Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+    "topics": [
+      "artificial-intelligence",
+      "biomolecules",
+      "deep-learning",
+      "equivariant-neural-networks"
+    ],
+    "html_url": "https://github.com/lucidrains/PENNe-pytorch",
+    "stargazers_count": 16,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T18:49:22Z",
+    "updated_at": "2026-12-08T01:42:34Z",
+    "pushed_at": "2026-12-06T18:07:47Z"
+  },
+  {
+    "id": 1479401022,
+    "name": "drop-the-ffn",
+    "full_name": "jiaminres/drop-the-ffn",
+    "owner": {
+      "login": "jiaminres",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102413859?v=4"
+    },
+    "description": "A 107M TinyStories Transformer with per-token column attention in place of FFNs. Checkpoint, validation loss and perplexity vs. the official TinyStories-2Layers-33M.",
+    "topics": [
+      "channel-attention",
+      "channel-mixing",
+      "deep-learning",
+      "dynamic-weights",
+      "feed-forward-network",
+      "language-model",
+      "pytorch",
+      "rope",
+      "tinystories",
+      "transformer",
+      "triton"
+    ],
+    "html_url": "https://github.com/jiaminres/drop-the-ffn",
+    "stargazers_count": 14,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T14:08:12Z",
+    "updated_at": "2026-12-06T20:04:43Z",
+    "pushed_at": "2026-12-05T17:22:08Z"
+  },
+  {
+    "id": 1484907786,
+    "name": "colab-gpu-grabber",
+    "full_name": "liraelcelebrate-beep/colab-gpu-grabber",
+    "owner": {
+      "login": "liraelcelebrate-beep",
+      "avatar_url": "https://avatars.githubusercontent.com/u/323435482?v=4"
+    },
+    "description": "⚡ 免油猴一键自动轮换抢 Google Colab H100 / G4 (96GB) / A100 Chrome 扩展，降级秒释放防白扣费 | One-click Colab GPU Grabber Chrome Extension",
+    "topics": [
+      "a100",
+      "chrome-extension",
+      "colab",
+      "deep-learning",
+      "google-colab",
+      "gpu",
+      "h100",
+      "llm",
+      "manifest-v3"
+    ],
+    "html_url": "https://github.com/liraelcelebrate-beep/colab-gpu-grabber",
+    "stargazers_count": 11,
+    "language": "JavaScript",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T17:00:20Z",
+    "updated_at": "2026-12-07T08:17:20Z",
+    "pushed_at": "2026-12-07T15:40:14Z"
+  },
+  {
+    "id": 1484881531,
+    "name": "mimir-visual-decoder",
+    "full_name": "Alpha9584/mimir-visual-decoder",
+    "owner": {
+      "login": "Alpha9584",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65111592?v=4"
+    },
+    "description": "Decoding seen images from 7T fMRI on one consumer GPU (98.5% single-run / 99.2% 10-run 300-way retrieval on NSD)",
+    "topics": [
+      "brain-decoding",
+      "contrastive-learning",
+      "deep-learning",
+      "fmri",
+      "neuroscience",
+      "nsd",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/Alpha9584/mimir-visual-decoder",
+    "stargazers_count": 9,
+    "language": "Jupyter Notebook",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T16:32:17Z",
+    "updated_at": "2026-12-07T09:24:57Z",
+    "pushed_at": "2026-12-07T00:56:37Z"
+  },
+  {
+    "id": 1479419066,
+    "name": "awesome-ml-roadmap",
+    "full_name": "EgeSoysal/awesome-ml-roadmap",
+    "owner": {
+      "login": "EgeSoysal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/209260333?v=4"
+    },
+    "description": "A curated, step-by-step roadmap to learn Artificial Intelligence, Machine Learning, Deep Learning, and LLMs from scratch.",
+    "topics": [
+      "artificial-intelligence",
+      "awesome-list",
+      "deep-learning",
+      "llm",
+      "machine-learning",
+      "roadmap"
+    ],
+    "html_url": "https://github.com/EgeSoysal/awesome-ml-roadmap",
+    "stargazers_count": 7,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T14:22:36Z",
+    "updated_at": "2026-12-02T10:00:51Z",
+    "pushed_at": "2026-12-01T14:43:58Z"
+  },
+  {
+    "id": 1482043410,
+    "name": "VietTrans-model",
+    "full_name": "Mphong-4210/VietTrans-model",
+    "owner": {
+      "login": "Mphong-4210",
+      "avatar_url": "https://avatars.githubusercontent.com/u/236514732?v=4"
+    },
+    "description": "A Deep Learning-based Machine Translation System for Black Tai (Tai Dam) to Vietnamese.",
+    "topics": [
+      "ai",
+      "deep-learning",
+      "low-resource-languages",
+      "translation"
+    ],
+    "html_url": "https://github.com/Mphong-4210/VietTrans-model",
+    "stargazers_count": 7,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T11:27:13Z",
+    "updated_at": "2026-12-05T04:50:13Z",
+    "pushed_at": "2026-12-03T14:12:25Z"
+  },
+  {
+    "id": 1479479222,
+    "name": "dex-mimic-anything",
+    "full_name": "lucidrains/dex-mimic-anything",
+    "owner": {
+      "login": "lucidrains",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108653?v=4"
+    },
+    "description": "Implementation of DexMimicAnything, Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations, out of Wuji Technologies",
+    "topics": [
+      "artficial-intelligence",
+      "deep-learning",
+      "dexterous-manipulation",
+      "mbrl",
+      "world-models"
+    ],
+    "html_url": "https://github.com/lucidrains/dex-mimic-anything",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T15:08:45Z",
+    "updated_at": "2026-12-08T01:45:16Z",
+    "pushed_at": "2026-12-02T16:58:21Z"
+  },
+  {
+    "id": 1481829572,
+    "name": "sanqixian-llm-atlas",
+    "full_name": "XingXingYuoos/sanqixian-llm-atlas",
+    "owner": {
+      "login": "XingXingYuoos",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184952999?v=4"
+    },
+    "description": "三七弦 · 大模型图鉴 — Config- & paper-verified LLM architecture atlas (154 interactive plates, 165-node skill tree, 136-model VRAM/KV-Cache roofline CLI, 7 frontier labs).",
+    "topics": [
+      "ai-engineering",
+      "deep-learning",
+      "deepseek",
+      "kv-cache",
+      "llm",
+      "llm-architecture",
+      "mla",
+      "model-architecture",
+      "moe",
+      "open-source-knowledge-base",
+      "transformer",
+      "vram"
+    ],
+    "html_url": "https://github.com/XingXingYuoos/sanqixian-llm-atlas",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 4,
+    "created_at": "2026-12-03T08:03:19Z",
+    "updated_at": "2026-12-07T17:55:08Z",
+    "pushed_at": "2026-12-07T17:58:43Z"
+  },
+  {
+    "id": 1480964393,
+    "name": "FaceDemo-Android",
+    "full_name": "QazSmartVision-AI/FaceDemo-Android",
+    "owner": {
+      "login": "QazSmartVision-AI",
+      "avatar_url": "https://avatars.githubusercontent.com/u/239261020?v=4"
+    },
+    "description": "Android face recognition SDK demo in Kotlin: face detection, passive face liveness detection (anti-spoofing) and 1:1 / 1:N face matching, 100% on-device and offline. By QazSmartVision.AI, ranked #1 in NIST FRVT (FRTE) 1:1 face recognition.",
+    "topics": [
+      "android",
+      "android-sdk",
+      "biometrics",
+      "computer-vision",
+      "deep-learning",
+      "ekyc",
+      "face-anti-spoofing",
+      "face-detection",
+      "face-identification",
+      "face-liveness-detection",
+      "face-matching",
+      "face-recognition",
+      "face-sdk",
+      "face-verification",
+      "frvt",
+      "kotlin",
+      "liveness-detection",
+      "nist-frte",
+      "nist-frvt",
+      "on-device-ai"
+    ],
+    "html_url": "https://github.com/QazSmartVision-AI/FaceDemo-Android",
+    "stargazers_count": 2,
+    "language": "Kotlin",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T16:01:08Z",
+    "updated_at": "2026-12-07T03:42:56Z",
+    "pushed_at": "2026-12-07T10:15:42Z"
+  },
+  {
+    "id": 1484686952,
+    "name": "Rewave",
+    "full_name": "Wonder505/Rewave",
+    "owner": {
+      "login": "Wonder505",
+      "avatar_url": "https://avatars.githubusercontent.com/u/147254933?v=4"
+    },
+    "description": "Free Windows app to restore MP3/low-bitrate music with AI (Apollo). Восстановление качества музыки",
+    "topics": [
+      "ai",
+      "apollo",
+      "audio-enhancement",
+      "audio-restoration",
+      "deep-learning",
+      "mp3",
+      "music",
+      "pytorch",
+      "windows"
+    ],
+    "html_url": "https://github.com/Wonder505/Rewave",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T13:04:48Z",
+    "updated_at": "2026-12-07T14:53:28Z",
+    "pushed_at": "2026-12-05T13:20:04Z"
+  },
+  {
+    "id": 1479219641,
+    "name": "Thermal-Animal-Detector",
+    "full_name": "Y-K-SAI-SRIKAR/Thermal-Animal-Detector",
+    "owner": {
+      "login": "Y-K-SAI-SRIKAR",
+      "avatar_url": "https://avatars.githubusercontent.com/u/220674894?v=4"
+    },
+    "description": "Thermal Animal Image Classisifier with YOLO v8m.",
+    "topics": [
+      "cnns",
+      "computer-vision",
+      "dagshub",
+      "deep-learning",
+      "deep-neural-networks",
+      "dvc",
+      "fastapi",
+      "gan",
+      "opencv-python",
+      "python",
+      "pytorch",
+      "yolov8"
+    ],
+    "html_url": "https://github.com/Y-K-SAI-SRIKAR/Thermal-Animal-Detector",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T11:30:31Z",
+    "updated_at": "2026-12-03T15:55:08Z",
+    "pushed_at": "2026-12-03T10:48:17Z"
+  },
+  {
+    "id": 1482383967,
+    "name": "wiener-muon",
+    "full_name": "sarsvankelsion/wiener-muon",
+    "owner": {
+      "login": "sarsvankelsion",
+      "avatar_url": "https://avatars.githubusercontent.com/u/242940220?v=4"
+    },
+    "description": "Wiener-Muon: An SVD-Free Polar Matrix Optimizer with Adaptive Tikhonov Regularization (PyTorch + Paper, DOI: 10.5281/zenodo.24818666)",
+    "topics": [
+      "deep-learning",
+      "machine-learning",
+      "muon",
+      "newton-schulz",
+      "optimizer",
+      "pytorch",
+      "stochastic-optimization",
+      "tikhonov-regularization",
+      "wiener-muon"
+    ],
+    "html_url": "https://github.com/sarsvankelsion/wiener-muon",
+    "stargazers_count": 2,
+    "language": "TeX",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T16:17:06Z",
+    "updated_at": "2026-12-04T07:52:37Z",
+    "pushed_at": "2026-12-04T07:52:35Z"
+  },
+  {
+    "id": 1483780439,
+    "name": "fakmat",
+    "full_name": "uldgAli/fakmat",
+    "owner": {
+      "login": "uldgAli",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109755260?v=4"
+    },
+    "description": "FAKMAT: a fast, CPU-friendly license plate reader (ONNX) fine-tuned on real parking-gate traffic. Turkish plates today, many plate types tomorrow.",
+    "topics": [
+      "alpr",
+      "anpr",
+      "computer-vision",
+      "deep-learning",
+      "fast-plate-ocr",
+      "license-plate-recognition",
+      "ocr",
+      "onnx",
+      "parking",
+      "turkish-license-plates"
+    ],
+    "html_url": "https://github.com/uldgAli/fakmat",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T17:01:42Z",
+    "updated_at": "2026-12-07T08:49:27Z",
+    "pushed_at": "2026-12-04T17:02:23Z"
+  },
+  {
+    "id": 1486262537,
+    "name": "AmaFloat",
+    "full_name": "AmaLS367/AmaFloat",
+    "owner": {
+      "login": "AmaLS367",
+      "avatar_url": "https://avatars.githubusercontent.com/u/214008028?v=4"
+    },
+    "description": "Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exact weights, ~33% less weight memory, and faster decoding.",
+    "topics": [
+      "bf16",
+      "cuda",
+      "deep-learning",
+      "entropy-coding",
+      "gpu",
+      "gpu-acceleration",
+      "huffman-coding",
+      "inference-engine",
+      "llm",
+      "llm-inference",
+      "lossless-compression",
+      "machine-learning",
+      "memory-optimization",
+      "mistralrs",
+      "model-compression",
+      "rust",
+      "safetensors",
+      "weight-compression"
+    ],
+    "html_url": "https://github.com/AmaLS367/AmaFloat",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T21:55:55Z",
+    "updated_at": "2026-12-07T17:42:23Z",
+    "pushed_at": "2026-12-07T19:04:32Z"
+  },
+  {
+    "id": 1485644351,
+    "name": "GlucoPRISM",
+    "full_name": "genmilab/GlucoPRISM",
+    "owner": {
+      "login": "genmilab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285129667?v=4"
+    },
+    "description": "GlucoPRISM: a continuous glucose monitoring (CGM) foundation model with protocol-supervised bands. Official code.",
+    "topics": [
+      "cgm",
+      "continuous-glucose-monitoring",
+      "deep-learning",
+      "diabetes",
+      "digital-health",
+      "foundation-model",
+      "glucoprism",
+      "glucose",
+      "healthcare-ai",
+      "medical-ai",
+      "physiological-signals",
+      "pytorch",
+      "time-series",
+      "time-series-foundation-model",
+      "wearables"
+    ],
+    "html_url": "https://github.com/genmilab/GlucoPRISM",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T10:31:20Z",
+    "updated_at": "2026-12-06T12:24:27Z",
+    "pushed_at": "2026-12-06T12:20:42Z"
+  },
+  {
+    "id": 1484385648,
+    "name": "deep-learning-paper-writing",
+    "full_name": "fengyizhou0816/deep-learning-paper-writing",
+    "owner": {
+      "login": "fengyizhou0816",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365096322?v=4"
+    },
+    "description": "A Codex skill for writing and reviewing deep learning papers, from methods and ablations to scientific figures and submission checks.",
+    "topics": [
+      "academic-writing",
+      "codex-skill",
+      "deep-learning",
+      "scientific-writing"
+    ],
+    "html_url": "https://github.com/fengyizhou0816/deep-learning-paper-writing",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T06:41:10Z",
+    "updated_at": "2026-12-05T08:55:22Z",
+    "pushed_at": "2026-12-05T06:41:17Z"
+  },
+  {
+    "id": 1479830475,
+    "name": "Emotion-Detection-Using-BiGRU",
+    "full_name": "Arpitkumar18/Emotion-Detection-Using-BiGRU",
+    "owner": {
+      "login": "Arpitkumar18",
+      "avatar_url": "https://avatars.githubusercontent.com/u/149378301?v=4"
+    },
+    "description": "An NLP-based Emotion Detection System using Bidirectional GRU (BiGRU), Deep Learning, and FastAPI to classify text into six emotion categories: Sadness, Joy, Love, Anger, Fear, and Surprise.",
+    "topics": [
+      "bigru",
+      "deep-learning",
+      "emotion-detection",
+      "fastapi",
+      "gru",
+      "keras",
+      "lstm",
+      "machine-learning",
+      "natural-language-processing-nlp",
+      "python",
+      "rnn",
+      "tensorflow",
+      "text-classification"
+    ],
+    "html_url": "https://github.com/Arpitkumar18/Emotion-Detection-Using-BiGRU",
+    "stargazers_count": 1,
+    "language": "Jupyter Notebook",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-01T20:12:34Z",
+    "updated_at": "2026-12-01T20:28:15Z",
+    "pushed_at": "2026-12-01T20:20:36Z"
+  }
+]
