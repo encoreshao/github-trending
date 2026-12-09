@@ -1,0 +1,600 @@
+[
+  {
+    "id": 1484821296,
+    "name": "stepzero",
+    "full_name": "petrenk0n/stepzero",
+    "owner": {
+      "login": "petrenk0n",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23615606?v=4"
+    },
+    "description": "Train small LLMs on your own hardware, with lessons and a live dashboard.",
+    "topics": [
+      "deep-learning",
+      "llm",
+      "machine-learning",
+      "pytorch",
+      "rlvr",
+      "transformers"
+    ],
+    "html_url": "https://github.com/petrenk0n/stepzero",
+    "stargazers_count": 30,
+    "language": "TypeScript",
+    "forks_count": 4,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T15:28:40Z",
+    "updated_at": "2026-12-08T23:32:14Z",
+    "pushed_at": "2026-12-09T00:25:16Z"
+  },
+  {
+    "id": 1482551155,
+    "name": "PENNe-pytorch",
+    "full_name": "lucidrains/PENNe-pytorch",
+    "owner": {
+      "login": "lucidrains",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108653?v=4"
+    },
+    "description": "Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+    "topics": [
+      "artificial-intelligence",
+      "biomolecules",
+      "deep-learning",
+      "equivariant-neural-networks"
+    ],
+    "html_url": "https://github.com/lucidrains/PENNe-pytorch",
+    "stargazers_count": 16,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T18:49:22Z",
+    "updated_at": "2026-12-08T01:42:34Z",
+    "pushed_at": "2026-12-08T17:46:20Z"
+  },
+  {
+    "id": 1486262537,
+    "name": "AmaFloat",
+    "full_name": "AmaLS367/AmaFloat",
+    "owner": {
+      "login": "AmaLS367",
+      "avatar_url": "https://avatars.githubusercontent.com/u/214008028?v=4"
+    },
+    "description": "Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exact weights, ~33% less weight memory, and faster decoding.",
+    "topics": [
+      "bf16",
+      "cuda",
+      "deep-learning",
+      "entropy-coding",
+      "gpu",
+      "gpu-acceleration",
+      "huffman-coding",
+      "inference-engine",
+      "llm",
+      "llm-inference",
+      "lossless-compression",
+      "machine-learning",
+      "memory-optimization",
+      "mistralrs",
+      "model-compression",
+      "rust",
+      "safetensors",
+      "weight-compression"
+    ],
+    "html_url": "https://github.com/AmaLS367/AmaFloat",
+    "stargazers_count": 16,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-06T21:55:55Z",
+    "updated_at": "2026-12-09T01:20:06Z",
+    "pushed_at": "2026-12-08T19:58:34Z"
+  },
+  {
+    "id": 1484907786,
+    "name": "colab-gpu-grabber",
+    "full_name": "liraelcelebrate-beep/colab-gpu-grabber",
+    "owner": {
+      "login": "liraelcelebrate-beep",
+      "avatar_url": "https://avatars.githubusercontent.com/u/323435482?v=4"
+    },
+    "description": "⚡ 免油猴一键自动轮换抢 Google Colab H100 / G4 (96GB) / A100 Chrome 扩展，降级秒释放防白扣费 | One-click Colab GPU Grabber Chrome Extension",
+    "topics": [
+      "a100",
+      "chrome-extension",
+      "colab",
+      "deep-learning",
+      "google-colab",
+      "gpu",
+      "h100",
+      "llm",
+      "manifest-v3"
+    ],
+    "html_url": "https://github.com/liraelcelebrate-beep/colab-gpu-grabber",
+    "stargazers_count": 13,
+    "language": "JavaScript",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T17:00:20Z",
+    "updated_at": "2026-12-08T14:20:37Z",
+    "pushed_at": "2026-12-08T06:00:04Z"
+  },
+  {
+    "id": 1484881531,
+    "name": "mimir-visual-decoder",
+    "full_name": "Alpha9584/mimir-visual-decoder",
+    "owner": {
+      "login": "Alpha9584",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65111592?v=4"
+    },
+    "description": "Decoding seen images from 7T fMRI on one consumer GPU (98.5% single-run / 99.2% 10-run 300-way retrieval on NSD)",
+    "topics": [
+      "brain-decoding",
+      "contrastive-learning",
+      "deep-learning",
+      "fmri",
+      "neuroscience",
+      "nsd",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/Alpha9584/mimir-visual-decoder",
+    "stargazers_count": 9,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T16:32:17Z",
+    "updated_at": "2026-12-08T23:56:00Z",
+    "pushed_at": "2026-12-09T00:14:56Z"
+  },
+  {
+    "id": 1482043410,
+    "name": "VietTrans-model",
+    "full_name": "Mphong-4210/VietTrans-model",
+    "owner": {
+      "login": "Mphong-4210",
+      "avatar_url": "https://avatars.githubusercontent.com/u/236514732?v=4"
+    },
+    "description": "A Deep Learning-based Machine Translation System for Black Tai (Tai Dam) to Vietnamese.",
+    "topics": [
+      "ai",
+      "deep-learning",
+      "low-resource-languages",
+      "translation"
+    ],
+    "html_url": "https://github.com/Mphong-4210/VietTrans-model",
+    "stargazers_count": 9,
+    "language": null,
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T11:27:13Z",
+    "updated_at": "2026-12-08T16:09:31Z",
+    "pushed_at": "2026-12-03T14:12:25Z"
+  },
+  {
+    "id": 1488931258,
+    "name": "StemsForge",
+    "full_name": "Aaronstanley78/StemsForge",
+    "owner": {
+      "login": "Aaronstanley78",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285165741?v=4"
+    },
+    "description": "AI-powered audio stem separation and multitrack mixer. Extract vocals, drums, bass, guitar and more from audio, video or YouTube. Supports Demucs, BS-Roformer, MVSep and custom models. Portable, cross-platform and CUDA-accelerated.",
+    "topics": [
+      "audio-processing",
+      "audio-source-separation",
+      "bs-roformer",
+      "deep-learning",
+      "demucs",
+      "ffmpeg",
+      "htdemucs",
+      "instrumental",
+      "machine-learning",
+      "multitrack",
+      "mvsep",
+      "source-separation",
+      "stem-separation",
+      "vocal-remover"
+    ],
+    "html_url": "https://github.com/Aaronstanley78/StemsForge",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T19:22:41Z",
+    "updated_at": "2026-12-08T22:44:37Z",
+    "pushed_at": "2026-12-08T19:31:19Z"
+  },
+  {
+    "id": 1481829572,
+    "name": "sanqixian-llm-atlas",
+    "full_name": "XingXingYuoos/sanqixian-llm-atlas",
+    "owner": {
+      "login": "XingXingYuoos",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184952999?v=4"
+    },
+    "description": "三七弦 · 大模型图鉴 — Config- & paper-verified LLM architecture atlas (154 interactive plates, 165-node skill tree, 136-model VRAM/KV-Cache roofline CLI, 7 frontier labs).",
+    "topics": [
+      "ai-engineering",
+      "deep-learning",
+      "deepseek",
+      "kv-cache",
+      "llm",
+      "llm-architecture",
+      "mla",
+      "model-architecture",
+      "moe",
+      "open-source-knowledge-base",
+      "transformer",
+      "vram"
+    ],
+    "html_url": "https://github.com/XingXingYuoos/sanqixian-llm-atlas",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 4,
+    "created_at": "2026-12-03T08:03:19Z",
+    "updated_at": "2026-12-07T17:55:08Z",
+    "pushed_at": "2026-12-07T17:58:43Z"
+  },
+  {
+    "id": 1487853678,
+    "name": "claude-codex-antigravity-workflow",
+    "full_name": "buwenjiayou/claude-codex-antigravity-workflow",
+    "owner": {
+      "login": "buwenjiayou",
+      "avatar_url": "https://avatars.githubusercontent.com/u/163742442?v=4"
+    },
+    "description": "Engineering multi-agent workflow template for deep learning research (Claude + Codex + Antigravity)",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "deep-learning",
+      "multi-agent",
+      "research-workflow"
+    ],
+    "html_url": "https://github.com/buwenjiayou/claude-codex-antigravity-workflow",
+    "stargazers_count": 3,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T02:26:28Z",
+    "updated_at": "2026-12-08T07:28:29Z",
+    "pushed_at": "2026-12-08T02:28:55Z"
+  },
+  {
+    "id": 1480964393,
+    "name": "FaceDemo-Android",
+    "full_name": "QazSmartVision-AI/FaceDemo-Android",
+    "owner": {
+      "login": "QazSmartVision-AI",
+      "avatar_url": "https://avatars.githubusercontent.com/u/239261020?v=4"
+    },
+    "description": "Android face recognition SDK demo in Kotlin: face detection, passive face liveness detection (anti-spoofing) and 1:1 / 1:N face matching, 100% on-device and offline. By QazSmartVision.AI, ranked #1 in NIST FRVT (FRTE) 1:1 face recognition.",
+    "topics": [
+      "android",
+      "android-sdk",
+      "biometrics",
+      "computer-vision",
+      "deep-learning",
+      "ekyc",
+      "face-anti-spoofing",
+      "face-detection",
+      "face-identification",
+      "face-liveness-detection",
+      "face-matching",
+      "face-recognition",
+      "face-sdk",
+      "face-verification",
+      "frvt",
+      "kotlin",
+      "liveness-detection",
+      "nist-frte",
+      "nist-frvt",
+      "on-device-ai"
+    ],
+    "html_url": "https://github.com/QazSmartVision-AI/FaceDemo-Android",
+    "stargazers_count": 2,
+    "language": "Kotlin",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-02T16:01:08Z",
+    "updated_at": "2026-12-07T03:42:56Z",
+    "pushed_at": "2026-12-07T10:15:42Z"
+  },
+  {
+    "id": 1484686952,
+    "name": "Rewave",
+    "full_name": "Wonder505/Rewave",
+    "owner": {
+      "login": "Wonder505",
+      "avatar_url": "https://avatars.githubusercontent.com/u/147254933?v=4"
+    },
+    "description": "Free Windows app to restore MP3/low-bitrate music with AI (Apollo). Восстановление качества музыки",
+    "topics": [
+      "ai",
+      "apollo",
+      "audio-enhancement",
+      "audio-restoration",
+      "deep-learning",
+      "mp3",
+      "music",
+      "pytorch",
+      "windows"
+    ],
+    "html_url": "https://github.com/Wonder505/Rewave",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T13:04:48Z",
+    "updated_at": "2026-12-07T14:53:28Z",
+    "pushed_at": "2026-12-05T13:20:04Z"
+  },
+  {
+    "id": 1485644351,
+    "name": "GlucoPRISM",
+    "full_name": "genmilab/GlucoPRISM",
+    "owner": {
+      "login": "genmilab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285129667?v=4"
+    },
+    "description": "GlucoPRISM: a continuous glucose monitoring (CGM) foundation model with protocol-supervised bands. Official code.",
+    "topics": [
+      "cgm",
+      "continuous-glucose-monitoring",
+      "deep-learning",
+      "diabetes",
+      "digital-health",
+      "foundation-model",
+      "glucoprism",
+      "glucose",
+      "healthcare-ai",
+      "medical-ai",
+      "physiological-signals",
+      "pytorch",
+      "time-series",
+      "time-series-foundation-model",
+      "wearables"
+    ],
+    "html_url": "https://github.com/genmilab/GlucoPRISM",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T10:31:20Z",
+    "updated_at": "2026-12-06T12:24:27Z",
+    "pushed_at": "2026-12-06T12:20:42Z"
+  },
+  {
+    "id": 1484385648,
+    "name": "deep-learning-paper-writing",
+    "full_name": "fengyizhou0816/deep-learning-paper-writing",
+    "owner": {
+      "login": "fengyizhou0816",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365096322?v=4"
+    },
+    "description": "A Codex skill for writing and reviewing deep learning papers, from methods and ablations to scientific figures and submission checks.",
+    "topics": [
+      "academic-writing",
+      "codex-skill",
+      "deep-learning",
+      "scientific-writing"
+    ],
+    "html_url": "https://github.com/fengyizhou0816/deep-learning-paper-writing",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T06:41:10Z",
+    "updated_at": "2026-12-05T08:55:22Z",
+    "pushed_at": "2026-12-05T06:41:17Z"
+  },
+  {
+    "id": 1483233804,
+    "name": "ai-engineering-roadmap-guide",
+    "full_name": "joey114132/ai-engineering-roadmap-guide",
+    "owner": {
+      "login": "joey114132",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63218488?v=4"
+    },
+    "description": "Free visual AI engineering course in English and Korean: 56 Python lessons from ML math to LLMs, RAG and MLOps.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "ai-engineering",
+      "ai-engineering-course",
+      "beginner-friendly",
+      "course",
+      "deep-learning",
+      "education",
+      "from-scratch",
+      "korean",
+      "llm",
+      "machine-learning",
+      "mlops",
+      "numpy",
+      "python",
+      "rag",
+      "tutorial"
+    ],
+    "html_url": "https://github.com/joey114132/ai-engineering-roadmap-guide",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T08:32:40Z",
+    "updated_at": "2026-12-09T01:54:10Z",
+    "pushed_at": "2026-12-06T11:43:44Z"
+  },
+  {
+    "id": 1484912336,
+    "name": "lulouchi-rc4-preview",
+    "full_name": "bluesbeyond/lulouchi-rc4-preview",
+    "owner": {
+      "login": "bluesbeyond",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6971036?v=4"
+    },
+    "description": "Lulouchi is an open-source framework for multi-machine PyTorch training on TB4-connected Apple Silicon Macs using the MPS backend. It measures how each Mac handles the workload to distribute training, and supports checkpoint recovery.",
+    "topics": [
+      "deep-learning",
+      "macos",
+      "metal-performance-shaders",
+      "multi-node-training",
+      "pytorch",
+      "pytorch-mps"
+    ],
+    "html_url": "https://github.com/bluesbeyond/lulouchi-rc4-preview",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T17:05:24Z",
+    "updated_at": "2026-12-08T17:46:05Z",
+    "pushed_at": "2026-12-08T19:52:08Z"
+  },
+  {
+    "id": 1482383967,
+    "name": "wiener-muon",
+    "full_name": "sarsvankelsion/wiener-muon",
+    "owner": {
+      "login": "sarsvankelsion",
+      "avatar_url": "https://avatars.githubusercontent.com/u/242940220?v=4"
+    },
+    "description": "Wiener-Muon: An SVD-Free Polar Matrix Optimizer with Adaptive Tikhonov Regularization (PyTorch + Paper, DOI: 10.5281/zenodo.24818666)",
+    "topics": [
+      "deep-learning",
+      "machine-learning",
+      "muon",
+      "newton-schulz",
+      "optimizer",
+      "pytorch",
+      "stochastic-optimization",
+      "tikhonov-regularization",
+      "wiener-muon"
+    ],
+    "html_url": "https://github.com/sarsvankelsion/wiener-muon",
+    "stargazers_count": 2,
+    "language": "TeX",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T16:17:06Z",
+    "updated_at": "2026-12-04T07:52:37Z",
+    "pushed_at": "2026-12-04T07:52:35Z"
+  },
+  {
+    "id": 1483780439,
+    "name": "fakmat",
+    "full_name": "uldgAli/fakmat",
+    "owner": {
+      "login": "uldgAli",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109755260?v=4"
+    },
+    "description": "FAKMAT: a fast, CPU-friendly license plate reader (ONNX) fine-tuned on real parking-gate traffic. Turkish plates today, many plate types tomorrow.",
+    "topics": [
+      "alpr",
+      "anpr",
+      "computer-vision",
+      "deep-learning",
+      "fast-plate-ocr",
+      "license-plate-recognition",
+      "ocr",
+      "onnx",
+      "parking",
+      "turkish-license-plates"
+    ],
+    "html_url": "https://github.com/uldgAli/fakmat",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T17:01:42Z",
+    "updated_at": "2026-12-07T08:49:27Z",
+    "pushed_at": "2026-12-04T17:02:23Z"
+  },
+  {
+    "id": 1483150100,
+    "name": "show-attend-and-tell-pytorch",
+    "full_name": "bentanfousk/show-attend-and-tell-pytorch",
+    "owner": {
+      "login": "bentanfousk",
+      "avatar_url": "https://avatars.githubusercontent.com/u/124530727?v=4"
+    },
+    "description": "PyTorch reproduction and extension of Show, Attend and Tell (ICML 2015). Five image captioning architectures with visual attention, REINFORCE, encoder fine-tuning, GRU and BLEU evaluation on Flickr8k.",
+    "topics": [
+      "attention-mechanism",
+      "computer-vision",
+      "deep-learning",
+      "flickr8k",
+      "image-captioning",
+      "multimodal-ai",
+      "nlp",
+      "paper-reproduction",
+      "pytorch",
+      "reinforcement-learning",
+      "transfer-learning"
+    ],
+    "html_url": "https://github.com/bentanfousk/show-attend-and-tell-pytorch",
+    "stargazers_count": 1,
+    "language": "Jupyter Notebook",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T07:03:43Z",
+    "updated_at": "2026-12-04T07:13:34Z",
+    "pushed_at": "2026-12-04T07:07:03Z"
+  },
+  {
+    "id": 1484511914,
+    "name": "ML-DeepLearning-Journey",
+    "full_name": "PREM-GUPTA1001/ML-DeepLearning-Journey",
+    "owner": {
+      "login": "PREM-GUPTA1001",
+      "avatar_url": "https://avatars.githubusercontent.com/u/186826153?v=4"
+    },
+    "description": "My journey into Machine Learning and Deep Learning through Python, NumPy, mathematical foundations, and hands-on algorithm implementations from scratch.",
+    "topics": [
+      "algorithms",
+      "artificial-intelligence",
+      "deep-learning",
+      "machine-learning",
+      "neural-networks",
+      "neural-networks-and-deep-learning",
+      "numpy-library",
+      "python"
+    ],
+    "html_url": "https://github.com/PREM-GUPTA1001/ML-DeepLearning-Journey",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T09:31:17Z",
+    "updated_at": "2026-12-08T14:17:41Z",
+    "pushed_at": "2026-12-05T09:39:35Z"
+  },
+  {
+    "id": 1489035849,
+    "name": "EDIT-Med",
+    "full_name": "HoujiDu/EDIT-Med",
+    "owner": {
+      "login": "HoujiDu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/195012318?v=4"
+    },
+    "description": "Official code for \"EDIT-Med: Prescription Editing Decisions Informed by Individualized Context and Cohort Transition Memory\" (AAAI 2027).",
+    "topics": [
+      "aaai-2027",
+      "deep-learning",
+      "electronic-health-records",
+      "healthcare",
+      "medication-recommendation",
+      "mimic-iii",
+      "mimic-iv",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/HoujiDu/EDIT-Med",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T21:09:44Z",
+    "updated_at": "2026-12-08T22:13:53Z",
+    "pushed_at": "2026-12-08T22:25:52Z"
+  }
+]
