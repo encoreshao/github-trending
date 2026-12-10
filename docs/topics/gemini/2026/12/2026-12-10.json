@@ -1,0 +1,620 @@
+[
+  {
+    "id": 1489850156,
+    "name": "langcore-live2d-studio",
+    "full_name": "Misakago/langcore-live2d-studio",
+    "owner": {
+      "login": "Misakago",
+      "avatar_url": "https://avatars.githubusercontent.com/u/114428061?v=4"
+    },
+    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "topics": [
+      "2d-animation",
+      "agent-skills",
+      "ai-agent",
+      "anime",
+      "arkit",
+      "avatar",
+      "cloudflare-workers",
+      "face-tracking",
+      "gemini",
+      "live2d",
+      "mediapipe",
+      "nano-banana-3",
+      "physics",
+      "react",
+      "typescript",
+      "vtuber",
+      "webgl2",
+      "zero-sdk"
+    ],
+    "html_url": "https://github.com/Misakago/langcore-live2d-studio",
+    "stargazers_count": 461,
+    "language": "TypeScript",
+    "forks_count": 52,
+    "open_issues_count": 1,
+    "created_at": "2026-12-09T12:17:22Z",
+    "updated_at": "2026-12-10T01:59:27Z",
+    "pushed_at": "2026-12-10T01:57:00Z"
+  },
+  {
+    "id": 1485631751,
+    "name": "GemBridge",
+    "full_name": "mingzi206-gh/GemBridge",
+    "owner": {
+      "login": "mingzi206-gh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/227419298?v=4"
+    },
+    "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "developer-tools",
+      "gemini",
+      "mcp",
+      "oauth2",
+      "sqlite",
+      "tailscale",
+      "tailscale-funnel"
+    ],
+    "html_url": "https://github.com/mingzi206-gh/GemBridge",
+    "stargazers_count": 248,
+    "language": "Python",
+    "forks_count": 29,
+    "open_issues_count": 5,
+    "created_at": "2026-12-06T10:15:39Z",
+    "updated_at": "2026-12-10T01:47:24Z",
+    "pushed_at": "2026-12-09T16:51:08Z"
+  },
+  {
+    "id": 1487020832,
+    "name": "gemini-chan-antigravity-pet",
+    "full_name": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
+    "owner": {
+      "login": "OrangeOrcaDraws",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364693448?v=4"
+    },
+    "description": "Gemini-chan native sidebar & desktop pet plugin for Google Antigravity — 29 VP9 WebM animations, live Model Quota & CTX dual rings, EN/中文/日本語, zero prompt tokens.",
+    "topics": [
+      "ai-companion",
+      "anime",
+      "antigravity",
+      "coding-companion",
+      "desktop-pet",
+      "electron",
+      "gemini"
+    ],
+    "html_url": "https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet",
+    "stargazers_count": 207,
+    "language": "JavaScript",
+    "forks_count": 13,
+    "open_issues_count": 5,
+    "created_at": "2026-12-07T12:33:57Z",
+    "updated_at": "2026-12-09T23:46:07Z",
+    "pushed_at": "2026-12-09T13:12:38Z"
+  },
+  {
+    "id": 1484164857,
+    "name": "gemini-desktop-commander-mcp",
+    "full_name": "kuraneko1/gemini-desktop-commander-mcp",
+    "owner": {
+      "login": "kuraneko1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/98832587?v=4"
+    },
+    "description": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
+    "topics": [
+      "desktop-commander",
+      "gemini",
+      "mcp",
+      "oauth2",
+      "tailscale"
+    ],
+    "html_url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+    "stargazers_count": 195,
+    "language": "Python",
+    "forks_count": 18,
+    "open_issues_count": 2,
+    "created_at": "2026-12-05T00:51:42Z",
+    "updated_at": "2026-12-09T21:56:57Z",
+    "pushed_at": "2026-12-05T17:40:56Z"
+  },
+  {
+    "id": 1488294234,
+    "name": "Antigravity-Chrome",
+    "full_name": "AIFansX/Antigravity-Chrome",
+    "owner": {
+      "login": "AIFansX",
+      "avatar_url": "https://avatars.githubusercontent.com/u/246532782?v=4"
+    },
+    "description": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
+    "topics": [
+      "antigravity",
+      "browser-automation",
+      "chrome-extension",
+      "claude",
+      "codex",
+      "cursor",
+      "gemini",
+      "google-antigravity",
+      "manifest-v3",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "security",
+      "token-saving",
+      "zero-dependencies"
+    ],
+    "html_url": "https://github.com/AIFansX/Antigravity-Chrome",
+    "stargazers_count": 121,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T10:20:32Z",
+    "updated_at": "2026-12-09T17:18:09Z",
+    "pushed_at": "2026-12-09T13:40:52Z"
+  },
+  {
+    "id": 1489916338,
+    "name": "AI-SDK-TypeScript-Toolkit",
+    "full_name": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
+    "owner": {
+      "login": "NavyAccountant",
+      "avatar_url": "https://avatars.githubusercontent.com/u/342877634?v=4"
+    },
+    "description": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
+    "topics": [
+      "ai-agents",
+      "ai-sdk",
+      "angular",
+      "anthropic",
+      "artificial-intelligence",
+      "chatbot",
+      "gemini",
+      "generative-ai",
+      "generative-ui",
+      "javascript",
+      "language-model",
+      "llm",
+      "nextjs",
+      "nodejs",
+      "openai",
+      "react",
+      "svelte",
+      "typescript",
+      "vercel",
+      "vue"
+    ],
+    "html_url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+    "stargazers_count": 116,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T13:14:37Z",
+    "updated_at": "2026-12-09T17:45:48Z",
+    "pushed_at": "2026-12-09T13:15:07Z"
+  },
+  {
+    "id": 1489916287,
+    "name": "TanStack-AI-SDK",
+    "full_name": "Manevoappraise/TanStack-AI-SDK",
+    "owner": {
+      "login": "Manevoappraise",
+      "avatar_url": "https://avatars.githubusercontent.com/u/342862380?v=4"
+    },
+    "description": "TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "ai-sdk",
+      "anthropic",
+      "chatbot",
+      "function-calling",
+      "gemini",
+      "generative-ai",
+      "llm",
+      "multimodal",
+      "openai",
+      "react",
+      "solidjs",
+      "streaming",
+      "svelte",
+      "tanstack",
+      "tool-calling",
+      "typescript",
+      "typescript-sdk",
+      "vue"
+    ],
+    "html_url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
+    "stargazers_count": 116,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T13:14:34Z",
+    "updated_at": "2026-12-09T17:45:48Z",
+    "pushed_at": "2026-12-09T13:14:54Z"
+  },
+  {
+    "id": 1489916727,
+    "name": "AI-SDK-App-Toolkit",
+    "full_name": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+    "owner": {
+      "login": "PatrolNinjaVelocity",
+      "avatar_url": "https://avatars.githubusercontent.com/u/342862935?v=4"
+    },
+    "description": "AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.",
+    "topics": [
+      "ai-agents",
+      "ai-sdk",
+      "angular",
+      "anthropic",
+      "artificial-intelligence",
+      "chatbot",
+      "gemini",
+      "generative-ai",
+      "generative-ui",
+      "javascript",
+      "language-model",
+      "llm",
+      "nextjs",
+      "nodejs",
+      "openai",
+      "react",
+      "svelte",
+      "typescript",
+      "vercel",
+      "vue"
+    ],
+    "html_url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+    "stargazers_count": 116,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T13:14:57Z",
+    "updated_at": "2026-12-09T17:45:49Z",
+    "pushed_at": "2026-12-09T13:15:18Z"
+  },
+  {
+    "id": 1489916291,
+    "name": "TanStack-AI-Toolkit",
+    "full_name": "MayorBurst81/TanStack-AI-Toolkit",
+    "owner": {
+      "login": "MayorBurst81",
+      "avatar_url": "https://avatars.githubusercontent.com/u/342881251?v=4"
+    },
+    "description": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "ai-sdk",
+      "anthropic",
+      "chatbot",
+      "function-calling",
+      "gemini",
+      "generative-ai",
+      "llm",
+      "multimodal",
+      "openai",
+      "react",
+      "solidjs",
+      "streaming",
+      "svelte",
+      "tanstack",
+      "tool-calling",
+      "typescript",
+      "typescript-sdk",
+      "vue"
+    ],
+    "html_url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+    "stargazers_count": 116,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T13:14:34Z",
+    "updated_at": "2026-12-09T17:45:48Z",
+    "pushed_at": "2026-12-09T13:14:57Z"
+  },
+  {
+    "id": 1486700121,
+    "name": "antigravity-kit",
+    "full_name": "vittoriocompagno/antigravity-kit",
+    "owner": {
+      "login": "vittoriocompagno",
+      "avatar_url": "https://avatars.githubusercontent.com/u/111849215?v=4"
+    },
+    "description": "Lifecycle hooks, shell guardrails, local output compression, and optional T3 Code compaction/sync for Antigravity",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "cli",
+      "context-management",
+      "developer-tools",
+      "gemini",
+      "hooks",
+      "t3-code"
+    ],
+    "html_url": "https://github.com/vittoriocompagno/antigravity-kit",
+    "stargazers_count": 71,
+    "language": "Python",
+    "forks_count": 6,
+    "open_issues_count": 1,
+    "created_at": "2026-12-07T07:33:37Z",
+    "updated_at": "2026-12-09T08:50:36Z",
+    "pushed_at": "2026-12-08T20:52:10Z"
+  },
+  {
+    "id": 1486651419,
+    "name": "antigravity-orange-book",
+    "full_name": "alchaincyf/antigravity-orange-book",
+    "owner": {
+      "login": "alchaincyf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/127714341?v=4"
+    },
+    "description": "Google Antigravity从入门到上手 · 橙皮书系列 · 用一个小网站从零做到上线的agent工具实战手册",
+    "topics": [
+      "agentic-coding",
+      "ai-coding",
+      "antigravity",
+      "ebook",
+      "epub",
+      "gemini",
+      "google-antigravity",
+      "huasheng",
+      "orange-book",
+      "pdf",
+      "tutorial"
+    ],
+    "html_url": "https://github.com/alchaincyf/antigravity-orange-book",
+    "stargazers_count": 53,
+    "language": null,
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-07T06:43:27Z",
+    "updated_at": "2026-12-10T01:36:09Z",
+    "pushed_at": "2026-12-08T04:46:05Z"
+  },
+  {
+    "id": 1483617866,
+    "name": "dinggao-ui",
+    "full_name": "VaneAi888/dinggao-ui",
+    "owner": {
+      "login": "VaneAi888",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232833598?v=4"
+    },
+    "description": "12 zero-dependency, 60fps WebGL2 liquid glass & Canvas UI motion finals (MIT) built for Gemini, Grok Build (ex-Cursor), and Claude Code.",
+    "topics": [
+      "canvas-2d",
+      "claude-code",
+      "cursor",
+      "frontend",
+      "gemini",
+      "grok-build",
+      "html-css-javascript",
+      "liquid-glass",
+      "micro-interactions",
+      "motion-design",
+      "shaders",
+      "ui-components",
+      "webgl2",
+      "zero-dependency"
+    ],
+    "html_url": "https://github.com/VaneAi888/dinggao-ui",
+    "stargazers_count": 51,
+    "language": "HTML",
+    "forks_count": 5,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T14:37:50Z",
+    "updated_at": "2026-12-09T21:48:07Z",
+    "pushed_at": "2026-12-05T20:47:58Z"
+  },
+  {
+    "id": 1483151710,
+    "name": "ink-and-motion",
+    "full_name": "Yuchi-Wang02/ink-and-motion",
+    "owner": {
+      "login": "Yuchi-Wang02",
+      "avatar_url": "https://avatars.githubusercontent.com/u/287413255?v=4"
+    },
+    "description": "Art direction for visual AI agents. Find the idea that holds a scene together, learn from real prompts and drawings, and turn the idea into a working interaction.",
+    "topics": [
+      "agent-skills",
+      "art-direction",
+      "claude-code",
+      "codex",
+      "gemini",
+      "illustration",
+      "prompt-engineering",
+      "visual-storytelling"
+    ],
+    "html_url": "https://github.com/Yuchi-Wang02/ink-and-motion",
+    "stargazers_count": 50,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T07:05:25Z",
+    "updated_at": "2026-12-08T17:12:12Z",
+    "pushed_at": "2026-12-09T20:13:52Z"
+  },
+  {
+    "id": 1481729887,
+    "name": "gemini-4-live-real-time-ai-voice-overseas-customer-service-guide",
+    "full_name": "ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide",
+    "owner": {
+      "login": "ritaxavier765-prog",
+      "avatar_url": "https://avatars.githubusercontent.com/u/328988647?v=4"
+    },
+    "description": "Google Gemini 4 Live 将实时语音响应延迟降低至约 0.39 秒，AI 客服正在从简单的文字问答转向实时沟通。对于跨境电商和出海团队来说，低成本、多语言客服可能成为下一阶段的效率突破口。",
+    "topics": [
+      "ai",
+      "coregold",
+      "gemini",
+      "vcc",
+      "visa"
+    ],
+    "html_url": "https://github.com/ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide",
+    "stargazers_count": 44,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T06:17:33Z",
+    "updated_at": "2026-12-09T10:26:30Z",
+    "pushed_at": "2026-12-03T06:20:40Z"
+  },
+  {
+    "id": 1481714367,
+    "name": "-ai-trends-december-3-2026-gemini-live-ai-agents-overseas-business",
+    "full_name": "blessingyakubu400-art/-ai-trends-december-3-2026-gemini-live-ai-agents-overseas-business",
+    "owner": {
+      "login": "blessingyakubu400-art",
+      "avatar_url": "https://avatars.githubusercontent.com/u/349691743?v=4"
+    },
+    "description": "12月3日，AI 行业迎来多项新进展：Google 发布 Gemini 4 Live 实时语音模型，OpenAI 扩大 Dots 智能代理的全球开放范围，Amazon 推出开源编程模型 Ergo，AI 正从简单的聊天工具逐渐转向能够理解、沟通和执行任务的智能助手。",
+    "topics": [
+      "coregold",
+      "gemini",
+      "openai",
+      "openapi"
+    ],
+    "html_url": "https://github.com/blessingyakubu400-art/-ai-trends-december-3-2026-gemini-live-ai-agents-overseas-business",
+    "stargazers_count": 44,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T05:59:40Z",
+    "updated_at": "2026-12-09T10:26:59Z",
+    "pushed_at": "2026-12-03T06:04:41Z"
+  },
+  {
+    "id": 1483100457,
+    "name": "coregold-usdt-vcc-google-gemini-4-live-proactive-vision-api-billing-guide",
+    "full_name": "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-google-gemini-4-live-proactive-vision-api-billing-guide",
+    "owner": {
+      "login": "erickluna015kmparaviaje374-crypto",
+      "avatar_url": "https://avatars.githubusercontent.com/u/329006965?v=4"
+    },
+    "description": "谷歌推出 Gemini 4 Live，开启高思考模式首字音频延迟仅 0.39 秒并具备“主动视觉”能力——拓展聊聊实时语音与视觉流高频消耗 Token 时，开发者如何用 CoreGold 虚拟卡 稳过美区网关并做好单卡预算控制。",
+    "topics": [
+      "api",
+      "coregold",
+      "gemini",
+      "google",
+      "vcc",
+      "visio",
+      "vision"
+    ],
+    "html_url": "https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-google-gemini-4-live-proactive-vision-api-billing-guide",
+    "stargazers_count": 43,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T06:09:21Z",
+    "updated_at": "2026-12-09T10:31:48Z",
+    "pushed_at": "2026-12-04T06:11:47Z"
+  },
+  {
+    "id": 1484575107,
+    "name": "open-computeruse",
+    "full_name": "Sakura-0311/open-computeruse",
+    "owner": {
+      "login": "Sakura-0311",
+      "avatar_url": "https://avatars.githubusercontent.com/u/327952375?v=4"
+    },
+    "description": "Windows desktop automation over MCP with safe daily and locally gated Full Access modes.",
+    "topics": [
+      "chrome-extension",
+      "computer-use",
+      "desktop-automation",
+      "edge-extension",
+      "gemini",
+      "mcp",
+      "mcp-server",
+      "streamable-http",
+      "windows",
+      "windows-automation"
+    ],
+    "html_url": "https://github.com/Sakura-0311/open-computeruse",
+    "stargazers_count": 43,
+    "language": "Python",
+    "forks_count": 2,
+    "open_issues_count": 1,
+    "created_at": "2026-12-05T10:49:44Z",
+    "updated_at": "2026-12-09T11:04:11Z",
+    "pushed_at": "2026-12-09T09:34:44Z"
+  },
+  {
+    "id": 1481744240,
+    "name": "gemini-live-translation-ai-cross-border-business-communication",
+    "full_name": "jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication",
+    "owner": {
+      "login": "jmarianodaa-ctrl",
+      "avatar_url": "https://avatars.githubusercontent.com/u/328989568?v=4"
+    },
+    "description": "Gemini 4 Live Translate 将实时语音翻译延伸到更多语言和使用场景，跨境团队未来不一定需要为每一种语言配置专门人员，但 AI 工具背后的订阅、API 和支付成本也需要提前规划。",
+    "topics": [
+      "ai",
+      "api",
+      "coregold",
+      "gemini"
+    ],
+    "html_url": "https://github.com/jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication",
+    "stargazers_count": 43,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T06:33:50Z",
+    "updated_at": "2026-12-09T10:26:57Z",
+    "pushed_at": "2026-12-03T06:35:51Z"
+  },
+  {
+    "id": 1481916392,
+    "name": "coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide",
+    "full_name": "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide",
+    "owner": {
+      "login": "erickluna015kmparaviaje374-crypto",
+      "avatar_url": "https://avatars.githubusercontent.com/u/329006965?v=4"
+    },
+    "description": "Payment declines on AI subscriptions, cloud servers, and global SaaS platforms are often caused by billing address mismatches, missing balance buffers, or scattered card setups rather than a bad card—see how CoreGold US-issued virtual cards funded via USDT",
+    "topics": [
+      "ai",
+      "coregold",
+      "gemini",
+      "openai",
+      "vcc",
+      "visa"
+    ],
+    "html_url": "https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide",
+    "stargazers_count": 42,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T09:27:24Z",
+    "updated_at": "2026-12-09T10:31:54Z",
+    "pushed_at": "2026-12-03T09:37:02Z"
+  },
+  {
+    "id": 1481816382,
+    "name": "coregold-usdt-vcc-standard-credit-card-vs-prepaid-virtual-card-guide",
+    "full_name": "beombeim-alt/coregold-usdt-vcc-standard-credit-card-vs-prepaid-virtual-card-guide",
+    "owner": {
+      "login": "beombeim-alt",
+      "avatar_url": "https://avatars.githubusercontent.com/u/328998177?v=4"
+    },
+    "description": "3 分钟看懂标准信用卡与预付费虚拟卡的核心区别——结合 CoreGold 对比海报，拆解为什么订阅 ChatGPT、Claude、Gemini、Cursor、购买 AWS / Google Cloud 与海外 SaaS 时，预付费虚拟卡在 预算隔离、隐私保护与灵活便捷 上更有优势，并附上从零开卡与绑钱包教程",
+    "topics": [
+      "aws",
+      "coregold",
+      "gemini",
+      "saas",
+      "vcc",
+      "visa"
+    ],
+    "html_url": "https://github.com/beombeim-alt/coregold-usdt-vcc-standard-credit-card-vs-prepaid-virtual-card-guide",
+    "stargazers_count": 42,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-03T07:49:50Z",
+    "updated_at": "2026-12-09T10:31:50Z",
+    "pushed_at": "2026-12-03T07:51:22Z"
+  }
+]
