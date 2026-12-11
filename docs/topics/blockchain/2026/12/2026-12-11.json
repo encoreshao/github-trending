@@ -1,0 +1,596 @@
+[
+  {
+    "id": 1484599603,
+    "name": "post-quantum-cryptography-rs",
+    "full_name": "mogons/post-quantum-cryptography-rs",
+    "owner": {
+      "login": "mogons",
+      "avatar_url": "https://avatars.githubusercontent.com/u/125123579?v=4"
+    },
+    "description": "Post Quantum Engineer, Developer, Quantum Resistance. Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels",
+    "topics": [
+      "blockchain",
+      "crypto-library",
+      "cryptography",
+      "post-quantum-cryptography",
+      "pqc",
+      "quantum-resistant",
+      "rust",
+      "security"
+    ],
+    "html_url": "https://github.com/mogons/post-quantum-cryptography-rs",
+    "stargazers_count": 214,
+    "language": "Rust",
+    "forks_count": 95,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T11:20:47Z",
+    "updated_at": "2026-12-10T04:37:24Z",
+    "pushed_at": "2026-12-05T12:31:45Z"
+  },
+  {
+    "id": 1483859781,
+    "name": "scruple",
+    "full_name": "scruple-money/scruple",
+    "owner": {
+      "login": "scruple-money",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364895086?v=4"
+    },
+    "description": "Scruple (XSL / ℈) — minimalist, post-quantum (SQIsign + RandomX) UTXO cryptocurrency node and desktop wallet",
+    "topics": [
+      "blockchain",
+      "cryptocurrency",
+      "post-quantum",
+      "randomx",
+      "rust",
+      "sqisign",
+      "utxo",
+      "wallet"
+    ],
+    "html_url": "https://github.com/scruple-money/scruple",
+    "stargazers_count": 11,
+    "language": "Rust",
+    "forks_count": 3,
+    "open_issues_count": 3,
+    "created_at": "2026-12-04T18:18:31Z",
+    "updated_at": "2026-12-10T04:47:58Z",
+    "pushed_at": "2026-12-10T05:18:13Z"
+  },
+  {
+    "id": 1483626282,
+    "name": "ph-blockchain",
+    "full_name": "paulfxyz/ph-blockchain",
+    "owner": {
+      "login": "paulfxyz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41485648?v=4"
+    },
+    "description": "😼 The Product Hunt Blockchain — Public upvote ledger + open Kitty Count algorithm. Unofficial MIT proposal.",
+    "topics": [
+      "blockchain",
+      "merkle-tree",
+      "open-source",
+      "producthunt",
+      "transparency-log"
+    ],
+    "html_url": "https://github.com/paulfxyz/ph-blockchain",
+    "stargazers_count": 2,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T14:45:02Z",
+    "updated_at": "2026-12-05T11:46:00Z",
+    "pushed_at": "2026-12-05T11:45:46Z"
+  },
+  {
+    "id": 1485817343,
+    "name": "pq-sentinel",
+    "full_name": "dmeesy/pq-sentinel",
+    "owner": {
+      "login": "dmeesy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/110477638?v=4"
+    },
+    "description": "Post-Quantum BTC/ETH pubkey exposure scanner (Shor's algorithm defense for 1.72M+ P2PK & spent EOA), millisecond Mempool whale sniffer & zero-trust auto-hedger. 链上抗量子(Shor算法)公钥暴露体检、172万+早期BTC及ETH巨鲸Mempool毫秒级嗅探与零信任本地自动对冲风控引擎。",
+    "topics": [
+      "auto-hedging",
+      "binance-api",
+      "bitcoin",
+      "blockchain",
+      "blockchain-security",
+      "bybit-api",
+      "crypto-risk",
+      "defi-security",
+      "ecdsa",
+      "ethereum",
+      "mempool",
+      "okx-api",
+      "post-quantum-cryptography",
+      "quantitative-trading",
+      "quantum-security",
+      "web3-security",
+      "whale-alert",
+      "zero-trust"
+    ],
+    "html_url": "https://github.com/dmeesy/pq-sentinel",
+    "stargazers_count": 1,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T13:46:50Z",
+    "updated_at": "2026-12-06T16:07:13Z",
+    "pushed_at": "2026-12-06T15:57:37Z"
+  },
+  {
+    "id": 1486069247,
+    "name": "blockchain-rs",
+    "full_name": "alex-quiterio/blockchain-rs",
+    "owner": {
+      "login": "alex-quiterio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1288959?v=4"
+    },
+    "description": "A small, readable cryptocurrency in Rust: proof of work or proof of stake, signing in the browser, fees, peers that gossip and sync, and a web UI that explains every block.",
+    "topics": [
+      "axum",
+      "blockchain",
+      "cryptocurrency",
+      "domain-driven-design",
+      "learning-project",
+      "peer-to-peer",
+      "proof-of-stake",
+      "proof-of-work",
+      "rust",
+      "webcrypto"
+    ],
+    "html_url": "https://github.com/alex-quiterio/blockchain-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-06T18:04:01Z",
+    "updated_at": "2026-12-06T20:11:26Z",
+    "pushed_at": "2026-12-06T18:04:10Z"
+  },
+  {
+    "id": 1491698260,
+    "name": "orenvium",
+    "full_name": "orenvium/orenvium",
+    "owner": {
+      "login": "orenvium",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367304500?v=4"
+    },
+    "description": "Orenvium (ORVM) — an independent, open-source Layer 1 blockchain. RandomX Proof of Work, decentralized CPU mining, 23,000,000 ORVM hard cap.",
+    "topics": [
+      "bitcoin-core",
+      "blockchain",
+      "cpu-mining",
+      "cryptocurrency",
+      "layer1",
+      "orenvium",
+      "proof-of-work",
+      "randomx",
+      "utxo"
+    ],
+    "html_url": "https://github.com/orenvium/orenvium",
+    "stargazers_count": 1,
+    "language": "C++",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T18:33:02Z",
+    "updated_at": "2026-12-10T19:48:28Z",
+    "pushed_at": "2026-12-11T01:51:03Z"
+  },
+  {
+    "id": 1482994385,
+    "name": "crypto-whale-monitor",
+    "full_name": "Elsa-is-My-Muse/crypto-whale-monitor",
+    "owner": {
+      "login": "Elsa-is-My-Muse",
+      "avatar_url": "https://avatars.githubusercontent.com/u/168414969?v=4"
+    },
+    "description": "Self-hosted whale alerts and on-chain evidence. Reliable Telegram, exchange flows, bilingual dashboard and a no-key interactive demo.",
+    "topics": [
+      "blockchain",
+      "crypto-monitoring",
+      "cryptocurrency",
+      "docker-compose",
+      "fastapi",
+      "onchain-analysis",
+      "open-source",
+      "postgresql",
+      "self-hosted",
+      "stablecoin",
+      "telegram-bot",
+      "vue3",
+      "websocket",
+      "whale-alert",
+      "whale-tracker"
+    ],
+    "html_url": "https://github.com/Elsa-is-My-Muse/crypto-whale-monitor",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 5,
+    "created_at": "2026-12-04T03:56:52Z",
+    "updated_at": "2026-12-04T12:30:33Z",
+    "pushed_at": "2026-12-04T12:30:31Z"
+  },
+  {
+    "id": 1484072174,
+    "name": "Bitcoin-Quantum-Shield",
+    "full_name": "azenyxx/Bitcoin-Quantum-Shield",
+    "owner": {
+      "login": "azenyxx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/212349354?v=4"
+    },
+    "description": "Open-source research into post-quantum Bitcoin authorization, cryptographic security and quantum-risk mitigation.",
+    "topics": [
+      "bitcoin",
+      "bitcoin-core",
+      "blockchain",
+      "cpp",
+      "cryptography",
+      "open-source",
+      "post-quantum",
+      "post-quantum-cryptography",
+      "pqc",
+      "python",
+      "quantum-security",
+      "rust",
+      "security-research",
+      "slh-dsa"
+    ],
+    "html_url": "https://github.com/azenyxx/Bitcoin-Quantum-Shield",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T22:25:34Z",
+    "updated_at": "2026-12-06T21:01:01Z",
+    "pushed_at": "2026-12-10T20:48:39Z"
+  },
+  {
+    "id": 1490092676,
+    "name": "the-coin",
+    "full_name": "Orstkhoy/the-coin",
+    "owner": {
+      "login": "Orstkhoy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/189783031?v=4"
+    },
+    "description": "The Coin (COIN) - A full-featured Bitcoin-architecture cryptocurrency built from scratch in Rust",
+    "topics": [
+      "android",
+      "bitcoin",
+      "blockchain",
+      "cryptocurrency",
+      "jetpack-compose",
+      "kotlin",
+      "layer-1",
+      "proof-of-work",
+      "rust",
+      "segwit",
+      "taproot",
+      "wallet"
+    ],
+    "html_url": "https://github.com/Orstkhoy/the-coin",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-09T15:34:54Z",
+    "updated_at": "2026-12-10T23:42:29Z",
+    "pushed_at": "2026-12-10T23:46:07Z"
+  },
+  {
+    "id": 1486272045,
+    "name": "quantum-resistant-bitcoin",
+    "full_name": "ElChefZ/quantum-resistant-bitcoin",
+    "owner": {
+      "login": "ElChefZ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/360058350?v=4"
+    },
+    "description": "Toward a Quantum-Resistant Bitcoin Architecture: threats, post-quantum signature options and migration paths, with a plain-language guide in 8 languages.",
+    "topics": [
+      "bip-360",
+      "bitcoin",
+      "blockchain",
+      "cryptocurrency",
+      "cryptography",
+      "ecdsa",
+      "hash-based-signatures",
+      "ml-dsa",
+      "p2mr",
+      "post-quantum-cryptography",
+      "quantum-computing",
+      "quantum-resistant",
+      "research",
+      "schnorr",
+      "secp256k1",
+      "security",
+      "shor-algorithm",
+      "slh-dsa",
+      "taproot"
+    ],
+    "html_url": "https://github.com/ElChefZ/quantum-resistant-bitcoin",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T22:10:01Z",
+    "updated_at": "2026-12-06T23:27:05Z",
+    "pushed_at": "2026-12-06T22:13:14Z"
+  },
+  {
+    "id": 1490574097,
+    "name": "PyChain",
+    "full_name": "VJlanT/PyChain",
+    "owner": {
+      "login": "VJlanT",
+      "avatar_url": "https://avatars.githubusercontent.com/u/129604076?v=4"
+    },
+    "description": "Educational blockchain built from scratch: Flask nodes with proof of work and longest-chain sync, ECDSA-signed product certification and transfer, PostgreSQL and a React frontend.",
+    "topics": [
+      "blockchain",
+      "docker",
+      "ecdsa",
+      "educational",
+      "flask",
+      "learning-project",
+      "postgresql",
+      "proof-of-work",
+      "python",
+      "react",
+      "typescript"
+    ],
+    "html_url": "https://github.com/VJlanT/PyChain",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T23:40:06Z",
+    "updated_at": "2026-12-10T08:09:19Z",
+    "pushed_at": "2026-12-09T23:47:19Z"
+  },
+  {
+    "id": 1485130859,
+    "name": "rj-chain",
+    "full_name": "rjchaingroup/rj-chain",
+    "owner": {
+      "login": "rjchaingroup",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362767259?v=4"
+    },
+    "description": "Post-quantum layer-1 blockchain (ML-DSA, NIST FIPS 204) – coin RJC, testnet",
+    "topics": [
+      "blockchain",
+      "blockchain-technology"
+    ],
+    "html_url": "https://github.com/rjchaingroup/rj-chain",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-05T21:27:51Z",
+    "updated_at": "2026-12-06T18:31:05Z",
+    "pushed_at": "2026-12-06T20:51:52Z"
+  },
+  {
+    "id": 1485478648,
+    "name": "NTon",
+    "full_name": "DotNetTon/NTon",
+    "owner": {
+      "login": "DotNetTon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/178366812?v=4"
+    },
+    "description": "Set of .NET libraries for working with the TON blockchain",
+    "topics": [
+      "blockchain",
+      "dedust",
+      "gram",
+      "jetton",
+      "nft",
+      "sdk",
+      "stonfi",
+      "ton"
+    ],
+    "html_url": "https://github.com/DotNetTon/NTon",
+    "stargazers_count": 1,
+    "language": "C#",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T06:51:33Z",
+    "updated_at": "2026-12-09T07:43:47Z",
+    "pushed_at": "2026-12-07T10:18:13Z"
+  },
+  {
+    "id": 1488521991,
+    "name": "vidi",
+    "full_name": "vidichain/vidi",
+    "owner": {
+      "login": "vidichain",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362359699?v=4"
+    },
+    "description": "VIDI - Mine on the level. AI work, human vidi. Fair-launch PoW where mining is real LLM inference, verified bit-for-bit.",
+    "topics": [
+      "blockchain",
+      "fair-launch",
+      "llm",
+      "ml-dsa",
+      "post-quantum",
+      "proof-of-work",
+      "rust"
+    ],
+    "html_url": "https://github.com/vidichain/vidi",
+    "stargazers_count": 1,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T13:43:09Z",
+    "updated_at": "2026-12-09T19:58:45Z",
+    "pushed_at": "2026-12-08T14:01:25Z"
+  },
+  {
+    "id": 1484985671,
+    "name": "Project-Eleva",
+    "full_name": "elias-b33/Project-Eleva",
+    "owner": {
+      "login": "elias-b33",
+      "avatar_url": "https://avatars.githubusercontent.com/u/274315781?v=4"
+    },
+    "description": "Clean-slate Post-Quantum Layer 1 Blockchain in Rust — NIST FIPS 204 ML-DSA-87, FIPS 205 SLH-DSA Hybrid Vaults, SHA-384, Tendermint BFT, libp2p & Tauri Wallet",
+    "topics": [
+      "blockchain",
+      "cryptocurrency",
+      "fips-204",
+      "libp2p",
+      "ml-dsa",
+      "post-quantum",
+      "rust",
+      "slh-dsa",
+      "tauri",
+      "tendermint"
+    ],
+    "html_url": "https://github.com/elias-b33/Project-Eleva",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-05T18:25:21Z",
+    "updated_at": "2026-12-05T23:00:23Z",
+    "pushed_at": "2026-12-05T22:43:23Z"
+  },
+  {
+    "id": 1485440556,
+    "name": "web3-product-playbook",
+    "full_name": "Sarang-Shaikh/web3-product-playbook",
+    "owner": {
+      "login": "Sarang-Shaikh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/168560273?v=4"
+    },
+    "description": "Product and BA playbook for blockchain and crypto products: when to use a chain, wallet UX, token design, smart contract requirements, risk and compliance",
+    "topics": [
+      "blockchain",
+      "business-analysis",
+      "compliance",
+      "crypto",
+      "playbook",
+      "product-management",
+      "smart-contracts",
+      "tokenomics",
+      "wallet",
+      "web3"
+    ],
+    "html_url": "https://github.com/Sarang-Shaikh/web3-product-playbook",
+    "stargazers_count": 0,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 4,
+    "created_at": "2026-12-06T05:55:32Z",
+    "updated_at": "2026-12-06T06:06:32Z",
+    "pushed_at": "2026-12-06T11:08:02Z"
+  },
+  {
+    "id": 1485864236,
+    "name": "quantum-index",
+    "full_name": "Everleafapp/quantum-index",
+    "owner": {
+      "login": "Everleafapp",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365309438?v=4"
+    },
+    "description": "Open data on how much crypto sits behind already-public keys, per chain. Daily snapshots, open method. By Everleaf.",
+    "topics": [
+      "bitcoin",
+      "blockchain",
+      "dataset",
+      "ethereum",
+      "post-quantum",
+      "quantum",
+      "security",
+      "solana"
+    ],
+    "html_url": "https://github.com/Everleafapp/quantum-index",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T14:34:24Z",
+    "updated_at": "2026-12-06T16:08:01Z",
+    "pushed_at": "2026-12-08T02:22:36Z"
+  },
+  {
+    "id": 1483516906,
+    "name": "decentralized-exchange",
+    "full_name": "deepakrajfourchain-spec/decentralized-exchange",
+    "owner": {
+      "login": "deepakrajfourchain-spec",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364836072?v=4"
+    },
+    "description": "Explore blockchain, cryptocurrency, DeFi, crypto exchange development and fintech trends through practical guides and industry insights.",
+    "topics": [
+      "blockchain",
+      "cryptoexchange",
+      "decentralized-exchange",
+      "decentralized-finance",
+      "defi",
+      "dex",
+      "order-book",
+      "smart-contracts"
+    ],
+    "html_url": "https://github.com/deepakrajfourchain-spec/decentralized-exchange",
+    "stargazers_count": 0,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T13:07:06Z",
+    "updated_at": "2026-12-04T13:23:34Z",
+    "pushed_at": "2026-12-04T13:10:25Z"
+  },
+  {
+    "id": 1485556415,
+    "name": "pqchain-budget",
+    "full_name": "devsoniclk/pqchain-budget",
+    "owner": {
+      "login": "devsoniclk",
+      "avatar_url": "https://avatars.githubusercontent.com/u/37564347?v=4"
+    },
+    "description": "Capacity planner for moving a blockchain to post-quantum signatures: throughput, ledger and UTXO growth.",
+    "topics": [
+      "bitcoin",
+      "blockchain",
+      "falcon",
+      "ml-dsa",
+      "post-quantum"
+    ],
+    "html_url": "https://github.com/devsoniclk/pqchain-budget",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T08:38:19Z",
+    "updated_at": "2026-12-06T08:38:28Z",
+    "pushed_at": "2026-12-07T20:28:21Z"
+  },
+  {
+    "id": 1489765332,
+    "name": "btc-ledger",
+    "full_name": "qiq-q/btc-ledger",
+    "owner": {
+      "login": "qiq-q",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366928453?v=4"
+    },
+    "description": "Resumable Python tool that builds a complete ledger of every Bitcoin block since genesis in SQLite, exportable to CSV.",
+    "topics": [
+      "bitcoin",
+      "blockchain",
+      "esplora",
+      "ledger",
+      "makefun",
+      "python",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/qiq-q/btc-ledger",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T10:58:53Z",
+    "updated_at": "2026-12-10T02:38:22Z",
+    "pushed_at": "2026-12-10T10:32:35Z"
+  }
+]

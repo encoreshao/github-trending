@@ -1,0 +1,619 @@
+[
+  {
+    "id": 1485719383,
+    "name": "antler",
+    "full_name": "bppdddqqqq/antler",
+    "owner": {
+      "login": "bppdddqqqq",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9215955?v=4"
+    },
+    "description": "Jira, Confluence, Bitbucket, GitHub, GitLab and Jenkins from one CLI, a terminal browser and a Claude Code plugin",
+    "topics": [
+      "bitbucket",
+      "claude-code",
+      "claude-code-plugin",
+      "confluence",
+      "github",
+      "gitlab",
+      "golang",
+      "jenkins",
+      "jira",
+      "mcp-server",
+      "tui"
+    ],
+    "html_url": "https://github.com/bppdddqqqq/antler",
+    "stargazers_count": 5,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 8,
+    "created_at": "2026-12-06T11:59:09Z",
+    "updated_at": "2026-12-07T08:59:49Z",
+    "pushed_at": "2026-12-09T13:38:21Z"
+  },
+  {
+    "id": 1488354197,
+    "name": "soru",
+    "full_name": "anistark/soru",
+    "owner": {
+      "login": "anistark",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5357586?v=4"
+    },
+    "description": "Push a folder into any Git repo at an exact path, without cloning it. One race-safe commit, never a force push, works with any Git host. Built for CI jobs, AI agents and big monorepos.",
+    "topics": [
+      "ai-agents",
+      "automation",
+      "ci-cd",
+      "cli",
+      "codeberg",
+      "command-line-tool",
+      "developer-tools",
+      "devtools",
+      "git",
+      "git-tools",
+      "github",
+      "gitlab",
+      "monorepo",
+      "partial-clone",
+      "publishing",
+      "rust",
+      "rust-cli"
+    ],
+    "html_url": "https://github.com/anistark/soru",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 6,
+    "created_at": "2026-12-08T11:15:25Z",
+    "updated_at": "2026-12-09T18:06:01Z",
+    "pushed_at": "2026-12-09T19:00:35Z"
+  },
+  {
+    "id": 1488142603,
+    "name": "rex-forge",
+    "full_name": "elricli/rex-forge",
+    "owner": {
+      "login": "elricli",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11224565?v=4"
+    },
+    "description": "GitHub & GitLab Issue / PR / MR preview pane & personal dashboard TUI for Rex terminal — Git & Jujutsu (jj) ready, powered by gh & glab",
+    "topics": [
+      "developer-tools",
+      "gh-cli",
+      "git",
+      "github",
+      "gitlab",
+      "glab",
+      "issue-tracker",
+      "jj",
+      "jujutsu",
+      "lua",
+      "pull-request",
+      "rex",
+      "rex-terminal",
+      "terminal",
+      "tui",
+      "typescript"
+    ],
+    "html_url": "https://github.com/elricli/rex-forge",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T08:01:44Z",
+    "updated_at": "2026-12-08T09:34:06Z",
+    "pushed_at": "2026-12-10T02:09:02Z"
+  },
+  {
+    "id": 1489114381,
+    "name": "repos-rust",
+    "full_name": "jeffersongoncalves/repos-rust",
+    "owner": {
+      "login": "jeffersongoncalves",
+      "avatar_url": "https://avatars.githubusercontent.com/u/411493?v=4"
+    },
+    "description": "Multi-host bulk git repository manager: clone, pull, list open issues and audit hundreds of repos on GitHub, GitLab and Bitbucket. One native binary, no PHP needed.",
+    "topics": [
+      "bitbucket",
+      "cli",
+      "devtools",
+      "git",
+      "github",
+      "gitlab",
+      "rust"
+    ],
+    "html_url": "https://github.com/jeffersongoncalves/repos-rust",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T22:42:56Z",
+    "updated_at": "2026-12-09T10:11:01Z",
+    "pushed_at": "2026-12-09T01:02:31Z"
+  },
+  {
+    "id": 1484019290,
+    "name": "zealot-app-distribution-platform",
+    "full_name": "RimNodeStrike/zealot-app-distribution-platform",
+    "owner": {
+      "login": "RimNodeStrike",
+      "avatar_url": "https://avatars.githubusercontent.com/u/351904809?v=4"
+    },
+    "description": "Zealot App Distribution Platform is an open-source self-hosted beta testing service designed for distributing Android and iOS application packages over the air. Mobile developers and QA teams use this platform to manage release builds, collect crash reports, and streamline internal app testing workflows.",
+    "topics": [
+      "adhoc",
+      "android",
+      "appstoreconnect",
+      "deployment",
+      "distribution",
+      "docker",
+      "fastlane",
+      "fir",
+      "gitlab",
+      "ios",
+      "jenkins",
+      "macos-app",
+      "ota-server",
+      "over-the-air",
+      "pgyer",
+      "rails",
+      "ruby-on-rails",
+      "self-hosted",
+      "testflight",
+      "zealot"
+    ],
+    "html_url": "https://github.com/RimNodeStrike/zealot-app-distribution-platform",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-04T21:15:02Z",
+    "updated_at": "2026-12-04T21:15:15Z",
+    "pushed_at": "2026-12-04T21:15:11Z"
+  },
+  {
+    "id": 1485998203,
+    "name": "gitlab-graphql-client",
+    "full_name": "piotr-janczukowicz/gitlab-graphql-client",
+    "owner": {
+      "login": "piotr-janczukowicz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6785642?v=4"
+    },
+    "description": "Typed Java 21 client for the GitLab GraphQL API: a query is a lambda over selectors generated from GitLab's schema, so only the fields you read are fetched. Mutations, auto-paging, uploads, and gitlab.com, Dedicated and self-managed support. Unofficial.",
+    "topics": [
+      "code-generation",
+      "gitlab",
+      "gitlab-api",
+      "gitlab-graphql",
+      "gitlab-self-managed",
+      "graphql",
+      "graphql-client",
+      "java",
+      "java-21",
+      "maven-central",
+      "type-safe"
+    ],
+    "html_url": "https://github.com/piotr-janczukowicz/gitlab-graphql-client",
+    "stargazers_count": 0,
+    "language": "Java",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T16:49:35Z",
+    "updated_at": "2026-12-06T17:16:40Z",
+    "pushed_at": "2026-12-07T07:14:32Z"
+  },
+  {
+    "id": 1487217901,
+    "name": "gitublo",
+    "full_name": "kernoeb/gitublo",
+    "owner": {
+      "login": "kernoeb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24623168?v=4"
+    },
+    "description": "A read-only Git dashboard for macOS and Linux: all your repositories, branches, merge requests and pipelines in one window",
+    "topics": [
+      "dashboard",
+      "desktop-app",
+      "diff",
+      "git",
+      "git-client",
+      "git-gui",
+      "github",
+      "gitlab",
+      "linux",
+      "macos",
+      "merge-requests",
+      "nsh",
+      "read-only",
+      "rust",
+      "worktree"
+    ],
+    "html_url": "https://github.com/kernoeb/gitublo",
+    "stargazers_count": 0,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-07T15:14:35Z",
+    "updated_at": "2026-12-08T09:14:44Z",
+    "pushed_at": "2026-12-10T21:56:10Z"
+  },
+  {
+    "id": 1488128979,
+    "name": "dsh-gitlab-dap",
+    "full_name": "jihulab-com/dsh-gitlab-dap",
+    "owner": {
+      "login": "jihulab-com",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637684?v=4"
+    },
+    "description": "GitLab MR summaries and durable GitLab Duo (DAP) code reviews for DeepSeek Harness",
+    "topics": [
+      "code-review",
+      "deepseek-harness",
+      "dsh-plugin",
+      "gitlab",
+      "gitlab-duo",
+      "jihulab",
+      "mcp"
+    ],
+    "html_url": "https://github.com/jihulab-com/dsh-gitlab-dap",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T07:48:11Z",
+    "updated_at": "2026-12-08T07:56:06Z",
+    "pushed_at": "2026-12-10T02:25:48Z"
+  },
+  {
+    "id": 1491577993,
+    "name": "featuretale",
+    "full_name": "pradeep-yenkuwale/featuretale",
+    "owner": {
+      "login": "pradeep-yenkuwale",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18160948?v=4"
+    },
+    "description": "Gated, test-first feature delivery for Claude Code: idea → BRD → HLD → LLD → plan → build → review, with a tracker any developer or agent can resume from.",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "code-review",
+      "developer-workflow",
+      "github-config",
+      "gitlab",
+      "software-design",
+      "tdd"
+    ],
+    "html_url": "https://github.com/pradeep-yenkuwale/featuretale",
+    "stargazers_count": 0,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T16:41:28Z",
+    "updated_at": "2026-12-10T16:47:01Z",
+    "pushed_at": "2026-12-10T20:11:29Z"
+  },
+  {
+    "id": 1484312343,
+    "name": "vybscan-security-scanner",
+    "full_name": "Dheemai-com/vybscan-security-scanner",
+    "owner": {
+      "login": "Dheemai-com",
+      "avatar_url": "https://avatars.githubusercontent.com/u/256364166?v=4"
+    },
+    "description": "Security scanner for AI-written code. Checks every pull request on GitHub, GitLab and Azure Repos: code, dependencies, secrets, IaC, Supabase and Firebase rules, coding agent and MCP config, slopsquatting.",
+    "topics": [
+      "ai-generated-code",
+      "appsec",
+      "azure-devops",
+      "claude-code",
+      "code-review",
+      "cursor",
+      "dependency-scanning",
+      "devsecops",
+      "firebase",
+      "github-app",
+      "gitlab",
+      "infrastructure-as-code",
+      "mcp",
+      "sast",
+      "sca",
+      "secrets-detection",
+      "security-scanner",
+      "slopsquatting",
+      "supabase",
+      "vibe-coding"
+    ],
+    "html_url": "https://github.com/Dheemai-com/vybscan-security-scanner",
+    "stargazers_count": 0,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T04:54:02Z",
+    "updated_at": "2026-12-05T04:54:12Z",
+    "pushed_at": "2026-12-05T04:54:10Z"
+  },
+  {
+    "id": 1489007993,
+    "name": "anti-ai-fatigue",
+    "full_name": "devops01ua/anti-ai-fatigue",
+    "owner": {
+      "login": "devops01ua",
+      "avatar_url": "https://avatars.githubusercontent.com/u/136992576?v=4"
+    },
+    "description": "Claude Code mod against AI fatigue: it tracks your Jira tickets and open GitHub PRs / GitLab MRs against limits you set and blocks the next PR when you are over. A skill-only lite version is in directory/.",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-mod",
+      "claude-code-plugin",
+      "claude-skills",
+      "developer-productivity",
+      "github",
+      "gitlab",
+      "jira",
+      "pull-requests",
+      "wip-limit"
+    ],
+    "html_url": "https://github.com/devops01ua/anti-ai-fatigue",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T20:40:07Z",
+    "updated_at": "2026-12-08T21:04:19Z",
+    "pushed_at": "2026-12-08T20:52:59Z"
+  },
+  {
+    "id": 1491321966,
+    "name": "gitux",
+    "full_name": "viztea/gitux",
+    "owner": {
+      "login": "viztea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/44017640?v=4"
+    },
+    "description": "A fast, Fork-like Git client for Linux, written in Rust.",
+    "topics": [
+      "ai",
+      "desktop-app",
+      "git-ui",
+      "github",
+      "gitlab",
+      "linux"
+    ],
+    "html_url": "https://github.com/viztea/gitux",
+    "stargazers_count": 0,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T13:10:45Z",
+    "updated_at": "2026-12-10T13:25:35Z",
+    "pushed_at": "2026-12-10T15:25:01Z"
+  },
+  {
+    "id": 1491914669,
+    "name": "Arbor",
+    "full_name": "OneMarcLabs/Arbor",
+    "owner": {
+      "login": "OneMarcLabs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/233299504?v=4"
+    },
+    "description": "A Git client for platforms made of many repositories: workspaces, groups, batch actions and workspace rules.",
+    "topics": [
+      "developer-tools",
+      "dotnet",
+      "electron",
+      "git",
+      "git-client",
+      "git-gui",
+      "gitlab",
+      "multi-repo",
+      "react",
+      "workspaces"
+    ],
+    "html_url": "https://github.com/OneMarcLabs/Arbor",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 14,
+    "created_at": "2026-12-10T22:26:30Z",
+    "updated_at": "2026-12-11T01:51:20Z",
+    "pushed_at": "2026-12-11T01:58:09Z"
+  },
+  {
+    "id": 1485117998,
+    "name": "git-user-switcher",
+    "full_name": "lucahindelang/git-user-switcher",
+    "owner": {
+      "login": "lucahindelang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/239856828?v=4"
+    },
+    "description": "Switch between Git identities on Windows with one click – GitHub, GitLab, Bitbucket, Azure DevOps or any Git host. Tiny WPF app, English & German UI.",
+    "topics": [
+      "account-switcher",
+      "azure-devops",
+      "bitbucket",
+      "csharp",
+      "desktop-app",
+      "git",
+      "git-config",
+      "git-credential-manager",
+      "github",
+      "gitlab",
+      "windows",
+      "wpf"
+    ],
+    "html_url": "https://github.com/lucahindelang/git-user-switcher",
+    "stargazers_count": 0,
+    "language": "C#",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T21:10:33Z",
+    "updated_at": "2026-12-05T21:23:54Z",
+    "pushed_at": "2026-12-05T21:13:49Z"
+  },
+  {
+    "id": 1488036172,
+    "name": "glcitv",
+    "full_name": "roosslan/glcitv",
+    "owner": {
+      "login": "roosslan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28179961?v=4"
+    },
+    "description": "turbovision's gitlab ci/cd web-dashboard",
+    "topics": [
+      "dashboard",
+      "gitlab",
+      "gitlab-ci"
+    ],
+    "html_url": "https://github.com/roosslan/glcitv",
+    "stargazers_count": 0,
+    "language": "C++",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T06:10:19Z",
+    "updated_at": "2026-12-08T06:20:44Z",
+    "pushed_at": "2026-12-08T06:13:11Z"
+  },
+  {
+    "id": 1489521759,
+    "name": "SourceWise-AI_Functional_Application_Assistant",
+    "full_name": "KulalMithun/SourceWise-AI_Functional_Application_Assistant",
+    "owner": {
+      "login": "KulalMithun",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76549104?v=4"
+    },
+    "description": "SourceWise connects to GitHub and GitLab to translate complex codebases into plain English functional briefs, impact analyses, and exportable docs for PMs and Business Analysts.",
+    "topics": [
+      "code",
+      "debug",
+      "fullsatck",
+      "git",
+      "github",
+      "gitlab",
+      "software",
+      "software-architecture",
+      "software-design",
+      "software-development",
+      "software-engineering"
+    ],
+    "html_url": "https://github.com/KulalMithun/SourceWise-AI_Functional_Application_Assistant",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 14,
+    "created_at": "2026-12-09T07:11:04Z",
+    "updated_at": "2026-12-09T14:06:56Z",
+    "pushed_at": "2026-12-10T04:02:56Z"
+  },
+  {
+    "id": 1489886873,
+    "name": "snacks-gitlab.nvim",
+    "full_name": "bassepeder/snacks-gitlab.nvim",
+    "owner": {
+      "login": "bassepeder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58905488?v=4"
+    },
+    "description": "GitLab merge requests and issues in Neovim.",
+    "topics": [
+      "gitlab",
+      "lua",
+      "neovim",
+      "neovim-plugin",
+      "snacks-nvim"
+    ],
+    "html_url": "https://github.com/bassepeder/snacks-gitlab.nvim",
+    "stargazers_count": 0,
+    "language": "Lua",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T12:49:46Z",
+    "updated_at": "2026-12-09T12:49:58Z",
+    "pushed_at": "2026-12-09T12:49:56Z"
+  },
+  {
+    "id": 1491256781,
+    "name": "gitlab-mr-for-vs-code",
+    "full_name": "bts-ncollins/gitlab-mr-for-vs-code",
+    "owner": {
+      "login": "bts-ncollins",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10076652?v=4"
+    },
+    "description": "Create GitLab merge requests from VS Code's Source Control panel, with optional AI-assisted content.",
+    "topics": [
+      "gitlab",
+      "glab",
+      "merge-request",
+      "vscode-extension"
+    ],
+    "html_url": "https://github.com/bts-ncollins/gitlab-mr-for-vs-code",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T12:12:51Z",
+    "updated_at": "2026-12-10T14:24:59Z",
+    "pushed_at": "2026-12-10T14:24:54Z"
+  },
+  {
+    "id": 1485966806,
+    "name": "gitlab-webhook",
+    "full_name": "piotr-janczukowicz/gitlab-webhook",
+    "owner": {
+      "login": "piotr-janczukowicz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6785642?v=4"
+    },
+    "description": "Typed GitLab webhook events for Java 21: a record for every event (22 events in 19 families), a decoder that never fails on new events, and a receiver that checks the signature or secret token before it parses anything. Unofficial.",
+    "topics": [
+      "gitlab",
+      "gitlab-self-managed",
+      "gitlab-webhooks",
+      "jackson",
+      "java",
+      "java-21",
+      "java-library",
+      "maven-central",
+      "records",
+      "sealed-interfaces",
+      "webhook-receiver",
+      "webhooks"
+    ],
+    "html_url": "https://github.com/piotr-janczukowicz/gitlab-webhook",
+    "stargazers_count": 0,
+    "language": "Java",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T16:18:34Z",
+    "updated_at": "2026-12-06T16:51:50Z",
+    "pushed_at": "2026-12-07T07:03:42Z"
+  },
+  {
+    "id": 1490683986,
+    "name": "ququ",
+    "full_name": "rinseaid/ququ",
+    "owner": {
+      "login": "rinseaid",
+      "avatar_url": "https://avatars.githubusercontent.com/u/220690?v=4"
+    },
+    "description": "Speculative merge train for GitLab and Forgejo: rebased cars tested on the exact commit that will ship, landed by push.",
+    "topics": [
+      "ci",
+      "continuous-integration",
+      "forgejo",
+      "gitea",
+      "gitlab",
+      "gitops",
+      "merge-queue",
+      "merge-train"
+    ],
+    "html_url": "https://github.com/rinseaid/ququ",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T02:09:07Z",
+    "updated_at": "2026-12-10T03:02:34Z",
+    "pushed_at": "2026-12-10T06:13:34Z"
+  }
+]
