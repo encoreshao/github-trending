@@ -1,0 +1,607 @@
+[
+  {
+    "id": 1484821296,
+    "name": "stepzero",
+    "full_name": "petrenk0n/stepzero",
+    "owner": {
+      "login": "petrenk0n",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23615606?v=4"
+    },
+    "description": "Train small LLMs on your own hardware, with lessons and a live dashboard.",
+    "topics": [
+      "deep-learning",
+      "llm",
+      "machine-learning",
+      "pytorch",
+      "rlvr",
+      "transformers"
+    ],
+    "html_url": "https://github.com/petrenk0n/stepzero",
+    "stargazers_count": 41,
+    "language": "TypeScript",
+    "forks_count": 5,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T15:28:40Z",
+    "updated_at": "2026-12-11T13:28:21Z",
+    "pushed_at": "2026-12-11T01:47:53Z"
+  },
+  {
+    "id": 1484907786,
+    "name": "colab-gpu-grabber",
+    "full_name": "liraelcelebrate-beep/colab-gpu-grabber",
+    "owner": {
+      "login": "liraelcelebrate-beep",
+      "avatar_url": "https://avatars.githubusercontent.com/u/323435482?v=4"
+    },
+    "description": "⚡ GPU 抢卡助手 · 第三代 (Gen 3 · v3.0.0) — 一键极速启动 + 抢到自动运行代码 + 双向智能定时(预约开抢/定时关卡停费) + 五层防误删硬锁 | Unattended GPU Grabber & Scheduler (Chrome/Edge MV3)",
+    "topics": [
+      "a100",
+      "chrome-extension",
+      "colab",
+      "deep-learning",
+      "google-colab",
+      "gpu",
+      "h100",
+      "llm",
+      "manifest-v3"
+    ],
+    "html_url": "https://github.com/liraelcelebrate-beep/colab-gpu-grabber",
+    "stargazers_count": 26,
+    "language": "JavaScript",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T17:00:20Z",
+    "updated_at": "2026-12-12T01:41:34Z",
+    "pushed_at": "2026-12-10T15:59:20Z"
+  },
+  {
+    "id": 1490339817,
+    "name": "orion",
+    "full_name": "abundance-company/orion",
+    "owner": {
+      "login": "abundance-company",
+      "avatar_url": "https://avatars.githubusercontent.com/u/246917890?v=4"
+    },
+    "description": "Orion: metric 3D stereo hand tracking for egocentric video",
+    "topics": [
+      "3d-pose-estimation",
+      "computer-vision",
+      "deep-learning",
+      "egocentric-vision",
+      "hand-detection",
+      "hand-pose-estimation",
+      "hand-tracking",
+      "pose-estimation",
+      "pytorch",
+      "robotics",
+      "stereo-vision"
+    ],
+    "html_url": "https://github.com/abundance-company/orion",
+    "stargazers_count": 21,
+    "language": "Python",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T19:10:10Z",
+    "updated_at": "2026-12-11T19:12:28Z",
+    "pushed_at": "2026-12-09T20:52:57Z"
+  },
+  {
+    "id": 1486262537,
+    "name": "AmaFloat",
+    "full_name": "AmaLS367/AmaFloat",
+    "owner": {
+      "login": "AmaLS367",
+      "avatar_url": "https://avatars.githubusercontent.com/u/214008028?v=4"
+    },
+    "description": "Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exact weights, ~33% less weight memory, and faster decoding.",
+    "topics": [
+      "bf16",
+      "cuda",
+      "deep-learning",
+      "entropy-coding",
+      "gpu",
+      "gpu-acceleration",
+      "huffman-coding",
+      "inference-engine",
+      "llm",
+      "llm-inference",
+      "lossless-compression",
+      "machine-learning",
+      "memory-optimization",
+      "mistralrs",
+      "model-compression",
+      "rust",
+      "safetensors",
+      "weight-compression"
+    ],
+    "html_url": "https://github.com/AmaLS367/AmaFloat",
+    "stargazers_count": 20,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-06T21:55:55Z",
+    "updated_at": "2026-12-10T15:37:18Z",
+    "pushed_at": "2026-12-11T14:42:08Z"
+  },
+  {
+    "id": 1484881531,
+    "name": "mimir-visual-decoder",
+    "full_name": "Alpha9584/mimir-visual-decoder",
+    "owner": {
+      "login": "Alpha9584",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65111592?v=4"
+    },
+    "description": "Decoding seen images from 7T fMRI on one consumer GPU (98.8% single-run / 99.4% hybrid 300-way, 86.9% 73,000-way retrieval on NSD)",
+    "topics": [
+      "brain-decoding",
+      "contrastive-learning",
+      "deep-learning",
+      "fmri",
+      "neuroscience",
+      "nsd",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/Alpha9584/mimir-visual-decoder",
+    "stargazers_count": 9,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T16:32:17Z",
+    "updated_at": "2026-12-11T23:59:08Z",
+    "pushed_at": "2026-12-11T23:59:08Z"
+  },
+  {
+    "id": 1488931258,
+    "name": "StemsForge",
+    "full_name": "Aaronstanley78/StemsForge",
+    "owner": {
+      "login": "Aaronstanley78",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285165741?v=4"
+    },
+    "description": "AI-powered audio stem separation and multitrack mixer. Extract vocals, drums, bass, guitar and more from audio, video or YouTube. Supports Demucs, BS-Roformer, MVSep and custom models. Portable, cross-platform and CUDA-accelerated.",
+    "topics": [
+      "audio-processing",
+      "audio-source-separation",
+      "bs-roformer",
+      "deep-learning",
+      "demucs",
+      "ffmpeg",
+      "htdemucs",
+      "instrumental",
+      "machine-learning",
+      "multitrack",
+      "mvsep",
+      "source-separation",
+      "stem-separation",
+      "vocal-remover"
+    ],
+    "html_url": "https://github.com/Aaronstanley78/StemsForge",
+    "stargazers_count": 8,
+    "language": "Python",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T19:22:41Z",
+    "updated_at": "2026-12-11T11:10:26Z",
+    "pushed_at": "2026-12-08T19:31:19Z"
+  },
+  {
+    "id": 1487591477,
+    "name": "DocTamper-AI",
+    "full_name": "tanmay-madan/DocTamper-AI",
+    "owner": {
+      "login": "tanmay-madan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/204811901?v=4"
+    },
+    "description": "Document forgery detection and tampering localization. Upload a scan, photo or PDF page and get a verdict plus a pixel map of the edited regions. ResNet-34 U-Net with JPEG-artifact features: 91% Dice, 98.4% verdict accuracy on DocTamper.",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "document-forensics",
+      "forgery-detection",
+      "image-forensics",
+      "pytorch",
+      "resnet-34",
+      "semantic-segmentation",
+      "streamlit",
+      "unet"
+    ],
+    "html_url": "https://github.com/tanmay-madan/DocTamper-AI",
+    "stargazers_count": 6,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-07T20:48:08Z",
+    "updated_at": "2026-12-09T17:49:10Z",
+    "pushed_at": "2026-12-07T21:52:57Z"
+  },
+  {
+    "id": 1489882802,
+    "name": "Synthesis-1",
+    "full_name": "DDharm007/Synthesis-1",
+    "owner": {
+      "login": "DDharm007",
+      "avatar_url": "https://avatars.githubusercontent.com/u/168700406?v=4"
+    },
+    "description": "A local-first neural network observatory to visualize, inspect, and trace real AI models. Explore neuron-level activity, model architecture, live inference, structural damage, self-healing experiments, pruning, rewiring, and neural network recovery.",
+    "topics": [
+      "artificial-intelligence",
+      "deep-learning",
+      "machine-learning",
+      "model-interpretability",
+      "neural-network-visualization",
+      "neural-networks",
+      "transformers"
+    ],
+    "html_url": "https://github.com/DDharm007/Synthesis-1",
+    "stargazers_count": 5,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T12:46:21Z",
+    "updated_at": "2026-12-10T11:52:45Z",
+    "pushed_at": "2026-12-09T12:54:00Z"
+  },
+  {
+    "id": 1485553359,
+    "name": "python-ml-bci-decoding",
+    "full_name": "vect-shifter/python-ml-bci-decoding",
+    "owner": {
+      "login": "vect-shifter",
+      "avatar_url": "https://avatars.githubusercontent.com/u/135138547?v=4"
+    },
+    "description": "From zero Python to EEG-based Brain-Computer Interface decoding. 43 CPU-only lectures covering NumPy, scikit-learn, MNE, MOABB, Riemannian geometry, and EEGNet.",
+    "topics": [
+      "bci",
+      "brain-computer-interface",
+      "course",
+      "deep-learning",
+      "eeg",
+      "eegnet",
+      "machine-learning",
+      "mne",
+      "moabb",
+      "neuroscience",
+      "python",
+      "riemannian-geometry"
+    ],
+    "html_url": "https://github.com/vect-shifter/python-ml-bci-decoding",
+    "stargazers_count": 5,
+    "language": "Python",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T08:34:24Z",
+    "updated_at": "2026-12-11T15:48:22Z",
+    "pushed_at": "2026-12-11T02:35:58Z"
+  },
+  {
+    "id": 1487765545,
+    "name": "lynxtsr",
+    "full_name": "torvexlabs/lynxtsr",
+    "owner": {
+      "login": "torvexlabs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/288594513?v=4"
+    },
+    "description": "Table structure recognition: rows, columns and merged cells from a table's picture, in one pass, with an 11.88M-parameter model. With LynxOCR, the text in every cell too. On a laptop CPU or GPU, or in your browser.",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "docling",
+      "document-ai",
+      "document-parsing",
+      "document-understanding",
+      "local-first",
+      "ocr",
+      "on-device",
+      "onnx",
+      "onnxruntime",
+      "paddleocr",
+      "python",
+      "table-extraction",
+      "table-recognition",
+      "table-structure-recognition"
+    ],
+    "html_url": "https://github.com/torvexlabs/lynxtsr",
+    "stargazers_count": 5,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T00:30:54Z",
+    "updated_at": "2026-12-10T02:51:57Z",
+    "pushed_at": "2026-12-09T02:32:42Z"
+  },
+  {
+    "id": 1491265863,
+    "name": "JKLinenet",
+    "full_name": "ElyMeteor/JKLinenet",
+    "owner": {
+      "login": "ElyMeteor",
+      "avatar_url": "https://avatars.githubusercontent.com/u/129198384?v=4"
+    },
+    "description": "Lightweight anime lineart extraction model (~8.85M parameters) | 轻量级动漫线稿提取模型",
+    "topics": [
+      "anime",
+      "computer-vision",
+      "deep-learning",
+      "image-processing",
+      "line-extraction",
+      "lineart",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/ElyMeteor/JKLinenet",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T12:21:08Z",
+    "updated_at": "2026-12-11T15:18:19Z",
+    "pushed_at": "2026-12-10T15:01:58Z"
+  },
+  {
+    "id": 1489084952,
+    "name": "tinytrack",
+    "full_name": "lucas-maes/tinytrack",
+    "owner": {
+      "login": "lucas-maes",
+      "avatar_url": "https://avatars.githubusercontent.com/u/43337476?v=4"
+    },
+    "description": "fast open-source deep learning experiment tracker CLI",
+    "topics": [
+      "cli",
+      "deep-learning",
+      "encrypted",
+      "experiment-tracking",
+      "machine-learning",
+      "mlops",
+      "ratatui",
+      "rust",
+      "tensorboard",
+      "terminal",
+      "tui",
+      "wandb"
+    ],
+    "html_url": "https://github.com/lucas-maes/tinytrack",
+    "stargazers_count": 4,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T22:06:22Z",
+    "updated_at": "2026-12-10T19:43:30Z",
+    "pushed_at": "2026-12-11T04:20:04Z"
+  },
+  {
+    "id": 1488537899,
+    "name": "BioDiff-Spectrally-consistent-diffusion-modeling-for-high-fidelity-physiological-signal-generation",
+    "full_name": "Hengyu99/BioDiff-Spectrally-consistent-diffusion-modeling-for-high-fidelity-physiological-signal-generation",
+    "owner": {
+      "login": "Hengyu99",
+      "avatar_url": "https://avatars.githubusercontent.com/u/323905751?v=4"
+    },
+    "description": "Official PyTorch implementation of \"Diffusion models for EEG and ECG generation with Bio-Decompose and Amplitude-Spectrum Loss\" (Expert Systems With Applications, 2027).",
+    "topics": [
+      "deep-learning",
+      "diffusion-models",
+      "ecg-signal",
+      "eeg-signals",
+      "generative-ai",
+      "signal-processing"
+    ],
+    "html_url": "https://github.com/Hengyu99/BioDiff-Spectrally-consistent-diffusion-modeling-for-high-fidelity-physiological-signal-generation",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-08T13:55:59Z",
+    "updated_at": "2026-12-10T03:54:50Z",
+    "pushed_at": "2026-12-08T14:11:28Z"
+  },
+  {
+    "id": 1487853678,
+    "name": "claude-codex-antigravity-workflow",
+    "full_name": "buwenjiayou/claude-codex-antigravity-workflow",
+    "owner": {
+      "login": "buwenjiayou",
+      "avatar_url": "https://avatars.githubusercontent.com/u/163742442?v=4"
+    },
+    "description": "Engineering multi-agent workflow template for deep learning research (Claude + Codex + Antigravity)",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "deep-learning",
+      "multi-agent",
+      "research-workflow"
+    ],
+    "html_url": "https://github.com/buwenjiayou/claude-codex-antigravity-workflow",
+    "stargazers_count": 2,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-08T02:26:28Z",
+    "updated_at": "2026-12-09T02:24:42Z",
+    "pushed_at": "2026-12-08T02:28:55Z"
+  },
+  {
+    "id": 1484686952,
+    "name": "Rewave",
+    "full_name": "Wonder505/Rewave",
+    "owner": {
+      "login": "Wonder505",
+      "avatar_url": "https://avatars.githubusercontent.com/u/147254933?v=4"
+    },
+    "description": "Free Windows app to restore MP3/low-bitrate music with AI (Apollo). Восстановление качества музыки",
+    "topics": [
+      "ai",
+      "apollo",
+      "audio-enhancement",
+      "audio-restoration",
+      "deep-learning",
+      "mp3",
+      "music",
+      "pytorch",
+      "windows"
+    ],
+    "html_url": "https://github.com/Wonder505/Rewave",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T13:04:48Z",
+    "updated_at": "2026-12-07T14:53:28Z",
+    "pushed_at": "2026-12-05T13:20:04Z"
+  },
+  {
+    "id": 1492652300,
+    "name": "OpenCV",
+    "full_name": "AungPyaeSoneUCS/OpenCV",
+    "owner": {
+      "login": "AungPyaeSoneUCS",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72586836?v=4"
+    },
+    "description": "A collection of OpenCV projects, tutorials, and practical examples for computer vision and image processing using Python. Explore image manipulation, object detection, face recognition, video processing, and real-world computer vision applications.",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "face-recognition",
+      "image-manipulation",
+      "image-processing",
+      "machine-learning",
+      "object-detection",
+      "opencv",
+      "python"
+    ],
+    "html_url": "https://github.com/AungPyaeSoneUCS/OpenCV",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-11T12:44:24Z",
+    "updated_at": "2026-12-11T23:34:12Z",
+    "pushed_at": "2026-12-11T13:58:42Z"
+  },
+  {
+    "id": 1491275977,
+    "name": "yolo-ai-image-segmentation",
+    "full_name": "Fallskefilter/yolo-ai-image-segmentation",
+    "owner": {
+      "login": "Fallskefilter",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362957927?v=4"
+    },
+    "description": "YOLO AI Image Segmentation is a real-time computer vision tool that detects objects and generates pixel-level masks to outline exact object shapes and scene regions. Developers and researchers use it to train custom segmentation models, run video or image inference, and export masks for downstream workflows.",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "image-classification",
+      "instance-segmentation",
+      "machine-learning",
+      "object-detection",
+      "object-tracking",
+      "pose-estimation",
+      "python",
+      "pytorch",
+      "rotated-object-detection",
+      "segment-anything",
+      "semantic-segmentation",
+      "tracking",
+      "ultralytics",
+      "yolo",
+      "yolo11",
+      "yolo26",
+      "yolo27",
+      "yolov8"
+    ],
+    "html_url": "https://github.com/Fallskefilter/yolo-ai-image-segmentation",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T12:30:31Z",
+    "updated_at": "2026-12-11T14:28:08Z",
+    "pushed_at": "2026-12-12T01:22:18Z"
+  },
+  {
+    "id": 1484385648,
+    "name": "deep-learning-paper-writing",
+    "full_name": "fengyizhou0816/deep-learning-paper-writing",
+    "owner": {
+      "login": "fengyizhou0816",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365096322?v=4"
+    },
+    "description": "A Codex skill for writing and reviewing deep learning papers, from methods and ablations to scientific figures and submission checks.",
+    "topics": [
+      "academic-writing",
+      "codex-skill",
+      "deep-learning",
+      "scientific-writing"
+    ],
+    "html_url": "https://github.com/fengyizhou0816/deep-learning-paper-writing",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T06:41:10Z",
+    "updated_at": "2026-12-05T08:55:22Z",
+    "pushed_at": "2026-12-05T06:41:17Z"
+  },
+  {
+    "id": 1484912336,
+    "name": "lulouchi-rc4-preview",
+    "full_name": "bluesbeyond/lulouchi-rc4-preview",
+    "owner": {
+      "login": "bluesbeyond",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6971036?v=4"
+    },
+    "description": "Lulouchi is an open-source framework for multi-machine PyTorch training on TB4-connected Apple Silicon Macs using the MPS backend. It measures how each Mac handles the workload to distribute training, and supports checkpoint recovery.",
+    "topics": [
+      "deep-learning",
+      "macos",
+      "metal-performance-shaders",
+      "multi-node-training",
+      "pytorch",
+      "pytorch-mps"
+    ],
+    "html_url": "https://github.com/bluesbeyond/lulouchi-rc4-preview",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-05T17:05:24Z",
+    "updated_at": "2026-12-08T17:46:05Z",
+    "pushed_at": "2026-12-10T02:12:52Z"
+  },
+  {
+    "id": 1485644351,
+    "name": "GlucoPRISM",
+    "full_name": "genmilab/GlucoPRISM",
+    "owner": {
+      "login": "genmilab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285129667?v=4"
+    },
+    "description": "GlucoPRISM: a continuous glucose monitoring (CGM) foundation model with protocol-supervised bands. Official code.",
+    "topics": [
+      "cgm",
+      "continuous-glucose-monitoring",
+      "deep-learning",
+      "diabetes",
+      "digital-health",
+      "foundation-model",
+      "glucoprism",
+      "glucose",
+      "healthcare-ai",
+      "medical-ai",
+      "physiological-signals",
+      "pytorch",
+      "time-series",
+      "time-series-foundation-model",
+      "wearables"
+    ],
+    "html_url": "https://github.com/genmilab/GlucoPRISM",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-06T10:31:20Z",
+    "updated_at": "2026-12-06T12:24:27Z",
+    "pushed_at": "2026-12-06T12:20:42Z"
+  }
+]
