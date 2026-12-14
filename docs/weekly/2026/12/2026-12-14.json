@@ -1,0 +1,550 @@
+[
+  {
+    "id": 1481116531,
+    "name": "sculta",
+    "full_name": "wrong-nebula/sculta",
+    "owner": {
+      "login": "wrong-nebula",
+      "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4"
+    },
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "topics": [
+      "3d",
+      "3mf",
+      "ai-agents",
+      "cad",
+      "gltf",
+      "mcp",
+      "rust",
+      "step"
+    ],
+    "html_url": "https://github.com/wrong-nebula/sculta",
+    "stargazers_count": 23651,
+    "language": "Rust",
+    "forks_count": 1837,
+    "open_issues_count": 229,
+    "created_at": "2026-12-02T18:09:07Z",
+    "updated_at": "2026-12-14T02:01:51Z",
+    "pushed_at": "2026-12-13T12:46:48Z"
+  },
+  {
+    "id": 1484590534,
+    "name": "larp",
+    "full_name": "larpcity/larp",
+    "owner": {
+      "login": "larpcity",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365798485?v=4"
+    },
+    "description": "LarpCity main repository.",
+    "topics": [],
+    "html_url": "https://github.com/larpcity/larp",
+    "stargazers_count": 16759,
+    "language": "HLSL",
+    "forks_count": 2656,
+    "open_issues_count": 679,
+    "created_at": "2026-12-05T11:09:19Z",
+    "updated_at": "2026-12-14T02:00:22Z",
+    "pushed_at": "2026-12-14T01:49:14Z"
+  },
+  {
+    "id": 1459971684,
+    "name": "rust-anything",
+    "full_name": "erkamyaman/rust-anything",
+    "owner": {
+      "login": "erkamyaman",
+      "avatar_url": "https://avatars.githubusercontent.com/u/88717125?v=4"
+    },
+    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cli",
+      "code-migration",
+      "codex",
+      "ffi",
+      "golang",
+      "java",
+      "javascript",
+      "mcp",
+      "migration",
+      "napi",
+      "performance",
+      "porting",
+      "pyo3",
+      "python",
+      "rea",
+      "rewrite",
+      "rust",
+      "typescript"
+    ],
+    "html_url": "https://github.com/erkamyaman/rust-anything",
+    "stargazers_count": 16560,
+    "language": "Rust",
+    "forks_count": 1409,
+    "open_issues_count": 29,
+    "created_at": "2026-11-16T12:10:36Z",
+    "updated_at": "2026-12-14T01:46:31Z",
+    "pushed_at": "2026-12-13T20:08:20Z"
+  },
+  {
+    "id": 1489890511,
+    "name": "iDroid",
+    "full_name": "tiann/iDroid",
+    "owner": {
+      "login": "tiann",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4233744?v=4"
+    },
+    "description": "Open an app. You're in iOS.",
+    "topics": [
+      "android",
+      "ios",
+      "virtual-machine"
+    ],
+    "html_url": "https://github.com/tiann/iDroid",
+    "stargazers_count": 11608,
+    "language": "C++",
+    "forks_count": 1253,
+    "open_issues_count": 402,
+    "created_at": "2026-12-09T12:52:57Z",
+    "updated_at": "2026-12-14T02:01:31Z",
+    "pushed_at": "2026-12-14T01:52:30Z"
+  },
+  {
+    "id": 1461163610,
+    "name": "FreeHand",
+    "full_name": "microsoft/FreeHand",
+    "owner": {
+      "login": "microsoft",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4"
+    },
+    "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+    "topics": [
+      "agent-harness",
+      "agentopt",
+      "ai-agents",
+      "cli",
+      "coding-agent",
+      "llm-agents",
+      "terminal-agent"
+    ],
+    "html_url": "https://github.com/microsoft/FreeHand",
+    "stargazers_count": 11380,
+    "language": "Python",
+    "forks_count": 891,
+    "open_issues_count": 394,
+    "created_at": "2026-11-17T09:07:41Z",
+    "updated_at": "2026-12-14T02:00:29Z",
+    "pushed_at": "2026-12-13T02:04:09Z"
+  },
+  {
+    "id": 1467035512,
+    "name": "portwatch-vi",
+    "full_name": "4lwayz/portwatch-vi",
+    "owner": {
+      "login": "4lwayz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/359682649?v=4"
+    },
+    "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "topics": [],
+    "html_url": "https://github.com/4lwayz/portwatch-vi",
+    "stargazers_count": 9210,
+    "language": "JavaScript",
+    "forks_count": 306,
+    "open_issues_count": 414,
+    "created_at": "2026-11-21T23:16:41Z",
+    "updated_at": "2026-12-14T01:04:59Z",
+    "pushed_at": "2026-12-11T19:53:09Z"
+  },
+  {
+    "id": 1474889702,
+    "name": "nvdriver",
+    "full_name": "nvdriver/nvdriver",
+    "owner": {
+      "login": "nvdriver",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364642596?v=4"
+    },
+    "description": null,
+    "topics": [],
+    "html_url": "https://github.com/nvdriver/nvdriver",
+    "stargazers_count": 8608,
+    "language": "Rust",
+    "forks_count": 1076,
+    "open_issues_count": 384,
+    "created_at": "2026-11-27T20:42:34Z",
+    "updated_at": "2026-12-14T01:48:42Z",
+    "pushed_at": "2026-12-14T01:44:51Z"
+  },
+  {
+    "id": 1458720005,
+    "name": "ung220z-tool",
+    "full_name": "Hut-hzf/ung220z-tool",
+    "owner": {
+      "login": "Hut-hzf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/192405006?v=4"
+    },
+    "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "topics": [],
+    "html_url": "https://github.com/Hut-hzf/ung220z-tool",
+    "stargazers_count": 8294,
+    "language": "Python",
+    "forks_count": 1746,
+    "open_issues_count": 59,
+    "created_at": "2026-11-15T11:16:46Z",
+    "updated_at": "2026-12-14T01:58:31Z",
+    "pushed_at": "2026-11-29T07:19:49Z"
+  },
+  {
+    "id": 1486230957,
+    "name": "vodka",
+    "full_name": "skuza-oss/vodka",
+    "owner": {
+      "login": "skuza-oss",
+      "avatar_url": "https://avatars.githubusercontent.com/u/343916803?v=4"
+    },
+    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "topics": [],
+    "html_url": "https://github.com/skuza-oss/vodka",
+    "stargazers_count": 8265,
+    "language": "HLSL",
+    "forks_count": 836,
+    "open_issues_count": 1365,
+    "created_at": "2026-12-06T21:12:44Z",
+    "updated_at": "2026-12-14T02:00:43Z",
+    "pushed_at": "2026-12-14T01:22:46Z"
+  },
+  {
+    "id": 1471422729,
+    "name": "llm.asm",
+    "full_name": "alesha-pro/llm.asm",
+    "owner": {
+      "login": "alesha-pro",
+      "avatar_url": "https://avatars.githubusercontent.com/u/68546545?v=4"
+    },
+    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "topics": [
+      "assembly",
+      "avx2",
+      "bare-metal",
+      "gpu",
+      "llm",
+      "machine-learning",
+      "nasm",
+      "nvidia",
+      "osdev",
+      "qwen",
+      "rtx3090",
+      "sass",
+      "transformer",
+      "x86-64"
+    ],
+    "html_url": "https://github.com/alesha-pro/llm.asm",
+    "stargazers_count": 7545,
+    "language": "Assembly",
+    "forks_count": 1125,
+    "open_issues_count": 43,
+    "created_at": "2026-11-25T07:28:51Z",
+    "updated_at": "2026-12-14T01:58:42Z",
+    "pushed_at": "2026-12-14T00:45:07Z"
+  },
+  {
+    "id": 1466635339,
+    "name": "fast-anything",
+    "full_name": "EL4CTEO/fast-anything",
+    "owner": {
+      "login": "EL4CTEO",
+      "avatar_url": "https://avatars.githubusercontent.com/u/215285446?v=4"
+    },
+    "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "developer-tools",
+      "ffi",
+      "mcp",
+      "mcp-server",
+      "napi-rs",
+      "nodejs",
+      "optimization",
+      "performance",
+      "profiler",
+      "pyo3",
+      "python",
+      "rewrite-it-in-rust",
+      "ruby",
+      "rust",
+      "typescript"
+    ],
+    "html_url": "https://github.com/EL4CTEO/fast-anything",
+    "stargazers_count": 7485,
+    "language": "Rust",
+    "forks_count": 587,
+    "open_issues_count": 1,
+    "created_at": "2026-11-21T14:40:27Z",
+    "updated_at": "2026-12-14T01:47:54Z",
+    "pushed_at": "2026-12-13T01:03:27Z"
+  },
+  {
+    "id": 1460469810,
+    "name": "Wireless-Device-Battery-Monitor",
+    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+    "owner": {
+      "login": "krisgfx9",
+      "avatar_url": "https://avatars.githubusercontent.com/u/85200472?v=4"
+    },
+    "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+    "topics": [
+      "krispy-tools"
+    ],
+    "html_url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+    "stargazers_count": 7350,
+    "language": "C++",
+    "forks_count": 609,
+    "open_issues_count": 573,
+    "created_at": "2026-11-16T19:28:29Z",
+    "updated_at": "2026-12-14T01:54:31Z",
+    "pushed_at": "2026-12-11T00:21:22Z"
+  },
+  {
+    "id": 1480450111,
+    "name": "WSM",
+    "full_name": "mxhm11cr/WSM",
+    "owner": {
+      "login": "mxhm11cr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/100222176?v=4"
+    },
+    "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+    "topics": [],
+    "html_url": "https://github.com/mxhm11cr/WSM",
+    "stargazers_count": 7325,
+    "language": "C++",
+    "forks_count": 471,
+    "open_issues_count": 76,
+    "created_at": "2026-12-02T08:36:55Z",
+    "updated_at": "2026-12-14T02:01:30Z",
+    "pushed_at": "2026-12-11T22:16:23Z"
+  },
+  {
+    "id": 1485412935,
+    "name": "Game-Anything",
+    "full_name": "HKUDS/Game-Anything",
+    "owner": {
+      "login": "HKUDS",
+      "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4"
+    },
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "browser-games",
+      "edtech",
+      "game-based-learning",
+      "game-development",
+      "game-generation",
+      "llm",
+      "reinforcement-learning",
+      "rl-environment"
+    ],
+    "html_url": "https://github.com/HKUDS/Game-Anything",
+    "stargazers_count": 7056,
+    "language": "JavaScript",
+    "forks_count": 671,
+    "open_issues_count": 22,
+    "created_at": "2026-12-06T05:12:35Z",
+    "updated_at": "2026-12-14T01:57:42Z",
+    "pushed_at": "2026-12-13T09:29:44Z"
+  },
+  {
+    "id": 1471624301,
+    "name": "opengame",
+    "full_name": "nexu-io/opengame",
+    "owner": {
+      "login": "nexu-io",
+      "avatar_url": "https://avatars.githubusercontent.com/u/263625318?v=4"
+    },
+    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-game-generator",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "game-development",
+      "game-engine",
+      "indie-game",
+      "local-first",
+      "mcp",
+      "mini-games",
+      "playable-ads",
+      "threejs",
+      "unity",
+      "unreal-engine",
+      "vibe-coding",
+      "wechat-minigame"
+    ],
+    "html_url": "https://github.com/nexu-io/opengame",
+    "stargazers_count": 6838,
+    "language": "TypeScript",
+    "forks_count": 1029,
+    "open_issues_count": 166,
+    "created_at": "2026-11-25T10:35:45Z",
+    "updated_at": "2026-12-14T01:55:13Z",
+    "pushed_at": "2026-12-13T21:29:20Z"
+  },
+  {
+    "id": 1468649172,
+    "name": "100x-engineer-skill",
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "owner": {
+      "login": "DeadInternetStudios",
+      "avatar_url": "https://avatars.githubusercontent.com/u/132347856?v=4"
+    },
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "topics": [
+      "agent-skill",
+      "agent-tools",
+      "agentic-engineering",
+      "ai-agent-skills",
+      "ai-code-review",
+      "ai-coding-agent",
+      "ai-skills",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "codex-cli",
+      "codex-skill",
+      "cursor-ai",
+      "formal-methods",
+      "formal-verification",
+      "model-checking",
+      "openai-codex",
+      "property-based-testing",
+      "skill-library",
+      "verification",
+      "windsurf"
+    ],
+    "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "stargazers_count": 6828,
+    "language": "JavaScript",
+    "forks_count": 526,
+    "open_issues_count": 0,
+    "created_at": "2026-11-23T11:06:07Z",
+    "updated_at": "2026-12-14T01:59:58Z",
+    "pushed_at": "2026-12-13T21:16:32Z"
+  },
+  {
+    "id": 1465281397,
+    "name": "xnulinux",
+    "full_name": "AFK-surf/xnulinux",
+    "owner": {
+      "login": "AFK-surf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/221804798?v=4"
+    },
+    "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+    "topics": [],
+    "html_url": "https://github.com/AFK-surf/xnulinux",
+    "stargazers_count": 6512,
+    "language": "C",
+    "forks_count": 391,
+    "open_issues_count": 65,
+    "created_at": "2026-11-20T10:18:31Z",
+    "updated_at": "2026-12-14T01:45:46Z",
+    "pushed_at": "2026-12-13T15:05:18Z"
+  },
+  {
+    "id": 1460598165,
+    "name": "agy-powertools",
+    "full_name": "WhiteBr1ck/agy-powertools",
+    "owner": {
+      "login": "WhiteBr1ck",
+      "avatar_url": "https://avatars.githubusercontent.com/u/187858878?v=4"
+    },
+    "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+    "topics": [
+      "antigravity",
+      "antigravity-plugin",
+      "codex",
+      "telemetry",
+      "ui-enhancement"
+    ],
+    "html_url": "https://github.com/WhiteBr1ck/agy-powertools",
+    "stargazers_count": 6382,
+    "language": "JavaScript",
+    "forks_count": 341,
+    "open_issues_count": 12,
+    "created_at": "2026-11-16T21:35:31Z",
+    "updated_at": "2026-12-14T01:32:01Z",
+    "pushed_at": "2026-12-13T11:51:23Z"
+  },
+  {
+    "id": 1491559010,
+    "name": "all-uncensored-ai",
+    "full_name": "51bodila/all-uncensored-ai",
+    "owner": {
+      "login": "51bodila",
+      "avatar_url": "https://avatars.githubusercontent.com/u/360441996?v=4"
+    },
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "topics": [
+      "abliterated",
+      "cli",
+      "gguf",
+      "llm",
+      "local-ai",
+      "local-llm",
+      "offline-ai",
+      "ollama",
+      "privacy",
+      "python",
+      "self-hosted",
+      "uncensored",
+      "uncensored-ai"
+    ],
+    "html_url": "https://github.com/51bodila/all-uncensored-ai",
+    "stargazers_count": 6284,
+    "language": "Python",
+    "forks_count": 637,
+    "open_issues_count": 39,
+    "created_at": "2026-12-10T16:25:28Z",
+    "updated_at": "2026-12-14T02:00:52Z",
+    "pushed_at": "2026-12-10T23:26:39Z"
+  },
+  {
+    "id": 1473500322,
+    "name": "f-ck_data_brokers",
+    "full_name": "gary23w/f-ck_data_brokers",
+    "owner": {
+      "login": "gary23w",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61893883?v=4"
+    },
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "topics": [
+      "ccpa",
+      "cli",
+      "data-brokers",
+      "data-deletion",
+      "gdpr",
+      "lgpd",
+      "mcp",
+      "mcp-server",
+      "opt-out",
+      "personal-data",
+      "pipeda",
+      "privacy",
+      "privacy-tools",
+      "python"
+    ],
+    "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+    "stargazers_count": 6206,
+    "language": "Python",
+    "forks_count": 547,
+    "open_issues_count": 23,
+    "created_at": "2026-11-26T17:53:07Z",
+    "updated_at": "2026-12-14T01:59:30Z",
+    "pushed_at": "2026-12-13T21:17:06Z"
+  }
+]
