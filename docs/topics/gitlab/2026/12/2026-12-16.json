@@ -1,0 +1,611 @@
+[
+  {
+    "id": 1491321966,
+    "name": "gitux",
+    "full_name": "viztea/gitux",
+    "owner": {
+      "login": "viztea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/44017640?v=4"
+    },
+    "description": "A fast, Fork-like Git client for Linux, written in Rust.",
+    "topics": [
+      "ai",
+      "desktop-app",
+      "git-ui",
+      "github",
+      "gitlab",
+      "linux"
+    ],
+    "html_url": "https://github.com/viztea/gitux",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T13:10:45Z",
+    "updated_at": "2026-12-13T15:59:30Z",
+    "pushed_at": "2026-12-14T23:11:54Z"
+  },
+  {
+    "id": 1491578372,
+    "name": "majordome",
+    "full_name": "Misfits09/majordome",
+    "owner": {
+      "login": "Misfits09",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20032117?v=4"
+    },
+    "description": "Open-source, self-hosted coding agents for your whole team. Each works in its own sandbox on Docker or Kubernetes, from the browser, Slack or GitHub. Runs Claude Code and Codex too.",
+    "topics": [
+      "ai-agents",
+      "background-agents",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "devtools",
+      "fastapi",
+      "gitlab",
+      "helm",
+      "kubernetes",
+      "llm",
+      "multi-tenant",
+      "nextjs",
+      "sandbox",
+      "self-hosted",
+      "slack-bot",
+      "software-engineering"
+    ],
+    "html_url": "https://github.com/Misfits09/majordome",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T16:41:49Z",
+    "updated_at": "2026-12-12T21:50:06Z",
+    "pushed_at": "2026-12-13T21:27:17Z"
+  },
+  {
+    "id": 1491747967,
+    "name": "tern-glab-tui",
+    "full_name": "Seljuke/tern-glab-tui",
+    "owner": {
+      "login": "Seljuke",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16338294?v=4"
+    },
+    "description": "Native Tern terminal plugin for browsing, reviewing, and managing GitLab merge requests, CI pipelines, and issues.",
+    "topics": [
+      "ci-cd",
+      "code-review",
+      "gitlab",
+      "luau",
+      "merge-requests",
+      "terminal",
+      "tern",
+      "tern-plugin",
+      "tui"
+    ],
+    "html_url": "https://github.com/Seljuke/tern-glab-tui",
+    "stargazers_count": 1,
+    "language": "Luau",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T19:20:49Z",
+    "updated_at": "2026-12-14T12:15:28Z",
+    "pushed_at": "2026-12-14T14:07:56Z"
+  },
+  {
+    "id": 1496229959,
+    "name": "paperclip-multitenant",
+    "full_name": "RajShimpi/paperclip-multitenant",
+    "owner": {
+      "login": "RajShimpi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/140874562?v=4"
+    },
+    "description": "Multi-tenant edition of Paperclip, the open-source app for managing AI agents: private projects per person, per-person GitLab access, personal agents, and Plane, Zammad, Crisp, WhatsApp and Outlook integrations. Built on paperclipai/paperclip (MIT).",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "gitlab",
+      "multi-tenant",
+      "paperclip"
+    ],
+    "html_url": "https://github.com/RajShimpi/paperclip-multitenant",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 38,
+    "created_at": "2026-12-14T11:25:48Z",
+    "updated_at": "2026-12-14T12:02:54Z",
+    "pushed_at": "2026-12-14T11:55:35Z"
+  },
+  {
+    "id": 1496503542,
+    "name": "gantt-ai",
+    "full_name": "ScientistMe/gantt-ai",
+    "owner": {
+      "login": "ScientistMe",
+      "avatar_url": "https://avatars.githubusercontent.com/u/44803516?v=4"
+    },
+    "description": "Your Agile backlog as a live Gantt chart: Azure DevOps, Jira, GitLab, GitHub, Linear, Trello & more. Drag to edit, synced back. Free desktop app (Neutralino.js).",
+    "topics": [
+      "agile",
+      "azure-devops",
+      "desktop-app",
+      "gantt",
+      "gantt-chart",
+      "gitlab",
+      "jira",
+      "linear",
+      "neutralinojs",
+      "project-management"
+    ],
+    "html_url": "https://github.com/ScientistMe/gantt-ai",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T15:10:25Z",
+    "updated_at": "2026-12-14T17:36:32Z",
+    "pushed_at": "2026-12-14T22:21:45Z"
+  },
+  {
+    "id": 1495849206,
+    "name": "Developer-Learning-Library",
+    "full_name": "ansh23coder/Developer-Learning-Library",
+    "owner": {
+      "login": "ansh23coder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/129752509?v=4"
+    },
+    "description": "A knowledge hub for developers to learn, build, explore, and grow with curated notes, PDFs, roadmaps, cheat sheets, and learning resources. 🚀",
+    "topics": [
+      "algorithms",
+      "aws",
+      "azure",
+      "backend-development",
+      "cheatsheets",
+      "cloud-computing",
+      "cpp",
+      "dags",
+      "data-engineering",
+      "databsase",
+      "devops",
+      "dsa",
+      "frontend-development",
+      "gcp",
+      "gitlab",
+      "interview-preparation",
+      "learning-resources",
+      "programming",
+      "pyspark",
+      "python"
+    ],
+    "html_url": "https://github.com/ansh23coder/Developer-Learning-Library",
+    "stargazers_count": 1,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T05:15:33Z",
+    "updated_at": "2026-12-14T05:37:01Z",
+    "pushed_at": "2026-12-15T07:31:39Z"
+  },
+  {
+    "id": 1491920665,
+    "name": "CVE-2026-109113",
+    "full_name": "ex-cal1bur/CVE-2026-109113",
+    "owner": {
+      "login": "ex-cal1bur",
+      "avatar_url": "https://avatars.githubusercontent.com/u/73300841?v=4"
+    },
+    "description": "Working PoC for CVE-2026-109113. GitLab MR pipelines protected-variable leak. n-day, lab only.",
+    "topics": [
+      "cicd",
+      "cve",
+      "cve-2026-109113",
+      "exploit",
+      "gitlab",
+      "poc",
+      "security",
+      "vulnerability"
+    ],
+    "html_url": "https://github.com/ex-cal1bur/CVE-2026-109113",
+    "stargazers_count": 1,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T22:34:34Z",
+    "updated_at": "2026-12-12T01:55:32Z",
+    "pushed_at": "2026-12-13T00:55:30Z"
+  },
+  {
+    "id": 1492521439,
+    "name": "charmed-icons-browser-extension",
+    "full_name": "davidabou/charmed-icons-browser-extension",
+    "owner": {
+      "login": "davidabou",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72009265?v=4"
+    },
+    "description": "💝 Charmed Icons in the file browsers of GitHub, GitLab, Gitea and Forgejo",
+    "topics": [
+      "browser-extension",
+      "charmed-icons",
+      "github",
+      "gitlab",
+      "icons",
+      "vue",
+      "wxt"
+    ],
+    "html_url": "https://github.com/davidabou/charmed-icons-browser-extension",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-11T10:34:51Z",
+    "updated_at": "2026-12-15T11:23:41Z",
+    "pushed_at": "2026-12-14T18:14:41Z"
+  },
+  {
+    "id": 1489521759,
+    "name": "SourceWise-AI_Functional_Application_Assistant",
+    "full_name": "KulalMithun/SourceWise-AI_Functional_Application_Assistant",
+    "owner": {
+      "login": "KulalMithun",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76549104?v=4"
+    },
+    "description": "SourceWise connects to GitHub and GitLab to translate complex codebases into plain English functional briefs, impact analyses, and exportable docs for PMs and Business Analysts.",
+    "topics": [
+      "code",
+      "debug",
+      "fullsatck",
+      "git",
+      "github",
+      "gitlab",
+      "software",
+      "software-architecture",
+      "software-design",
+      "software-development",
+      "software-engineering"
+    ],
+    "html_url": "https://github.com/KulalMithun/SourceWise-AI_Functional_Application_Assistant",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T07:11:04Z",
+    "updated_at": "2026-12-09T14:06:56Z",
+    "pushed_at": "2026-12-11T05:28:04Z"
+  },
+  {
+    "id": 1498285440,
+    "name": "gitlab-restic-drive",
+    "full_name": "glebvmx/gitlab-restic-drive",
+    "owner": {
+      "login": "glebvmx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/40228716?v=4"
+    },
+    "description": "Зашифрованные резервные копии GitLab в Google Drive через Restic и Go. OAuth 2.0, Vault HA, потоковая проверка SHA-256.",
+    "topics": [
+      "backup",
+      "disaster-recovery",
+      "gitlab",
+      "golang",
+      "google-drive",
+      "grafana",
+      "hashicorp-vault",
+      "oauth2",
+      "prometheus",
+      "restic",
+      "systemd"
+    ],
+    "html_url": "https://github.com/glebvmx/gitlab-restic-drive",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T19:49:10Z",
+    "updated_at": "2026-12-15T19:49:33Z",
+    "pushed_at": "2026-12-15T19:54:26Z"
+  },
+  {
+    "id": 1495387214,
+    "name": "platform-pulse-chart",
+    "full_name": "ptrck-sh/platform-pulse-chart",
+    "owner": {
+      "login": "ptrck-sh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/297413854?v=4"
+    },
+    "description": "Helm chart for platform-pulse. Mirror of gitlab.com/ptrck-sh/platform-pulse-chart",
+    "topics": [
+      "gitlab",
+      "helm",
+      "homelab",
+      "kubernetes",
+      "prometheus"
+    ],
+    "html_url": "https://github.com/ptrck-sh/platform-pulse-chart",
+    "stargazers_count": 0,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-13T18:54:31Z",
+    "updated_at": "2026-12-13T18:54:44Z",
+    "pushed_at": "2026-12-13T18:54:33Z"
+  },
+  {
+    "id": 1493497817,
+    "name": "burnside-steps",
+    "full_name": "greenwichsteps/burnside-steps",
+    "owner": {
+      "login": "greenwichsteps",
+      "avatar_url": "https://avatars.githubusercontent.com/u/286778234?v=4"
+    },
+    "description": "Website feedback, built for AI agents",
+    "topics": [
+      "agpl",
+      "ai-agents",
+      "bug-reporting",
+      "bug-tracker",
+      "cloudflare-workers",
+      "coding-agents",
+      "feedback",
+      "feedback-tool",
+      "feedback-widget",
+      "github-issues",
+      "gitlab",
+      "issue-tracker",
+      "linear",
+      "linear-app",
+      "screenshot",
+      "self-hosted",
+      "user-feedback",
+      "visual-feedback",
+      "website-feedback"
+    ],
+    "html_url": "https://github.com/greenwichsteps/burnside-steps",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T04:32:56Z",
+    "updated_at": "2026-12-12T15:42:20Z",
+    "pushed_at": "2026-12-14T19:08:58Z"
+  },
+  {
+    "id": 1493535987,
+    "name": "git-yard",
+    "full_name": "yuenletsgo/git-yard",
+    "owner": {
+      "login": "yuenletsgo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6859228?v=4"
+    },
+    "description": "Turn your GitHub or GitLab contribution graph into a card you can embed on any site.",
+    "topics": [
+      "cloudflare-workers",
+      "contribution-graph",
+      "embed",
+      "github-contributions",
+      "github-stats",
+      "gitlab",
+      "iframe",
+      "portfolio",
+      "widget"
+    ],
+    "html_url": "https://github.com/yuenletsgo/git-yard",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T05:25:21Z",
+    "updated_at": "2026-12-12T05:53:13Z",
+    "pushed_at": "2026-12-13T06:26:31Z"
+  },
+  {
+    "id": 1493737198,
+    "name": "forgeshelf",
+    "full_name": "Forgeshelf/forgeshelf",
+    "owner": {
+      "login": "Forgeshelf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368170320?v=4"
+    },
+    "description": "Signed package repositories (apt, rpm, F-Droid…) built from GitHub, GitLab and Codeberg releases.",
+    "topics": [
+      "actix-web",
+      "alpine-linux",
+      "appimage",
+      "apt",
+      "archlinux",
+      "codeberg",
+      "fdroid",
+      "forgejo",
+      "github-releases",
+      "gitlab",
+      "lazy-cache",
+      "package-repository",
+      "release-monitoring",
+      "rpm",
+      "rust",
+      "self-hosted",
+      "vuejs",
+      "vuetify"
+    ],
+    "html_url": "https://github.com/Forgeshelf/forgeshelf",
+    "stargazers_count": 0,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 5,
+    "created_at": "2026-12-12T09:39:49Z",
+    "updated_at": "2026-12-12T11:02:44Z",
+    "pushed_at": "2026-12-16T00:17:30Z"
+  },
+  {
+    "id": 1489422398,
+    "name": "lintlang-gitlab-component",
+    "full_name": "hermes-labs-ai/lintlang-gitlab-component",
+    "owner": {
+      "login": "hermes-labs-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/268484395?v=4"
+    },
+    "description": "Versioned LintLang CI component for static agent-instruction checks and GitLab Code Quality reports.",
+    "topics": [
+      "ai-agents",
+      "code-quality",
+      "continuous-integration",
+      "gitlab",
+      "gitlab-ci",
+      "gitlab-component",
+      "hermes-labs",
+      "linting",
+      "lintlang",
+      "static-analysis"
+    ],
+    "html_url": "https://github.com/hermes-labs-ai/lintlang-gitlab-component",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T05:22:50Z",
+    "updated_at": "2026-12-13T18:37:03Z",
+    "pushed_at": "2026-12-13T06:40:06Z"
+  },
+  {
+    "id": 1494965091,
+    "name": "devGraph",
+    "full_name": "bitzzzdev/devGraph",
+    "owner": {
+      "login": "bitzzzdev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/361107191?v=4"
+    },
+    "description": "A customizable React and Next.js component for visualizing Git activity with 23+ graph styles, anime-inspired animations, contribution calendars, live configuration, and light/dark themes. Works with any Git provider.",
+    "topics": [
+      "commit-graph",
+      "git",
+      "github-config",
+      "gitlab",
+      "nextjs",
+      "react"
+    ],
+    "html_url": "https://github.com/bitzzzdev/devGraph",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-13T11:51:59Z",
+    "updated_at": "2026-12-13T13:51:19Z",
+    "pushed_at": "2026-12-14T15:54:24Z"
+  },
+  {
+    "id": 1498067428,
+    "name": "gitlab-homelab-observability",
+    "full_name": "itstalha-ai/gitlab-homelab-observability",
+    "owner": {
+      "login": "itstalha-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/250870685?v=4"
+    },
+    "description": "Self-hosted GitLab on k3s with per-component Grafana dashboards, Prometheus alerts, runbooks and break-it scenarios",
+    "topics": [
+      "gitlab",
+      "grafana",
+      "helm",
+      "homelab",
+      "k3s",
+      "kubernetes",
+      "observability",
+      "prometheus"
+    ],
+    "html_url": "https://github.com/itstalha-ai/gitlab-homelab-observability",
+    "stargazers_count": 0,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T16:39:12Z",
+    "updated_at": "2026-12-15T16:39:23Z",
+    "pushed_at": "2026-12-15T16:56:01Z"
+  },
+  {
+    "id": 1494823389,
+    "name": "orquestra",
+    "full_name": "paulozaneripe/orquestra",
+    "owner": {
+      "login": "paulozaneripe",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56897757?v=4"
+    },
+    "description": "Orquestrador desktop de agentes de IA para Windows: filas de agentes com plano aprovado, painel de juízes, Git e MRs no GitLab e YouTrack, pelas CLIs do Claude Code e do Codex. Em português e inglês.",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "electron",
+      "gitlab",
+      "llm",
+      "mantine",
+      "orchestration",
+      "react",
+      "rust",
+      "sqlite",
+      "windows",
+      "youtrack"
+    ],
+    "html_url": "https://github.com/paulozaneripe/orquestra",
+    "stargazers_count": 0,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-13T09:01:29Z",
+    "updated_at": "2026-12-13T09:01:42Z",
+    "pushed_at": "2026-12-15T18:11:49Z"
+  },
+  {
+    "id": 1496266647,
+    "name": "repodeck",
+    "full_name": "tdjunwei/repodeck",
+    "owner": {
+      "login": "tdjunwei",
+      "avatar_url": "https://avatars.githubusercontent.com/u/27008347?v=4"
+    },
+    "description": "A lightweight, fast git desktop app: repo overview, commit graph, drag-and-drop branch actions, git includeIf profiles",
+    "topics": [
+      "github",
+      "gitlab",
+      "repositories",
+      "repository",
+      "repository-management"
+    ],
+    "html_url": "https://github.com/tdjunwei/repodeck",
+    "stargazers_count": 0,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T11:58:41Z",
+    "updated_at": "2026-12-14T17:33:55Z",
+    "pushed_at": "2026-12-15T18:36:16Z"
+  },
+  {
+    "id": 1491577993,
+    "name": "featuretale",
+    "full_name": "pradeep-yenkuwale/featuretale",
+    "owner": {
+      "login": "pradeep-yenkuwale",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18160948?v=4"
+    },
+    "description": "Gated, test-first feature delivery for Claude Code: idea → BRD → HLD → LLD → plan → build → review, with a tracker any developer or agent can resume from.",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "code-review",
+      "developer-workflow",
+      "github-config",
+      "gitlab",
+      "software-design",
+      "tdd"
+    ],
+    "html_url": "https://github.com/pradeep-yenkuwale/featuretale",
+    "stargazers_count": 0,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T16:41:28Z",
+    "updated_at": "2026-12-10T16:47:01Z",
+    "pushed_at": "2026-12-13T13:49:01Z"
+  }
+]

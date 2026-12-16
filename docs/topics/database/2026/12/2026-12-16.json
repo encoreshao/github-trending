@@ -1,0 +1,618 @@
+[
+  {
+    "id": 1491263033,
+    "name": "react-todo-list-app",
+    "full_name": "LowerPyromancerLobby/react-todo-list-app",
+    "owner": {
+      "login": "LowerPyromancerLobby",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362957960?v=4"
+    },
+    "description": "React Todo List App is a lightweight task management web application built with React that lets users add, edit, filter, and track daily tasks with local storage persistence. Developers and learners use it to organize workflows, manage priorities, and practice component state management.",
+    "topics": [
+      "app",
+      "dart",
+      "database",
+      "db",
+      "flutter",
+      "list",
+      "local",
+      "mini-project",
+      "mobile",
+      "mobile-app",
+      "object-box",
+      "production",
+      "project",
+      "sqflite",
+      "sqlite",
+      "todo",
+      "todo-list-app",
+      "todo-list-project",
+      "todolistapp"
+    ],
+    "html_url": "https://github.com/LowerPyromancerLobby/react-todo-list-app",
+    "stargazers_count": 107,
+    "language": "Go",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T12:18:34Z",
+    "updated_at": "2026-12-14T14:19:21Z",
+    "pushed_at": "2026-12-16T01:07:02Z"
+  },
+  {
+    "id": 1489385773,
+    "name": "API-Database-Engineering",
+    "full_name": "Hazrat-Ali9/API-Database-Engineering",
+    "owner": {
+      "login": "Hazrat-Ali9",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122374893?v=4"
+    },
+    "description": "🍏 APIs 🍎 and 🍅 databases 🌽 are 🫑 fundamental 🍖 components 🥩 of 🍔 almost 🍿 every 🥞 modern 🥦 software 🥔 application 🍆 enable 🥐 communication 🧄 between 🦑 services 🦐 organize 🍯 information 🥨 enforce 🧀 business 🌶 rules 🏦 support 🏯 reliable 🚂 data 🕌 operations 🏟",
+    "topics": [
+      "api",
+      "api-integration",
+      "data",
+      "data-analytics",
+      "data-engineering",
+      "database"
+    ],
+    "html_url": "https://github.com/Hazrat-Ali9/API-Database-Engineering",
+    "stargazers_count": 103,
+    "language": null,
+    "forks_count": 5,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T04:38:29Z",
+    "updated_at": "2026-12-14T23:04:16Z",
+    "pushed_at": "2026-12-09T05:00:16Z"
+  },
+  {
+    "id": 1490849748,
+    "name": "PostgreSQL-Integration",
+    "full_name": "Hazrat-Ali9/PostgreSQL-Integration",
+    "owner": {
+      "login": "Hazrat-Ali9",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122374893?v=4"
+    },
+    "description": "⚽PostgreSQL ⚾ Integration 🥎 Database 🏀 Engineering 🏐 explores 🏉 how 🎮 to 🥋 connect 🏓 query 🤿 manage ⛸ secure 🎳 optimize 🎉 PostgreSQL 🎊 databases 🥊within 🥌 modern 📔 software 📕 applications 📖 integration 📗patterns 📘 Python 📙 Django 📚 FastAPI 📓 Flask 🧲 Node.js 🪣 Express.js 💊 backend 🧺 technologies ⚱",
+    "topics": [
+      "data",
+      "database",
+      "dataset",
+      "integration",
+      "postgresql"
+    ],
+    "html_url": "https://github.com/Hazrat-Ali9/PostgreSQL-Integration",
+    "stargazers_count": 56,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-10T05:34:25Z",
+    "updated_at": "2026-12-14T15:40:38Z",
+    "pushed_at": "2026-12-11T18:22:05Z"
+  },
+  {
+    "id": 1497814398,
+    "name": "Vitest-Environment-Prisma-Postgres",
+    "full_name": "Ajimati/Vitest-Environment-Prisma-Postgres",
+    "owner": {
+      "login": "Ajimati",
+      "avatar_url": "https://avatars.githubusercontent.com/u/107374962?v=4"
+    },
+    "description": "Vitest environment for Prisma & PostgreSQL designed for fast integration tests: seed your database once with production-like data, then run each test in a tran…",
+    "topics": [
+      "database",
+      "javascript",
+      "nodejs",
+      "orm",
+      "performance",
+      "postgres",
+      "postgresql",
+      "prisma",
+      "prisma-client",
+      "seed",
+      "seeding",
+      "testing",
+      "transaction",
+      "transactions",
+      "typescript",
+      "vitest"
+    ],
+    "html_url": "https://github.com/Ajimati/Vitest-Environment-Prisma-Postgres",
+    "stargazers_count": 16,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T13:19:43Z",
+    "updated_at": "2026-12-16T00:05:56Z",
+    "pushed_at": "2026-12-15T13:20:24Z"
+  },
+  {
+    "id": 1496369507,
+    "name": "trajectdb",
+    "full_name": "future-agi/trajectdb",
+    "owner": {
+      "login": "future-agi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/147392366?v=4"
+    },
+    "description": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
+    "topics": [
+      "ai-agents",
+      "clickhouse",
+      "database",
+      "mcp",
+      "multimodal",
+      "observability",
+      "opentelemetry",
+      "postgresql",
+      "rlvr",
+      "rust"
+    ],
+    "html_url": "https://github.com/future-agi/trajectdb",
+    "stargazers_count": 15,
+    "language": "Rust",
+    "forks_count": 3,
+    "open_issues_count": 6,
+    "created_at": "2026-12-14T13:27:06Z",
+    "updated_at": "2026-12-16T01:29:06Z",
+    "pushed_at": "2026-12-16T01:46:50Z"
+  },
+  {
+    "id": 1493107088,
+    "name": "brr",
+    "full_name": "Nextdoor/brr",
+    "owner": {
+      "login": "Nextdoor",
+      "avatar_url": "https://avatars.githubusercontent.com/u/605176?v=4"
+    },
+    "description": "Make slowly changing data go brr.",
+    "topics": [
+      "database",
+      "datalake",
+      "datastore",
+      "sstable",
+      "valkey"
+    ],
+    "html_url": "https://github.com/Nextdoor/brr",
+    "stargazers_count": 7,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 10,
+    "created_at": "2026-12-11T19:37:47Z",
+    "updated_at": "2026-12-14T18:18:42Z",
+    "pushed_at": "2026-12-14T22:43:33Z"
+  },
+  {
+    "id": 1496015155,
+    "name": "replicord",
+    "full_name": "E4crypt3d/replicord",
+    "owner": {
+      "login": "E4crypt3d",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71579244?v=4"
+    },
+    "description": "Offline-first peer-to-peer replication for SQLite. No server needed.",
+    "topics": [
+      "conflict-resolution",
+      "crdt",
+      "database",
+      "distributed-systems",
+      "embedded-database",
+      "local-first",
+      "offline-first",
+      "p2p",
+      "peer-to-peer",
+      "replication",
+      "rusqlite",
+      "rust",
+      "sqlite",
+      "sqlite3",
+      "sync",
+      "tls",
+      "version-vector",
+      "websocket"
+    ],
+    "html_url": "https://github.com/E4crypt3d/replicord",
+    "stargazers_count": 6,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T08:14:01Z",
+    "updated_at": "2026-12-15T12:09:41Z",
+    "pushed_at": "2026-12-14T11:17:21Z"
+  },
+  {
+    "id": 1490384554,
+    "name": "BlackBook-Database",
+    "full_name": "SecretHeart70/BlackBook-Database",
+    "owner": {
+      "login": "SecretHeart70",
+      "avatar_url": "https://avatars.githubusercontent.com/u/351355823?v=4"
+    },
+    "description": "BlackBook Database — open-source project with focused tooling and clear documentation. Optimised for database.",
+    "topics": [
+      "auto-recommendation",
+      "benchmark-suites",
+      "coverage-analysis",
+      "csv",
+      "data-pipeline",
+      "data-quality-checks",
+      "database",
+      "import-export-tools",
+      "max-reach-algorithm",
+      "metadata-indexing",
+      "query-builder",
+      "schema-management",
+      "statistical-modeling",
+      "vehicle-selection-engine"
+    ],
+    "html_url": "https://github.com/SecretHeart70/BlackBook-Database",
+    "stargazers_count": 3,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T19:54:24Z",
+    "updated_at": "2026-12-10T16:06:41Z",
+    "pushed_at": "2026-12-13T14:19:14Z"
+  },
+  {
+    "id": 1492581380,
+    "name": "ZoneTree.Sql.Server",
+    "full_name": "ZoneTree/ZoneTree.Sql.Server",
+    "owner": {
+      "login": "ZoneTree",
+      "avatar_url": "https://avatars.githubusercontent.com/u/270736395?v=4"
+    },
+    "description": "A high-performance relational database server with ACID transactions, concurrent SQL sessions, and a low-latency binary protocol over TCP and Unix domain sockets.",
+    "topics": [
+      "acid",
+      "ado-net",
+      "binary-protocol",
+      "client-server",
+      "csharp",
+      "database",
+      "database-engine",
+      "database-server",
+      "dotnet",
+      "high-performance",
+      "puregate",
+      "relational-database",
+      "sql",
+      "sql-server",
+      "storage-engine",
+      "transactions",
+      "zonetree"
+    ],
+    "html_url": "https://github.com/ZoneTree/ZoneTree.Sql.Server",
+    "stargazers_count": 3,
+    "language": "C#",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-11T11:35:41Z",
+    "updated_at": "2026-12-15T23:41:36Z",
+    "pushed_at": "2026-12-15T21:13:21Z"
+  },
+  {
+    "id": 1497536370,
+    "name": "ZeBridge",
+    "full_name": "calang000/ZeBridge",
+    "owner": {
+      "login": "calang000",
+      "avatar_url": "https://avatars.githubusercontent.com/u/90231560?v=4"
+    },
+    "description": "A bidirectional, local-first sync engine between Postgres and edge SQLite/PGLITE/Postgres/DuckDB clients over NATS",
+    "topics": [
+      "change-data-capture",
+      "database",
+      "duckdb",
+      "local-first",
+      "natsio",
+      "postgresql",
+      "zig"
+    ],
+    "html_url": "https://github.com/calang000/ZeBridge",
+    "stargazers_count": 3,
+    "language": "Zig",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T09:15:28Z",
+    "updated_at": "2026-12-15T15:18:47Z",
+    "pushed_at": "2026-12-15T09:16:38Z"
+  },
+  {
+    "id": 1496212449,
+    "name": "DevCheatSheets",
+    "full_name": "rsamwilson2323-cloud/DevCheatSheets",
+    "owner": {
+      "login": "rsamwilson2323-cloud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/242567173?v=4"
+    },
+    "description": "🚀 DevCheatSheets: 125+ editable, print-ready Word cheat sheets for shortcuts & commands across programming, web dev, AI/ML, databases, cybersecurity, DevOps, cloud & design tools—built to learn faster and work smarter! #cheatsheet #programming #developers #coding #devops #webdev #ai #cybersecurity",
+    "topics": [
+      "artificial-intelligence",
+      "awesome-list",
+      "cheatsheet",
+      "cheatsheets",
+      "cloud-computing",
+      "command-line",
+      "cybersecurity",
+      "data-science",
+      "database",
+      "developer-tools",
+      "devops",
+      "docker",
+      "javascript",
+      "keyboard-shortcuts",
+      "linux",
+      "machine-learning",
+      "productivity",
+      "programming",
+      "python",
+      "web-development"
+    ],
+    "html_url": "https://github.com/rsamwilson2323-cloud/DevCheatSheets",
+    "stargazers_count": 3,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T11:09:49Z",
+    "updated_at": "2026-12-15T09:13:01Z",
+    "pushed_at": "2026-12-14T11:21:14Z"
+  },
+  {
+    "id": 1494128309,
+    "name": "hematite",
+    "full_name": "Incept0s/hematite",
+    "owner": {
+      "login": "Incept0s",
+      "avatar_url": "https://avatars.githubusercontent.com/u/242026879?v=4"
+    },
+    "description": "Native SQL workbench for Oracle, PostgreSQL and MySQL. Rust + egui.",
+    "topics": [
+      "database",
+      "egui",
+      "rust",
+      "sql",
+      "sql-client"
+    ],
+    "html_url": "https://github.com/Incept0s/hematite",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T16:42:06Z",
+    "updated_at": "2026-12-15T09:04:10Z",
+    "pushed_at": "2026-12-15T09:04:07Z"
+  },
+  {
+    "id": 1497148261,
+    "name": "Ginx",
+    "full_name": "GWBHandhelds/Ginx",
+    "owner": {
+      "login": "GWBHandhelds",
+      "avatar_url": "https://avatars.githubusercontent.com/u/203482288?v=4"
+    },
+    "description": "All of your android apps, pc games, and rom saves across all android devices in one place.",
+    "topics": [
+      "android",
+      "cloud",
+      "data",
+      "database",
+      "emulation",
+      "emulators",
+      "gemini-ai"
+    ],
+    "html_url": "https://github.com/GWBHandhelds/Ginx",
+    "stargazers_count": 2,
+    "language": "Kotlin",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T02:10:54Z",
+    "updated_at": "2026-12-15T19:10:23Z",
+    "pushed_at": "2026-12-15T03:44:51Z"
+  },
+  {
+    "id": 1497884070,
+    "name": "migsafe",
+    "full_name": "kelly-leon/migsafe",
+    "owner": {
+      "login": "kelly-leon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/233233282?v=4"
+    },
+    "description": "Offline static analyzer that catches dangerous SQL migrations before they hit production. Zero config, single binary, CI-ready.",
+    "topics": [
+      "ci-cd",
+      "cli",
+      "database",
+      "develper-tools",
+      "devops",
+      "golang",
+      "migration",
+      "static-analysis"
+    ],
+    "html_url": "https://github.com/kelly-leon/migsafe",
+    "stargazers_count": 2,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T14:15:25Z",
+    "updated_at": "2026-12-15T14:29:00Z",
+    "pushed_at": "2026-12-15T14:21:26Z"
+  },
+  {
+    "id": 1493006392,
+    "name": "grantlapse",
+    "full_name": "ahmershahdev/grantlapse",
+    "owner": {
+      "login": "ahmershahdev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/220040732?v=4"
+    },
+    "description": "Kubernetes operator for temporary database access: request, approve, and automatic removal when time runs out. PostgreSQL, MySQL and SQL Server. Java, Quarkus, Angular.",
+    "topics": [
+      "access-control",
+      "ahmershahdev",
+      "angular",
+      "database",
+      "database-security",
+      "helm",
+      "java",
+      "just-in-time-access",
+      "kubernetes",
+      "kubernetes-operator",
+      "mysql",
+      "postgresql",
+      "quarkus",
+      "sql-server",
+      "syedahmershah"
+    ],
+    "html_url": "https://github.com/ahmershahdev/grantlapse",
+    "stargazers_count": 2,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-11T17:54:00Z",
+    "updated_at": "2026-12-14T12:40:08Z",
+    "pushed_at": "2026-12-11T18:00:08Z"
+  },
+  {
+    "id": 1492493790,
+    "name": "qingdb",
+    "full_name": "lsqingfeng/qingdb",
+    "owner": {
+      "login": "lsqingfeng",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8285483?v=4"
+    },
+    "description": "轻量级原生桌面数据库客户端 (Wails + Go + Vue3)：支持达梦 DM8 / MySQL / TiDB / PostgreSQL / SQLite / Redis，兼容 Navicat .ncx 导入，内置 AI 工作区联动",
+    "topics": [
+      "ai",
+      "dameng",
+      "database",
+      "golang",
+      "mysql",
+      "navicat",
+      "postgresql",
+      "redis",
+      "sqlite",
+      "tidb",
+      "vue3",
+      "wails"
+    ],
+    "html_url": "https://github.com/lsqingfeng/qingdb",
+    "stargazers_count": 2,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-11T10:06:53Z",
+    "updated_at": "2026-12-14T09:53:52Z",
+    "pushed_at": "2026-12-12T14:01:48Z"
+  },
+  {
+    "id": 1496502058,
+    "name": "4alldb",
+    "full_name": "4alldb/4alldb",
+    "owner": {
+      "login": "4alldb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368326113?v=4"
+    },
+    "description": "4allDB - The database for AI evidence: your source file, its meaning, its relationships and its metadata, stored as one atomic record.",
+    "topics": [
+      "ai-database",
+      "database",
+      "databases",
+      "graph-database",
+      "nosql-database",
+      "provenance",
+      "sql",
+      "vector-database",
+      "vectordb"
+    ],
+    "html_url": "https://github.com/4alldb/4alldb",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T15:09:23Z",
+    "updated_at": "2026-12-15T02:13:57Z",
+    "pushed_at": "2026-12-14T15:09:41Z"
+  },
+  {
+    "id": 1489902560,
+    "name": "postgresql-database-size",
+    "full_name": "lupaxa-database-toolbox/postgresql-database-size",
+    "owner": {
+      "login": "lupaxa-database-toolbox",
+      "avatar_url": "https://avatars.githubusercontent.com/u/218292227?v=4"
+    },
+    "description": "Report PostgreSQL table row counts and storage size.",
+    "topics": [
+      "cli",
+      "database",
+      "lupaxa",
+      "postgresql",
+      "python",
+      "the-lupaxa-project"
+    ],
+    "html_url": "https://github.com/lupaxa-database-toolbox/postgresql-database-size",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-09T13:03:13Z",
+    "updated_at": "2026-12-09T13:22:36Z",
+    "pushed_at": "2026-12-09T13:35:33Z"
+  },
+  {
+    "id": 1494630745,
+    "name": "Database-Design-Projects",
+    "full_name": "mohsen-alhamed/Database-Design-Projects",
+    "owner": {
+      "login": "mohsen-alhamed",
+      "avatar_url": "https://avatars.githubusercontent.com/u/201585286?v=4"
+    },
+    "description": "A collection of database design projects covering ERD, relational schemas.",
+    "topics": [
+      "database",
+      "database-design",
+      "erd",
+      "relational-schema",
+      "sql",
+      "sql-problems"
+    ],
+    "html_url": "https://github.com/mohsen-alhamed/Database-Design-Projects",
+    "stargazers_count": 1,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-13T04:24:54Z",
+    "updated_at": "2026-12-15T15:52:48Z",
+    "pushed_at": "2026-12-15T15:52:17Z"
+  },
+  {
+    "id": 1492080318,
+    "name": "dbsight",
+    "full_name": "LdevM/dbsight",
+    "owner": {
+      "login": "LdevM",
+      "avatar_url": "https://avatars.githubusercontent.com/u/177058113?v=4"
+    },
+    "description": "See your whole database as a graph: relationships, orphan tables, missing indexes and other optimization hints. PostgreSQL, MySQL, SQLite.",
+    "topics": [
+      "cli",
+      "database",
+      "database-optimization",
+      "erd",
+      "graph",
+      "mysql",
+      "postgresql",
+      "python",
+      "schema",
+      "sqlite",
+      "visualization"
+    ],
+    "html_url": "https://github.com/LdevM/dbsight",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 3,
+    "open_issues_count": 19,
+    "created_at": "2026-12-11T02:17:45Z",
+    "updated_at": "2026-12-13T04:29:14Z",
+    "pushed_at": "2026-12-13T03:51:13Z"
+  }
+]
