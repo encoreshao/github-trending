@@ -5,29 +5,26 @@ const RANBOT_PRODUCTS = [
   {
     name: 'Skills',
     url: 'https://skills.ranbot.online/',
-    icon: '🧠',
+    image: '/brands/skills.svg',
     category: 'Productivity',
     blurb: 'Curated skill playbooks to level up how you work with AI',
-    features: ['Playbook templates', 'Team sharing', 'Version history'],
-    gradient: 'linear-gradient(135deg, #6366f1, #8b5cf6)'
+    features: ['Playbook templates', 'Team sharing', 'Version history']
   },
   {
     name: 'PPT',
     url: 'https://ppt.ranbot.online/',
-    icon: '📊',
+    image: '/brands/ppt.svg',
     category: 'Content',
     blurb: 'Turn ideas into polished presentations in minutes',
-    features: ['AI outline generation', 'Theme library', 'One-click export'],
-    gradient: 'linear-gradient(135deg, #f59e0b, #ef4444)'
+    features: ['AI outline generation', 'Theme library', 'One-click export']
   },
   {
     name: 'RSS',
     url: 'https://rss.ranbot.online/',
-    icon: '📰',
+    image: '/brands/rss.svg',
     category: 'Content',
     blurb: 'Follow the sources that matter, all in one feed',
-    features: ['Smart folders', 'Read-later queue', 'Daily digest'],
-    gradient: 'linear-gradient(135deg, #10b981, #06b6d4)'
+    features: ['Smart folders', 'Read-later queue', 'Daily digest']
   },
   {
     name: 'Video',
@@ -41,11 +38,18 @@ const RANBOT_PRODUCTS = [
   {
     name: 'Data Graph',
     url: 'https://data-graph.ranbot.online/',
-    icon: '🕸️',
+    image: '/brands/data-graph.svg',
     category: 'Data',
     blurb: 'Visualize and explore connected data',
-    features: ['Graph queries', 'Live layouts', 'Export to CSV/JSON'],
-    gradient: 'linear-gradient(135deg, #0ea5e9, #6366f1)'
+    features: ['Graph queries', 'Live layouts', 'Export to CSV/JSON']
+  },
+  {
+    name: 'LoopX',
+    url: 'https://loopx.ranbot.online/',
+    image: '/brands/loopx.png',
+    category: 'Automation',
+    blurb: 'Scheduled AI agents on your Mac that handle the busywork',
+    features: ['Scheduled AI loops', 'GitLab issue fixing', 'Inbox triage drafts']
   },
   {
     name: 'TikTok Scraper',
@@ -96,9 +100,13 @@ const RanbotPromoSection = () => (
           target="_blank"
           rel="noopener noreferrer"
         >
-          <span className="ranbot-promo-icon" style={{ background: product.gradient }}>
-            {product.icon}
-          </span>
+          {product.image ? (
+            <img className="ranbot-promo-icon" src={product.image} alt="" />
+          ) : (
+            <span className="ranbot-promo-icon" style={{ background: product.gradient }}>
+              {product.icon}
+            </span>
+          )}
           <div className="ranbot-promo-heading">
             <span className="ranbot-promo-name">{product.name}</span>
             <span className="ranbot-promo-category">{product.category}</span>
