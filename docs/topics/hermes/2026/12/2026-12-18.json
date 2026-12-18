@@ -1,0 +1,581 @@
+[
+  {
+    "id": 1494919461,
+    "name": "bake-native",
+    "full_name": "gronxb/bake-native",
+    "owner": {
+      "login": "gronxb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41789633?v=4"
+    },
+    "description": "Cross-platform native UI framework that renders the first frame before JS boots — React or Octane + CSS for iOS, Android, macOS, Windows, and Web.",
+    "topics": [
+      "android",
+      "cross-platform",
+      "hermes",
+      "ios",
+      "macos",
+      "react",
+      "rust",
+      "shadcn-ui",
+      "tailwindcss",
+      "web",
+      "windows"
+    ],
+    "html_url": "https://github.com/gronxb/bake-native",
+    "stargazers_count": 26,
+    "language": "TypeScript",
+    "forks_count": 1,
+    "open_issues_count": 3,
+    "created_at": "2026-12-13T10:58:52Z",
+    "updated_at": "2026-12-17T20:55:38Z",
+    "pushed_at": "2026-12-18T01:58:04Z"
+  },
+  {
+    "id": 1494395323,
+    "name": "hermes-team-admin",
+    "full_name": "4ndychu/hermes-team-admin",
+    "owner": {
+      "login": "4ndychu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/306847410?v=4"
+    },
+    "description": "Hermes Agent skill + CLI: let your main agent create, rename and delete agents (profiles) and Bot Mode group chats (rooms) from chat. No desktop app, no clicking, no computer use.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "bot-mode",
+      "cli",
+      "group-chat",
+      "hermes",
+      "hermes-agent",
+      "hermes-skill",
+      "multi-agent",
+      "nous-research",
+      "python"
+    ],
+    "html_url": "https://github.com/4ndychu/hermes-team-admin",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T21:54:20Z",
+    "updated_at": "2026-12-17T11:39:39Z",
+    "pushed_at": "2026-12-12T22:29:59Z"
+  },
+  {
+    "id": 1493708999,
+    "name": "japic",
+    "full_name": "kanryu/japic",
+    "owner": {
+      "login": "kanryu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/759165?v=4"
+    },
+    "description": "Engine-agnostic C ABI to embed JS runtimes, write native C plugins, and build CLIs with a default-deny permission model across 7 engines (QuickJS, Hermes, JerryScript, Duktape, XS, LibJS, Espruino).",
+    "topics": [
+      "duktape",
+      "espuino",
+      "hermes",
+      "hosting",
+      "javascript",
+      "jerryscript",
+      "libjs",
+      "moddable",
+      "native-module",
+      "quickjs"
+    ],
+    "html_url": "https://github.com/kanryu/japic",
+    "stargazers_count": 1,
+    "language": "C",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T09:05:16Z",
+    "updated_at": "2026-12-18T01:01:41Z",
+    "pushed_at": "2026-12-18T00:53:35Z"
+  },
+  {
+    "id": 1499995772,
+    "name": "hermes-void",
+    "full_name": "brdelphus/hermes-void",
+    "owner": {
+      "login": "brdelphus",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28652817?v=4"
+    },
+    "description": "Hermes Agent on Void Linux: multi-arch image with an operator toolbox + Helm chart (PVC-backed config/skills, git-based install, multi-profile)",
+    "topics": [
+      "android",
+      "docker",
+      "hermes",
+      "ios",
+      "k3s",
+      "kubernetes",
+      "podman",
+      "void-linux"
+    ],
+    "html_url": "https://github.com/brdelphus/hermes-void",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T01:12:08Z",
+    "updated_at": "2026-12-17T19:57:42Z",
+    "pushed_at": "2026-12-17T21:12:44Z"
+  },
+  {
+    "id": 1493409545,
+    "name": "hermes-plugins",
+    "full_name": "sandeserveur/hermes-plugins",
+    "owner": {
+      "login": "sandeserveur",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368062995?v=4"
+    },
+    "description": "Hermes desktop plugins: live team strip for kanban profiles and a subscription quota bar",
+    "topics": [
+      "dashboard",
+      "hermes",
+      "hermes-agent",
+      "kanban",
+      "plugins"
+    ],
+    "html_url": "https://github.com/sandeserveur/hermes-plugins",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 3,
+    "created_at": "2026-12-12T02:25:30Z",
+    "updated_at": "2026-12-12T14:06:34Z",
+    "pushed_at": "2026-12-12T13:26:49Z"
+  },
+  {
+    "id": 1494106064,
+    "name": "hermes-webui-persian-rtl",
+    "full_name": "mortezabahmani/hermes-webui-persian-rtl",
+    "owner": {
+      "login": "mortezabahmani",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12591064?v=4"
+    },
+    "description": "Persian RTL layout and self-hosted Vazirmatn typography extension for Hermes WebUI",
+    "topics": [
+      "extensions",
+      "hermes",
+      "hermes-agent",
+      "hermes-webui",
+      "right-to-left",
+      "rtl"
+    ],
+    "html_url": "https://github.com/mortezabahmani/hermes-webui-persian-rtl",
+    "stargazers_count": 0,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T16:20:07Z",
+    "updated_at": "2026-12-12T16:33:03Z",
+    "pushed_at": "2026-12-15T20:00:25Z"
+  },
+  {
+    "id": 1498997129,
+    "name": "example-ui-playground-ts",
+    "full_name": "opraying/example-ui-playground-ts",
+    "owner": {
+      "login": "opraying",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134592882?v=4"
+    },
+    "description": "TypeScript JSX and Effect showcase of the Verx UI widget surface, bundled for Hermes.",
+    "topics": [
+      "example",
+      "hermes",
+      "typescript",
+      "ui"
+    ],
+    "html_url": "https://github.com/opraying/example-ui-playground-ts",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T09:19:37Z",
+    "updated_at": "2026-12-17T14:15:17Z",
+    "pushed_at": "2026-12-17T14:21:05Z"
+  },
+  {
+    "id": 1493208919,
+    "name": "jobSerachOps-Public",
+    "full_name": "sercanerhan/jobSerachOps-Public",
+    "owner": {
+      "login": "sercanerhan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3420568?v=4"
+    },
+    "description": "E2e Fully Automated Job Application Capability for hermes-agent",
+    "topics": [
+      "hermes",
+      "hermes-agent",
+      "hermes-skill",
+      "job-application",
+      "job-search"
+    ],
+    "html_url": "https://github.com/sercanerhan/jobSerachOps-Public",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-11T21:34:56Z",
+    "updated_at": "2026-12-11T21:39:05Z",
+    "pushed_at": "2026-12-11T21:35:03Z"
+  },
+  {
+    "id": 1494569059,
+    "name": "roshi-cert-manager-mcp",
+    "full_name": "RIAEvangelist/roshi-cert-manager-mcp",
+    "owner": {
+      "login": "RIAEvangelist",
+      "avatar_url": "https://avatars.githubusercontent.com/u/369041?v=4"
+    },
+    "description": "100% local Root CA, live Port-443 SNI hot-reload, mDNS & MCP SAN auto-sync, multi-store trust auditing, custom .local domains, and standalone PEM/PFX certificate issuance.",
+    "topics": [
+      "antigravity",
+      "claude-code",
+      "codex",
+      "github-copilot",
+      "hermes",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "roshi-mcp",
+      "twin",
+      "vscode",
+      "windows-mcp"
+    ],
+    "html_url": "https://github.com/RIAEvangelist/roshi-cert-manager-mcp",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-13T02:44:05Z",
+    "updated_at": "2026-12-17T07:51:24Z",
+    "pushed_at": "2026-12-17T07:51:23Z"
+  },
+  {
+    "id": 1497000897,
+    "name": "proofs-prizes-colab",
+    "full_name": "MayCXC/proofs-prizes-colab",
+    "owner": {
+      "login": "MayCXC",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9441877?v=4"
+    },
+    "description": "Zero-script multiplayer Lean 4 research contest kit for Hermes proof-finder and Google Colab",
+    "topics": [
+      "colab",
+      "colaboratory",
+      "hermes",
+      "hermes-agent",
+      "lean",
+      "lean4",
+      "multi-agent"
+    ],
+    "html_url": "https://github.com/MayCXC/proofs-prizes-colab",
+    "stargazers_count": 0,
+    "language": "Jupyter Notebook",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T22:55:30Z",
+    "updated_at": "2026-12-14T23:27:20Z",
+    "pushed_at": "2026-12-15T00:01:17Z"
+  },
+  {
+    "id": 1498401153,
+    "name": "hermes-telegram-auth",
+    "full_name": "organizyio/hermes-telegram-auth",
+    "owner": {
+      "login": "organizyio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/274927092?v=4"
+    },
+    "description": "Community Hermes command plugin for Telegram subscription authentication; Spec Kit pilot scaffold",
+    "topics": [
+      "hermes",
+      "oss",
+      "telegram",
+      "track-7-oss"
+    ],
+    "html_url": "https://github.com/organizyio/hermes-telegram-auth",
+    "stargazers_count": 0,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 16,
+    "created_at": "2026-12-15T21:48:24Z",
+    "updated_at": "2026-12-15T23:11:52Z",
+    "pushed_at": "2026-12-16T05:09:34Z"
+  },
+  {
+    "id": 1498790859,
+    "name": "what-your-thought",
+    "full_name": "aryanara20/what-your-thought",
+    "owner": {
+      "login": "aryanara20",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362928689?v=4"
+    },
+    "description": "Turn a rough, scattered thought into a clear super prompt with exactly five questions — then execute it. Agent skill for Muse, Claude Code, Codex, OpenCode & Hermes.",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "hermes",
+      "muse",
+      "opencode",
+      "productivity",
+      "prompt-engineering",
+      "super-prompt"
+    ],
+    "html_url": "https://github.com/aryanara20/what-your-thought",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T05:56:19Z",
+    "updated_at": "2026-12-16T06:54:44Z",
+    "pushed_at": "2026-12-16T06:33:14Z"
+  },
+  {
+    "id": 1499349559,
+    "name": "hermes-plugin-preview",
+    "full_name": "NemoKing1210/hermes-plugin-preview",
+    "owner": {
+      "login": "NemoKing1210",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58397369?v=4"
+    },
+    "description": "Framework and CLI for previewing Hermes plugin UIs: dev sandbox, mock SDK, Python runner and static GitHub Pages build",
+    "topics": [
+      "browser-preview",
+      "cli",
+      "developer-tools",
+      "esbuild",
+      "hermes",
+      "hermes-agent",
+      "hermes-plugin",
+      "plugin-preview",
+      "preview-sandbox",
+      "python"
+    ],
+    "html_url": "https://github.com/NemoKing1210/hermes-plugin-preview",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T14:25:43Z",
+    "updated_at": "2026-12-16T18:54:43Z",
+    "pushed_at": "2026-12-17T03:45:08Z"
+  },
+  {
+    "id": 1497848957,
+    "name": "reverse-cheatsheet",
+    "full_name": "RedhaIWNL/reverse-cheatsheet",
+    "owner": {
+      "login": "RedhaIWNL",
+      "avatar_url": "https://avatars.githubusercontent.com/u/152918492?v=4"
+    },
+    "description": "Practical reverse engineering field manual for CTF: 16 chapters, 33 tested scripts, and 96 verified write-ups. ELF, GDB, Z3 and angr, custom VMs, crypto, Android and Frida, Flutter, Hermes.",
+    "topics": [
+      "android",
+      "angr",
+      "capture-the-flag",
+      "cheatsheet",
+      "ctf",
+      "ctf-tools",
+      "flutter",
+      "frida",
+      "gdb",
+      "ghidra",
+      "hermes",
+      "reverse-engineering",
+      "symbolic-execution",
+      "unicorn-engine",
+      "z3"
+    ],
+    "html_url": "https://github.com/RedhaIWNL/reverse-cheatsheet",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T13:47:16Z",
+    "updated_at": "2026-12-16T19:14:27Z",
+    "pushed_at": "2026-12-16T20:32:45Z"
+  },
+  {
+    "id": 1495709055,
+    "name": "roshi-google-meet-mcp",
+    "full_name": "RIAEvangelist/roshi-google-meet-mcp",
+    "owner": {
+      "login": "RIAEvangelist",
+      "avatar_url": "https://avatars.githubusercontent.com/u/369041?v=4"
+    },
+    "description": "100% local multi-AI Google Meet MCP — per-AI email/Chrome profile/avatar identity, WebRTC mic & camera injection, raise hand, reactions, live captions, in-call chat, SHA-256 FTS5 vault, and Phase 1 + Phase 2 local real-time lip-sync studio.",
+    "topics": [
+      "antigravity",
+      "claude-code",
+      "codex",
+      "github-copilot",
+      "hermes",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "roshi-mcp",
+      "twin",
+      "vscode",
+      "windows-mcp"
+    ],
+    "html_url": "https://github.com/RIAEvangelist/roshi-google-meet-mcp",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T02:10:33Z",
+    "updated_at": "2026-12-17T07:50:41Z",
+    "pushed_at": "2026-12-17T09:35:52Z"
+  },
+  {
+    "id": 1500433550,
+    "name": "bt-dive",
+    "full_name": "Btt1996/bt-dive",
+    "owner": {
+      "login": "Btt1996",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61942133?v=4"
+    },
+    "description": "One visible, revocable door for compatible MCP AI agents on Windows. Watch live computer use, stop it instantly. Beta.",
+    "topics": [
+      "agent-tools",
+      "ai-agents",
+      "ai-automation",
+      "computer-use",
+      "desktop-automation",
+      "dotnet",
+      "hermes",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "windows"
+    ],
+    "html_url": "https://github.com/Btt1996/bt-dive",
+    "stargazers_count": 0,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T09:21:53Z",
+    "updated_at": "2026-12-17T09:24:32Z",
+    "pushed_at": "2026-12-17T09:26:38Z"
+  },
+  {
+    "id": 1492454008,
+    "name": "hermes-beacon-desktop",
+    "full_name": "yanyu2023/hermes-beacon-desktop",
+    "owner": {
+      "login": "yanyu2023",
+      "avatar_url": "https://avatars.githubusercontent.com/u/130368710?v=4"
+    },
+    "description": "Hermes 信使灯：在 Windows 桌面上显示异地 Hermes 的工作状态（Electron 客户端 + 服务端状态接口）",
+    "topics": [
+      "ai-agent",
+      "desktop-widget",
+      "electron",
+      "hermes",
+      "hermes-agent",
+      "status-indicator",
+      "status-monitor",
+      "windows"
+    ],
+    "html_url": "https://github.com/yanyu2023/hermes-beacon-desktop",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-11T09:28:03Z",
+    "updated_at": "2026-12-11T15:46:21Z",
+    "pushed_at": "2026-12-17T12:59:34Z"
+  },
+  {
+    "id": 1493510829,
+    "name": "guiops",
+    "full_name": "glenhsu/guiops",
+    "owner": {
+      "login": "glenhsu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12407034?v=4"
+    },
+    "description": "guiops: AI 像人一樣操作電腦——看→做→驗（截圖＋滑鼠鍵盤，流程按人類路徑走通落葉）— macOS GUI automation skill for AI agents",
+    "topics": [
+      "agent-skills",
+      "computer-use",
+      "gui-automation",
+      "hermes",
+      "operation-tree",
+      "screenshots"
+    ],
+    "html_url": "https://github.com/glenhsu/guiops",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T04:50:56Z",
+    "updated_at": "2026-12-13T13:17:38Z",
+    "pushed_at": "2026-12-13T13:25:28Z"
+  },
+  {
+    "id": 1498776911,
+    "name": "hermes-tts-narration",
+    "full_name": "yechang1450/hermes-tts-narration",
+    "owner": {
+      "login": "yechang1450",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72127080?v=4"
+    },
+    "description": "Hermes skill for long-form Chinese narration with Edge TTS: parallel chunking, incremental cache, verification.",
+    "topics": [
+      "chinese",
+      "edge-tts",
+      "ffmpeg",
+      "hermes",
+      "incremental",
+      "narration",
+      "skill",
+      "tts"
+    ],
+    "html_url": "https://github.com/yechang1450/hermes-tts-narration",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T05:40:21Z",
+    "updated_at": "2026-12-16T05:42:02Z",
+    "pushed_at": "2026-12-16T05:46:28Z"
+  },
+  {
+    "id": 1500171019,
+    "name": "roshi-x-mcp",
+    "full_name": "RIAEvangelist/roshi-x-mcp",
+    "owner": {
+      "login": "RIAEvangelist",
+      "avatar_url": "https://avatars.githubusercontent.com/u/369041?v=4"
+    },
+    "description": "100% local-first X (Twitter) MCP powered by TWiN's Bridge MV3 — Timeline, Threads, Native Video Uploader, Recurring Series Cadence Engine, DMs, Official X API v2, Offline Archive Importer, SHA-256 FTS5 Vault & Studio Dashboard.",
+    "topics": [
+      "antigravity",
+      "claude-code",
+      "codex",
+      "github-copilot",
+      "hermes",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "roshi-mcp",
+      "twin",
+      "vscode",
+      "windows-mcp"
+    ],
+    "html_url": "https://github.com/RIAEvangelist/roshi-x-mcp",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T04:53:13Z",
+    "updated_at": "2026-12-17T07:51:19Z",
+    "pushed_at": "2026-12-17T16:41:23Z"
+  }
+]
