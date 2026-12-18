@@ -110,6 +110,13 @@ const Header = () => {
             )}
           </div>
           <a
+            className={`nav-link ${isActive('/poster') ? 'active' : ''}`}
+            onClick={() => navigate('/poster')}
+          >
+            <i className="fas fa-image"></i>
+            <span>Poster</span>
+          </a>
+          <a
             className={`nav-link ${isActive('/demo') ? 'active' : ''}`}
             onClick={() => navigate('/demo')}
           >

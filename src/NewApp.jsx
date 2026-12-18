@@ -8,6 +8,7 @@ import MonthlyPage from './pages/MonthlyPage';
 import TopicsIndexPage from './pages/TopicsIndexPage';
 import TopicPage from './pages/TopicPage';
 import NotFoundPage from './pages/NotFoundPage';
+import PosterPage from './pages/PosterPage';
 import ScrollToTop from './components/ScrollToTop';
 import { BLOCKED_ROUTES } from './blockedRoutes';
 import './NewApp.css';
@@ -25,6 +26,7 @@ const NewApp = () => {
           <Route path="/monthly" element={<MonthlyPage />} />
           <Route path="/topics" element={<TopicsIndexPage />} />
           <Route path="/topics/:slug" element={<TopicPage />} />
+          <Route path="/poster" element={<PosterPage />} />
           {BLOCKED_ROUTES.map((path) => (
             <Route key={path} path={path} element={<NotFoundPage />} />
           ))}

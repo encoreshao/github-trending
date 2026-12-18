@@ -13,6 +13,7 @@ const STATIC_ROUTES = [
   { path: '/weekly', changefreq: 'daily', priority: '0.9' },
   { path: '/monthly', changefreq: 'weekly', priority: '0.8' },
   { path: '/topics', changefreq: 'weekly', priority: '0.7' },
+  { path: '/poster', changefreq: 'daily', priority: '0.7' },
   { path: '/demo', changefreq: 'monthly', priority: '0.6' },
   { path: '/subscribe', changefreq: 'monthly', priority: '0.5' },
 ];
