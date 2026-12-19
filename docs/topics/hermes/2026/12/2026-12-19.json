@@ -1,0 +1,604 @@
+[
+  {
+    "id": 1494919461,
+    "name": "bake-native",
+    "full_name": "gronxb/bake-native",
+    "owner": {
+      "login": "gronxb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41789633?v=4"
+    },
+    "description": "Cross-platform native UI framework that renders the first frame before JS boots — React or Octane + CSS for iOS, Android, macOS, Windows, and Web.",
+    "topics": [
+      "android",
+      "cross-platform",
+      "hermes",
+      "ios",
+      "macos",
+      "react",
+      "rust",
+      "shadcn-ui",
+      "tailwindcss",
+      "web",
+      "windows"
+    ],
+    "html_url": "https://github.com/gronxb/bake-native",
+    "stargazers_count": 26,
+    "language": "TypeScript",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-13T10:58:52Z",
+    "updated_at": "2026-12-17T20:55:38Z",
+    "pushed_at": "2026-12-18T16:55:16Z"
+  },
+  {
+    "id": 1494395323,
+    "name": "hermes-team-admin",
+    "full_name": "4ndychu/hermes-team-admin",
+    "owner": {
+      "login": "4ndychu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/306847410?v=4"
+    },
+    "description": "Hermes Agent skill + CLI: let your main agent create, rename and delete agents (profiles) and Bot Mode group chats (rooms) from chat. No desktop app, no clicking, no computer use.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "bot-mode",
+      "cli",
+      "group-chat",
+      "hermes",
+      "hermes-agent",
+      "hermes-skill",
+      "multi-agent",
+      "nous-research",
+      "python"
+    ],
+    "html_url": "https://github.com/4ndychu/hermes-team-admin",
+    "stargazers_count": 5,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T21:54:20Z",
+    "updated_at": "2026-12-18T02:55:09Z",
+    "pushed_at": "2026-12-12T22:29:59Z"
+  },
+  {
+    "id": 1501522784,
+    "name": "elftrace",
+    "full_name": "FlyPhantomFly/elftrace",
+    "owner": {
+      "login": "FlyPhantomFly",
+      "avatar_url": "https://avatars.githubusercontent.com/u/209358660?v=4"
+    },
+    "description": "Android app and Rust engine for pulling apart ELF libraries and Hermes bytecode, with a built-in MCP server for AI clients.",
+    "topics": [
+      "android",
+      "arm64",
+      "binary-analysis",
+      "decompiler",
+      "disassembler",
+      "elf",
+      "ghidra",
+      "hermes",
+      "jetpack-compose",
+      "mcp",
+      "mcp-server",
+      "reverse-engineering",
+      "rust",
+      "static-analysis",
+      "unicorn-engine"
+    ],
+    "html_url": "https://github.com/FlyPhantomFly/elftrace",
+    "stargazers_count": 5,
+    "language": "Rust",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T03:59:13Z",
+    "updated_at": "2026-12-18T11:06:16Z",
+    "pushed_at": "2026-12-18T04:20:07Z"
+  },
+  {
+    "id": 1501676897,
+    "name": "littlebit-hermes-rs",
+    "full_name": "Hermes-cli-rs/littlebit-hermes-rs",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Local skill runtime and tiny-model toolkit: abstain-first packs built from your own skills, distillation, serving, multi-seat",
+    "topics": [
+      "ai-agent",
+      "cli",
+      "distillation",
+      "hermes",
+      "llama-cpp",
+      "llm",
+      "local-llm",
+      "multi-seat",
+      "rust",
+      "skills"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/littlebit-hermes-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-18T07:07:13Z",
+    "updated_at": "2026-12-19T00:08:00Z",
+    "pushed_at": "2026-12-19T01:40:19Z"
+  },
+  {
+    "id": 1501755450,
+    "name": "lobby-hub-rs",
+    "full_name": "Hermes-cli-rs/lobby-hub-rs",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Mobile-first group chat hub + Hermes desktop/phone plugins for lobby group asks",
+    "topics": [
+      "ai-agent",
+      "android",
+      "hermes",
+      "http-server",
+      "hub",
+      "llm",
+      "mobile",
+      "multi-agent",
+      "plugin",
+      "rust"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/lobby-hub-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-18T08:28:24Z",
+    "updated_at": "2026-12-18T18:05:03Z",
+    "pushed_at": "2026-12-19T01:40:26Z"
+  },
+  {
+    "id": 1493708999,
+    "name": "japic",
+    "full_name": "kanryu/japic",
+    "owner": {
+      "login": "kanryu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/759165?v=4"
+    },
+    "description": "Engine-agnostic C ABI to embed JS runtimes, write native C plugins, and build CLIs with a default-deny permission model across 7 engines (QuickJS, Hermes, JerryScript, Duktape, XS, LibJS, Espruino).",
+    "topics": [
+      "duktape",
+      "espuino",
+      "hermes",
+      "hosting",
+      "javascript",
+      "jerryscript",
+      "libjs",
+      "moddable",
+      "native-module",
+      "quickjs"
+    ],
+    "html_url": "https://github.com/kanryu/japic",
+    "stargazers_count": 1,
+    "language": "C",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T09:05:16Z",
+    "updated_at": "2026-12-18T01:01:41Z",
+    "pushed_at": "2026-12-18T00:53:35Z"
+  },
+  {
+    "id": 1501849436,
+    "name": "hermes-stack",
+    "full_name": "Hermes-cli-rs/hermes-stack",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "One clone, every part — separate repos, visible folders. Hermes stack umbrella: submodules, stack.json manifest, per-part stack-part.json, stack-sync, HOW-IT-WORKS.",
+    "topics": [
+      "ai-agent",
+      "automation",
+      "cli",
+      "git-submodules",
+      "hermes",
+      "installer",
+      "rust",
+      "stack"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/hermes-stack",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T09:57:42Z",
+    "updated_at": "2026-12-19T01:32:56Z",
+    "pushed_at": "2026-12-19T01:51:53Z"
+  },
+  {
+    "id": 1497913696,
+    "name": "xylem",
+    "full_name": "eomecon/xylem",
+    "owner": {
+      "login": "eomecon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/224956177?v=4"
+    },
+    "description": "One local gateway for multiple LLM vendors. Claude Code, Codex and other agents connect directly, with OpenAI, Anthropic and Responses protocols translated automatically.",
+    "topics": [
+      "ade",
+      "agent-installer",
+      "anthropic",
+      "claude-code",
+      "cli",
+      "codex-cli",
+      "coding-agents",
+      "golang",
+      "hermes",
+      "hermes-agent",
+      "llm-gateway",
+      "llm-proxy",
+      "llm-router",
+      "omp",
+      "openai-api",
+      "opencode",
+      "orca",
+      "protocol-translation",
+      "self-hosted"
+    ],
+    "html_url": "https://github.com/eomecon/xylem",
+    "stargazers_count": 1,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T14:38:34Z",
+    "updated_at": "2026-12-18T12:53:55Z",
+    "pushed_at": "2026-12-15T15:04:06Z"
+  },
+  {
+    "id": 1501609402,
+    "name": "lobby-multiplayer-rs",
+    "full_name": "Hermes-cli-rs/lobby-multiplayer-rs",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Rust multi-agent board + group router for Hermes profiles: claims, parallel workers, auto effort by active users, peer asks",
+    "topics": [
+      "ai-agent",
+      "autonomous-agents",
+      "cli",
+      "hermes",
+      "llm",
+      "local-llm",
+      "multi-agent",
+      "orchestration",
+      "rust",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/lobby-multiplayer-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-18T05:51:25Z",
+    "updated_at": "2026-12-18T18:05:03Z",
+    "pushed_at": "2026-12-19T01:40:22Z"
+  },
+  {
+    "id": 1501826971,
+    "name": "powerkit-android",
+    "full_name": "Hermes-cli-rs/powerkit-android",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "One-click Powerkit buttons: std-only Rust HTTP hub + native Rust/egui Android app",
+    "topics": [
+      "ai-agent",
+      "android",
+      "cli",
+      "egui",
+      "hermes",
+      "http-server",
+      "hub",
+      "mobile",
+      "powerkit",
+      "rust"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/powerkit-android",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T09:36:19Z",
+    "updated_at": "2026-12-18T18:05:05Z",
+    "pushed_at": "2026-12-19T01:40:33Z"
+  },
+  {
+    "id": 1499531422,
+    "name": "aether",
+    "full_name": "p00lnet/aether",
+    "owner": {
+      "login": "p00lnet",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366317212?v=4"
+    },
+    "description": "single-script interactive setup to run fast, 1m-context local ai models on dual nvidia v100 32gb cards alongside hermes.",
+    "topics": [
+      "cuda",
+      "hermes",
+      "llama-cpp",
+      "local-ai",
+      "nvidia-v100",
+      "volta"
+    ],
+    "html_url": "https://github.com/p00lnet/aether",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T16:48:11Z",
+    "updated_at": "2026-12-18T17:53:03Z",
+    "pushed_at": "2026-12-18T18:41:03Z"
+  },
+  {
+    "id": 1501788255,
+    "name": "hermes-tui-rs",
+    "full_name": "Hermes-cli-rs/hermes-tui-rs",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Ratatui terminal front-end for the Hermes CLI: streaming chat, markdown, tool cards, @file mentions, session resume, token/cost bars, stack health",
+    "topics": [
+      "chat",
+      "cli",
+      "client",
+      "hermes",
+      "llm",
+      "markdown",
+      "ratatui",
+      "rust",
+      "terminal",
+      "tui"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/hermes-tui-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T09:00:09Z",
+    "updated_at": "2026-12-19T00:08:06Z",
+    "pushed_at": "2026-12-19T01:40:27Z"
+  },
+  {
+    "id": 1501843492,
+    "name": "bot-avatars-rs",
+    "full_name": "Hermes-cli-rs/bot-avatars-rs",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Realistic-anime bot avatars and app icon sets from one hand-drawn reference: Rust PNG generator, AI backends (OpenRouter, Pollinations, FAL), Hermes profile install",
+    "topics": [
+      "ai",
+      "anime",
+      "app-icons",
+      "avatars",
+      "cli",
+      "fal",
+      "generative-art",
+      "hermes",
+      "image-generation",
+      "openrouter",
+      "png",
+      "pollinations",
+      "rust"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/bot-avatars-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T09:52:04Z",
+    "updated_at": "2026-12-19T00:07:56Z",
+    "pushed_at": "2026-12-19T01:40:34Z"
+  },
+  {
+    "id": 1501720069,
+    "name": "free-council-rs",
+    "full_name": "Hermes-cli-rs/free-council-rs",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Rust CLI + token-gated phone page: track free LLM models, paste keys on your phone, run councils across free seats with receipts",
+    "topics": [
+      "ai-agent",
+      "cli",
+      "council",
+      "free-models",
+      "hermes",
+      "llm",
+      "multi-model",
+      "openrouter",
+      "rust"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/free-council-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-18T07:52:48Z",
+    "updated_at": "2026-12-19T00:08:02Z",
+    "pushed_at": "2026-12-19T01:40:23Z"
+  },
+  {
+    "id": 1499995772,
+    "name": "hermes-void",
+    "full_name": "brdelphus/hermes-void",
+    "owner": {
+      "login": "brdelphus",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28652817?v=4"
+    },
+    "description": "Hermes Agent on Void Linux: multi-arch image with an operator toolbox + Helm chart (PVC-backed config/skills, git-based install, multi-profile)",
+    "topics": [
+      "android",
+      "docker",
+      "hermes",
+      "ios",
+      "k3s",
+      "kubernetes",
+      "podman",
+      "void-linux"
+    ],
+    "html_url": "https://github.com/brdelphus/hermes-void",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T01:12:08Z",
+    "updated_at": "2026-12-17T19:57:42Z",
+    "pushed_at": "2026-12-18T13:19:07Z"
+  },
+  {
+    "id": 1502046405,
+    "name": "herdr-agent-cmdlog",
+    "full_name": "JeongSoonMin/herdr-agent-cmdlog",
+    "owner": {
+      "login": "JeongSoonMin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51164452?v=4"
+    },
+    "description": "Live shell-command history for coding agents in Herdr: OpenCode, Claude Code, Hermes and Antigravity in one sidebar feed and searchable window",
+    "topics": [
+      "antigravity",
+      "claude-code",
+      "command-history",
+      "gpui",
+      "herdr",
+      "herdr-mod",
+      "hermes",
+      "opencode"
+    ],
+    "html_url": "https://github.com/JeongSoonMin/herdr-agent-cmdlog",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T13:07:06Z",
+    "updated_at": "2026-12-18T13:20:58Z",
+    "pushed_at": "2026-12-18T14:22:28Z"
+  },
+  {
+    "id": 1501569562,
+    "name": "hermes-powerkit",
+    "full_name": "Hermes-cli-rs/hermes-powerkit",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Rust toolkit for the Hermes stack — profiles, skills, local models, knowledge compression, token switch, hub + egui app",
+    "topics": [
+      "ai-agent",
+      "automation",
+      "cli",
+      "egui",
+      "hermes",
+      "llm",
+      "local-llm",
+      "multi-agent",
+      "rust",
+      "skills"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/hermes-powerkit",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T05:01:33Z",
+    "updated_at": "2026-12-19T01:32:56Z",
+    "pushed_at": "2026-12-19T01:55:55Z"
+  },
+  {
+    "id": 1501792820,
+    "name": "researcher-loop-rs",
+    "full_name": "Hermes-cli-rs/researcher-loop-rs",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Free research worker: nine keyless sources incl. BluePages and open science APIs, free LLM planning, cited digests, extractive LittleBit datasets, Hermes cron + systemd timer",
+    "topics": [
+      "automation",
+      "cli",
+      "cron",
+      "dataset",
+      "distillation",
+      "hermes",
+      "llm",
+      "open-science",
+      "research",
+      "rust"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/researcher-loop-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-18T09:04:30Z",
+    "updated_at": "2026-12-19T00:08:05Z",
+    "pushed_at": "2026-12-19T01:40:29Z"
+  },
+  {
+    "id": 1501806162,
+    "name": "audit-agent-rs",
+    "full_name": "Hermes-cli-rs/audit-agent-rs",
+    "owner": {
+      "login": "Hermes-cli-rs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Rust audit CLI: parallel score card for build, docs, licence, secrets, git/CI hygiene and stack contracts, plus optional free-LLM taste review",
+    "topics": [
+      "audit",
+      "ci",
+      "cli",
+      "hermes",
+      "license",
+      "lint",
+      "qa",
+      "rust",
+      "secrets-scanner",
+      "static-analysis"
+    ],
+    "html_url": "https://github.com/Hermes-cli-rs/audit-agent-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T09:16:37Z",
+    "updated_at": "2026-12-19T00:09:38Z",
+    "pushed_at": "2026-12-19T01:40:31Z"
+  },
+  {
+    "id": 1498997129,
+    "name": "example-ui-playground-ts",
+    "full_name": "opraying/example-ui-playground-ts",
+    "owner": {
+      "login": "opraying",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134592882?v=4"
+    },
+    "description": "TypeScript JSX and Effect showcase of the Verx UI widget surface, bundled for Hermes.",
+    "topics": [
+      "example",
+      "hermes",
+      "typescript",
+      "ui"
+    ],
+    "html_url": "https://github.com/opraying/example-ui-playground-ts",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T09:19:37Z",
+    "updated_at": "2026-12-17T14:15:17Z",
+    "pushed_at": "2026-12-17T14:21:05Z"
+  }
+]

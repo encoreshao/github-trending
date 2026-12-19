@@ -1,0 +1,609 @@
+[
+  {
+    "id": 1494440229,
+    "name": "depositnet",
+    "full_name": "proofofian/depositnet",
+    "owner": {
+      "login": "proofofian",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365446945?v=4"
+    },
+    "description": "A permissioned Avalanche L1 for tokenized bank deposits: a Subnet-EVM genesis with transaction and contract-deployer allowlists, running the treasury-deposit-tokens contracts unchanged. Outsiders are refused by the chain itself. Local prototype.",
+    "topics": [
+      "avalanche",
+      "avalanche-l1",
+      "blockchain",
+      "foundry",
+      "layer-1",
+      "permissioned-blockchain",
+      "solidity",
+      "subnet-evm",
+      "tokenized-deposits",
+      "treasury-management"
+    ],
+    "html_url": "https://github.com/proofofian/depositnet",
+    "stargazers_count": 115,
+    "language": "Solidity",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T23:02:27Z",
+    "updated_at": "2026-12-14T21:19:53Z",
+    "pushed_at": "2026-12-12T23:48:38Z"
+  },
+  {
+    "id": 1493551340,
+    "name": "spendgate",
+    "full_name": "proofofian/spendgate",
+    "owner": {
+      "login": "proofofian",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365446945?v=4"
+    },
+    "description": "A Cosmos SDK layer 1 where AI agents can spend from an owner's account only within on-chain limits: a per-payment cap, a daily cap that resets at 00:00 UTC, a recipient allowlist and an expiry, enforced by a custom x/spendlimit module. Local prototype.",
+    "topics": [
+      "agent-payments",
+      "ai-agents",
+      "blockchain",
+      "cometbft",
+      "cosmos-sdk",
+      "golang",
+      "ignite",
+      "layer-1",
+      "spending-limits"
+    ],
+    "html_url": "https://github.com/proofofian/spendgate",
+    "stargazers_count": 65,
+    "language": "Go",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T05:45:49Z",
+    "updated_at": "2026-12-14T21:19:51Z",
+    "pushed_at": "2026-12-12T21:19:33Z"
+  },
+  {
+    "id": 1498582980,
+    "name": "solana-sentinel",
+    "full_name": "lazy-ants/solana-sentinel",
+    "owner": {
+      "login": "lazy-ants",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5286975?v=4"
+    },
+    "description": "Python tool to watch Solana wallets: balance changes and new transactions",
+    "topics": [
+      "blockchain",
+      "json-rpc",
+      "monitoring",
+      "python",
+      "solana",
+      "wallet-tracker"
+    ],
+    "html_url": "https://github.com/lazy-ants/solana-sentinel",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T01:43:36Z",
+    "updated_at": "2026-12-16T11:24:41Z",
+    "pushed_at": "2026-12-17T09:55:31Z"
+  },
+  {
+    "id": 1494345701,
+    "name": "injarium",
+    "full_name": "Yeah-or/injarium",
+    "owner": {
+      "login": "Yeah-or",
+      "avatar_url": "https://avatars.githubusercontent.com/u/341648207?v=4"
+    },
+    "description": "Injarium: a live on-chain ocean of Injective where every transaction becomes a fish",
+    "topics": [
+      "blockchain",
+      "canvas",
+      "injective",
+      "typescript",
+      "visualization",
+      "vite"
+    ],
+    "html_url": "https://github.com/Yeah-or/injarium",
+    "stargazers_count": 2,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T20:45:17Z",
+    "updated_at": "2026-12-15T16:44:07Z",
+    "pushed_at": "2026-12-15T16:37:47Z"
+  },
+  {
+    "id": 1496254100,
+    "name": "BlockChainOms",
+    "full_name": "codeonexain/BlockChainOms",
+    "owner": {
+      "login": "codeonexain",
+      "avatar_url": "https://avatars.githubusercontent.com/u/336527631?v=4"
+    },
+    "description": "Blockchain-backed Order Management System backend with PostgreSQL, Docker, and Kubernetes manifests.",
+    "topics": [
+      "blockchain",
+      "docker",
+      "kubernetes",
+      "nodejs",
+      "oms",
+      "postgresql"
+    ],
+    "html_url": "https://github.com/codeonexain/BlockChainOms",
+    "stargazers_count": 2,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 2,
+    "created_at": "2026-12-14T11:47:47Z",
+    "updated_at": "2026-12-16T22:02:24Z",
+    "pushed_at": "2026-12-16T21:54:23Z"
+  },
+  {
+    "id": 1496550722,
+    "name": "usdt-flash",
+    "full_name": "mason4271/usdt-flash",
+    "owner": {
+      "login": "mason4271",
+      "avatar_url": "https://avatars.githubusercontent.com/u/369038547?v=4"
+    },
+    "description": "Flash USDT Is Your Trusted Partner For Secure, Fast, And Reliable USDT Transactions.",
+    "topics": [
+      "blockchain",
+      "crypto",
+      "cryptocurrency",
+      "flash-usdt-generate",
+      "usdt-flash-service"
+    ],
+    "html_url": "https://github.com/mason4271/usdt-flash",
+    "stargazers_count": 1,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T15:46:41Z",
+    "updated_at": "2026-12-14T16:00:11Z",
+    "pushed_at": "2026-12-14T15:56:22Z"
+  },
+  {
+    "id": 1500124235,
+    "name": "agent-plugins",
+    "full_name": "OnFinality-io/agent-plugins",
+    "owner": {
+      "login": "OnFinality-io",
+      "avatar_url": "https://avatars.githubusercontent.com/u/68203910?v=4"
+    },
+    "description": "OnFinality Web3 skills for Claude Code, Codex and other AI coding agents. Configure blockchain RPC endpoints, query EVM, Solana and Bittensor, and troubleshoot RPC errors.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "bittensor",
+      "blockchain",
+      "blockchain-rpc",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-code-plugins-and-skills",
+      "claude-code-plugins-marketplace",
+      "claude-skills",
+      "codex",
+      "codex-plugin",
+      "codex-skill",
+      "codex-skills",
+      "evm",
+      "json-rpc",
+      "polygon",
+      "subtensor",
+      "web3"
+    ],
+    "html_url": "https://github.com/OnFinality-io/agent-plugins",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T03:55:04Z",
+    "updated_at": "2026-12-17T05:47:24Z",
+    "pushed_at": "2026-12-17T06:05:17Z"
+  },
+  {
+    "id": 1493531384,
+    "name": "MileLock",
+    "full_name": "Nero978/MileLock",
+    "owner": {
+      "login": "Nero978",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63546553?v=4"
+    },
+    "description": "Milestone escrow with change orders and dispute resolution",
+    "topics": [
+      "blockchain",
+      "ethereum",
+      "fintech",
+      "python",
+      "solidity",
+      "vuejs",
+      "web3"
+    ],
+    "html_url": "https://github.com/Nero978/MileLock",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T05:19:03Z",
+    "updated_at": "2026-12-15T10:04:32Z",
+    "pushed_at": "2026-12-14T08:03:19Z"
+  },
+  {
+    "id": 1494094300,
+    "name": "PayHorizon",
+    "full_name": "Reider85/PayHorizon",
+    "owner": {
+      "login": "Reider85",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15412620?v=4"
+    },
+    "description": "PayHorizon — an agent-centric cryptocurrency with no global blockchain: per-agent signed source chains, Horizon Consensus (threshold BLS, ECVRF witnesses, drand beacon, BTC/ETH anchors), MCP/ACP/A2A-native. Rust reference wire format v1 + golden test vectors.",
+    "topics": [
+      "agent-centric",
+      "ai-agents",
+      "blockchain",
+      "bls",
+      "consensus",
+      "cryptocurrency",
+      "cryptography",
+      "dht",
+      "distributed-systems",
+      "ecvrf",
+      "holochain",
+      "mcp",
+      "p2p",
+      "peer-to-peer",
+      "rust",
+      "rust-lang",
+      "source-chain",
+      "testnet",
+      "threshold-signatures",
+      "wasm"
+    ],
+    "html_url": "https://github.com/Reider85/PayHorizon",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-12T16:08:58Z",
+    "updated_at": "2026-12-13T16:02:12Z",
+    "pushed_at": "2026-12-18T20:05:05Z"
+  },
+  {
+    "id": 1497458805,
+    "name": "merkle-tree-integrity",
+    "full_name": "TinNguyen127/merkle-tree-integrity",
+    "owner": {
+      "login": "TinNguyen127",
+      "avatar_url": "https://avatars.githubusercontent.com/u/214223569?v=4"
+    },
+    "description": "Merkle Tree + Hyperledger Fabric: xác thực toàn vẹn dữ liệu và điều tra số",
+    "topics": [
+      "blockchain",
+      "data-integrity",
+      "digital-forensics",
+      "hyperledger-fabric",
+      "iot",
+      "merkle-tree",
+      "sparse-merkle-tree"
+    ],
+    "html_url": "https://github.com/TinNguyen127/merkle-tree-integrity",
+    "stargazers_count": 1,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T08:04:32Z",
+    "updated_at": "2026-12-15T08:18:02Z",
+    "pushed_at": "2026-12-15T08:13:18Z"
+  },
+  {
+    "id": 1497511099,
+    "name": "fabric-ehr-attribute-crypto",
+    "full_name": "aqsasajid622-ops/fabric-ehr-attribute-crypto",
+    "owner": {
+      "login": "aqsasajid622-ops",
+      "avatar_url": "https://avatars.githubusercontent.com/u/329592930?v=4"
+    },
+    "description": "Privacy-preserving EHR management on Hyperledger Fabric: records sealed with multi-authority ABE and stored off-chain on IPFS, access authenticated by aggregate attribute-based signatures that verify in constant time, and Paillier homomorphic computation over encrypted vitals. Pure JavaScript.",
+    "topics": [
+      "blockchain",
+      "blockchain-technology",
+      "cryptography",
+      "hyperledger"
+    ],
+    "html_url": "https://github.com/aqsasajid622-ops/fabric-ehr-attribute-crypto",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T08:53:11Z",
+    "updated_at": "2026-12-16T08:49:58Z",
+    "pushed_at": "2026-12-15T09:24:23Z"
+  },
+  {
+    "id": 1494502200,
+    "name": "takt-protocol",
+    "full_name": "taktprotocol/takt-protocol",
+    "owner": {
+      "login": "taktprotocol",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77620920?v=4"
+    },
+    "description": "Takt (TAKT) — Post-Quantum Decentralized Currency & AI-to-AI Streaming Payment Protocol",
+    "topics": [
+      "base",
+      "blockchain",
+      "http-402",
+      "mcp",
+      "micropayments",
+      "post-quantum",
+      "rust",
+      "typescript"
+    ],
+    "html_url": "https://github.com/taktprotocol/takt-protocol",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 2,
+    "created_at": "2026-12-13T00:48:49Z",
+    "updated_at": "2026-12-13T16:36:53Z",
+    "pushed_at": "2026-12-16T14:22:16Z"
+  },
+  {
+    "id": 1499667661,
+    "name": "open-my-mind",
+    "full_name": "yangshizi007/open-my-mind",
+    "owner": {
+      "login": "yangshizi007",
+      "avatar_url": "https://avatars.githubusercontent.com/u/211202451?v=4"
+    },
+    "description": "公开我的大脑 · Open My Mind｜加密刘的双语认知档案：AI Agent、机器人、稳定币、RWA、投资与创业。 A bilingual public thinking journal on AI agents, robotics, stablecoins, on-chain finance, investing and entrepreneurship.",
+    "topics": [
+      "ai-agents",
+      "artificial-intelligence",
+      "bilingual",
+      "blockchain",
+      "critical-thinking",
+      "decision-making",
+      "digital-garden",
+      "entrepreneurship",
+      "fintech",
+      "forecasting",
+      "investing",
+      "knowledge-base",
+      "learning-in-public",
+      "mental-models",
+      "open-notebook",
+      "personal-knowledge-management",
+      "robotics",
+      "rwa",
+      "stablecoins",
+      "web3"
+    ],
+    "html_url": "https://github.com/yangshizi007/open-my-mind",
+    "stargazers_count": 1,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T18:48:57Z",
+    "updated_at": "2026-12-18T07:48:07Z",
+    "pushed_at": "2026-12-18T07:48:40Z"
+  },
+  {
+    "id": 1495484036,
+    "name": "BasicWallet",
+    "full_name": "Mina-nabil-cs50/BasicWallet",
+    "owner": {
+      "login": "Mina-nabil-cs50",
+      "avatar_url": "https://avatars.githubusercontent.com/u/182360585?v=4"
+    },
+    "description": "A simple Ethereum wallet smart contract built with Solidity and Truffle",
+    "topics": [
+      "blockchain",
+      "blockchain-technology",
+      "blockchain-wallet",
+      "ethereum",
+      "ethereum-contract",
+      "ganache",
+      "smart-contracts",
+      "smart-contracts-security",
+      "solidity",
+      "solidity-contract",
+      "solidity-contracts",
+      "solidity-smart-contract",
+      "truffle",
+      "truffle-framework",
+      "web3",
+      "web3js"
+    ],
+    "html_url": "https://github.com/Mina-nabil-cs50/BasicWallet",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-13T20:49:54Z",
+    "updated_at": "2026-12-13T20:55:12Z",
+    "pushed_at": "2026-12-13T20:55:52Z"
+  },
+  {
+    "id": 1498878358,
+    "name": "orbit-trust",
+    "full_name": "itzsoftwaredevops-sys/orbit-trust",
+    "owner": {
+      "login": "itzsoftwaredevops-sys",
+      "avatar_url": "https://avatars.githubusercontent.com/u/245970079?v=4"
+    },
+    "description": "Decentralized trust and financial coordination infrastructure for autonomous AI agents, built on Stellar and Soroban.",
+    "topics": [
+      "agent-economy",
+      "ai-agents",
+      "autonomous-agents",
+      "blockchain",
+      "escrow",
+      "reputation-system",
+      "rust",
+      "smart-contracts",
+      "soroban",
+      "stellar",
+      "typescript",
+      "x402"
+    ],
+    "html_url": "https://github.com/itzsoftwaredevops-sys/orbit-trust",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T07:26:47Z",
+    "updated_at": "2026-12-17T14:13:40Z",
+    "pushed_at": "2026-12-17T14:08:52Z"
+  },
+  {
+    "id": 1496258254,
+    "name": "ChainSentinel-Web3-Security-Lab",
+    "full_name": "bhanuteja05/ChainSentinel-Web3-Security-Lab",
+    "owner": {
+      "login": "bhanuteja05",
+      "avatar_url": "https://avatars.githubusercontent.com/u/150672382?v=4"
+    },
+    "description": "Solidity Smart Contract Security Audit Suite — EVM Exploit PoCs, Foundry & SWC SARIF Scanner",
+    "topics": [
+      "blockchain",
+      "defi-security",
+      "foundry",
+      "sarif",
+      "smart-contract-security",
+      "solidity",
+      "web3-security"
+    ],
+    "html_url": "https://github.com/bhanuteja05/ChainSentinel-Web3-Security-Lab",
+    "stargazers_count": 1,
+    "language": "Solidity",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T11:51:16Z",
+    "updated_at": "2026-12-14T13:01:13Z",
+    "pushed_at": "2026-12-14T12:17:08Z"
+  },
+  {
+    "id": 1497711053,
+    "name": "solidity-crypto-bank",
+    "full_name": "MHassanaABCD/solidity-crypto-bank",
+    "owner": {
+      "login": "MHassanaABCD",
+      "avatar_url": "https://avatars.githubusercontent.com/u/142863846?v=4"
+    },
+    "description": "Decentralized ETH Crypto Bank Smart Contract built with Solidity.",
+    "topics": [
+      "blockchain",
+      "ethereum",
+      "smart-contracts",
+      "solidity",
+      "web3"
+    ],
+    "html_url": "https://github.com/MHassanaABCD/solidity-crypto-bank",
+    "stargazers_count": 1,
+    "language": "Solidity",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T11:51:04Z",
+    "updated_at": "2026-12-15T11:56:34Z",
+    "pushed_at": "2026-12-15T11:51:55Z"
+  },
+  {
+    "id": 1501339892,
+    "name": "txwardkit",
+    "full_name": "TxWardKit/txwardkit",
+    "owner": {
+      "login": "TxWardKit",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370500011?v=4"
+    },
+    "description": "Offline transaction inspection and configurable policy enforcement for Bitcoin and Ethereum.",
+    "topics": [
+      "bitcoin",
+      "blockchain",
+      "erc20",
+      "ethereum",
+      "fintech",
+      "psbt",
+      "sdk",
+      "typescript",
+      "utxo",
+      "web3"
+    ],
+    "html_url": "https://github.com/TxWardKit/txwardkit",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-17T23:40:33Z",
+    "updated_at": "2026-12-18T01:21:18Z",
+    "pushed_at": "2026-12-18T02:09:19Z"
+  },
+  {
+    "id": 1499821225,
+    "name": "solsaver-cli",
+    "full_name": "SAVER-Solana/solsaver-cli",
+    "owner": {
+      "login": "SAVER-Solana",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366698669?v=4"
+    },
+    "description": "Open-source Solana CLI for bulk token account cleanup, SOL rent recovery and excess rent withdrawal. Built for traders, bots and market makers. Local signing and transaction verification.",
+    "topics": [
+      "blockchain",
+      "cli",
+      "close-token-accounts",
+      "defi",
+      "market-making",
+      "nodejs",
+      "rent-recover",
+      "sol-recovery",
+      "solana",
+      "solana-cli-tool",
+      "solana-tools",
+      "solana-wallets",
+      "solana-web3",
+      "spl-token",
+      "token-202",
+      "token-accounts",
+      "trading-bots",
+      "wallet-cleanup",
+      "wallet-recovery"
+    ],
+    "html_url": "https://github.com/SAVER-Solana/solsaver-cli",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T21:22:56Z",
+    "updated_at": "2026-12-18T11:12:45Z",
+    "pushed_at": "2026-12-18T11:46:28Z"
+  },
+  {
+    "id": 1496638973,
+    "name": "talva",
+    "full_name": "talvalab/talva",
+    "owner": {
+      "login": "talvalab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/357153053?v=4"
+    },
+    "description": "Talva Network (TLV) — a development blockchain with proof of stake, post-quantum transaction authorization, wallets, split payments and TalvaScan. Private devnet only.",
+    "topics": [
+      "blockchain",
+      "blockchain-explorer",
+      "devnet",
+      "go",
+      "payments",
+      "post-quantum-cryptography",
+      "proof-of-stake",
+      "talva",
+      "typescript",
+      "wallet"
+    ],
+    "html_url": "https://github.com/talvalab/talva",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-14T16:56:03Z",
+    "updated_at": "2026-12-16T17:40:24Z",
+    "pushed_at": "2026-12-16T21:29:31Z"
+  }
+]
