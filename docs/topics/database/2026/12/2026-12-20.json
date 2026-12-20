@@ -1,0 +1,615 @@
+[
+  {
+    "id": 1499901610,
+    "name": "redix",
+    "full_name": "redixhq/redix",
+    "owner": {
+      "login": "redixhq",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370678495?v=4"
+    },
+    "description": "Blazing-fast, Redis-compatible in-memory data server in Rust for mission-critical systems. Shard-per-core execution, bounded-uncertainty time, fencing-token leases, and strict durability.",
+    "topics": [
+      "bounded-time",
+      "cache",
+      "data-store",
+      "database",
+      "distributed-systems",
+      "fencing-tokens",
+      "high-performance",
+      "in-memory-database",
+      "key-value-store",
+      "lua",
+      "mission-critical",
+      "nosql",
+      "persistence",
+      "redis",
+      "redis-compatible",
+      "replication",
+      "resp",
+      "resp3",
+      "rust",
+      "truetime"
+    ],
+    "html_url": "https://github.com/redixhq/redix",
+    "stargazers_count": 42,
+    "language": "Rust",
+    "forks_count": 9,
+    "open_issues_count": 6,
+    "created_at": "2026-12-16T22:59:55Z",
+    "updated_at": "2026-12-19T21:50:12Z",
+    "pushed_at": "2026-12-19T21:14:10Z"
+  },
+  {
+    "id": 1499631284,
+    "name": "datadam-mcp",
+    "full_name": "dbeaver/datadam-mcp",
+    "owner": {
+      "login": "dbeaver",
+      "avatar_url": "https://avatars.githubusercontent.com/u/34743864?v=4"
+    },
+    "description": "Connect AI clients to databases with DataDam MCP by DBeaver",
+    "topics": [
+      "database",
+      "database-management",
+      "datadam",
+      "dbeaver",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-mcp",
+      "sql"
+    ],
+    "html_url": "https://github.com/dbeaver/datadam-mcp",
+    "stargazers_count": 27,
+    "language": null,
+    "forks_count": 1,
+    "open_issues_count": 1,
+    "created_at": "2026-12-16T18:14:54Z",
+    "updated_at": "2026-12-18T06:39:36Z",
+    "pushed_at": "2026-12-18T11:00:21Z"
+  },
+  {
+    "id": 1497814398,
+    "name": "Vitest-Environment-Prisma-Postgres",
+    "full_name": "Ajimati/Vitest-Environment-Prisma-Postgres",
+    "owner": {
+      "login": "Ajimati",
+      "avatar_url": "https://avatars.githubusercontent.com/u/107374962?v=4"
+    },
+    "description": "Vitest environment for Prisma & PostgreSQL designed for fast integration tests: seed your database once with production-like data, then run each test in a tran…",
+    "topics": [
+      "database",
+      "javascript",
+      "nodejs",
+      "orm",
+      "performance",
+      "postgres",
+      "postgresql",
+      "prisma",
+      "prisma-client",
+      "seed",
+      "seeding",
+      "testing",
+      "transaction",
+      "transactions",
+      "typescript",
+      "vitest"
+    ],
+    "html_url": "https://github.com/Ajimati/Vitest-Environment-Prisma-Postgres",
+    "stargazers_count": 27,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T13:19:43Z",
+    "updated_at": "2026-12-20T01:30:41Z",
+    "pushed_at": "2026-12-19T14:23:53Z"
+  },
+  {
+    "id": 1496369507,
+    "name": "trajectdb",
+    "full_name": "future-agi/trajectdb",
+    "owner": {
+      "login": "future-agi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/147392366?v=4"
+    },
+    "description": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
+    "topics": [
+      "ai-agents",
+      "clickhouse",
+      "database",
+      "mcp",
+      "multimodal",
+      "observability",
+      "opentelemetry",
+      "postgresql",
+      "rlvr",
+      "rust"
+    ],
+    "html_url": "https://github.com/future-agi/trajectdb",
+    "stargazers_count": 18,
+    "language": "Rust",
+    "forks_count": 3,
+    "open_issues_count": 5,
+    "created_at": "2026-12-14T13:27:06Z",
+    "updated_at": "2026-12-19T17:58:54Z",
+    "pushed_at": "2026-12-19T03:22:48Z"
+  },
+  {
+    "id": 1498714882,
+    "name": "sedimentdb",
+    "full_name": "Linefold/sedimentdb",
+    "owner": {
+      "login": "Linefold",
+      "avatar_url": "https://avatars.githubusercontent.com/u/348109204?v=4"
+    },
+    "description": "A document database for the browser: Rust/WebAssembly engine in a worker on OPFS, with queries, full-text search, aggregates and transactions.",
+    "topics": [
+      "browser",
+      "database",
+      "full-text-search",
+      "offline-first",
+      "opfs",
+      "rust",
+      "webassembly"
+    ],
+    "html_url": "https://github.com/Linefold/sedimentdb",
+    "stargazers_count": 17,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T04:25:56Z",
+    "updated_at": "2026-12-18T13:09:52Z",
+    "pushed_at": "2026-12-18T15:27:18Z"
+  },
+  {
+    "id": 1503764434,
+    "name": "UDMSR",
+    "full_name": "saddamalsalfi/UDMSR",
+    "owner": {
+      "login": "saddamalsalfi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24865038?v=4"
+    },
+    "description": "Universal Database Metadata and Semantic Mapping Repository (UDMSR) — an offline, versioned catalog of database engines, native types and directional conversion rules with evidence, loss risks and alternatives.",
+    "topics": [
+      "data-integration",
+      "data-lineage",
+      "data-migration",
+      "data-types",
+      "database",
+      "database-metadata",
+      "database-migration",
+      "duckdb",
+      "interoperability",
+      "metadata-catalog",
+      "mysql",
+      "postgresql",
+      "python",
+      "research-data",
+      "schema-mapping",
+      "semantic-mapping",
+      "sql",
+      "sql-server",
+      "sqlite",
+      "type-conversion"
+    ],
+    "html_url": "https://github.com/saddamalsalfi/UDMSR",
+    "stargazers_count": 12,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T22:44:26Z",
+    "updated_at": "2026-12-20T00:41:03Z",
+    "pushed_at": "2026-12-19T23:26:29Z"
+  },
+  {
+    "id": 1499729565,
+    "name": "zdb",
+    "full_name": "AdamBien/zdb",
+    "owner": {
+      "login": "AdamBien",
+      "avatar_url": "https://avatars.githubusercontent.com/u/891845?v=4"
+    },
+    "description": "Minimalistic, zero-dependency relational database embedded in a Java application: one self-contained jar. Tables, constraints, views, a    SQL subset, isolated all-or-nothing transactions, crash recovery, triggers and procedures. Written from specs with Apache Derby as reference: same results on the subset.",
+    "topics": [
+      "airhacks",
+      "bce",
+      "bce-design",
+      "database",
+      "derby",
+      "java"
+    ],
+    "html_url": "https://github.com/AdamBien/zdb",
+    "stargazers_count": 9,
+    "language": "Java",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-16T19:49:17Z",
+    "updated_at": "2026-12-19T19:12:30Z",
+    "pushed_at": "2026-12-19T09:27:25Z"
+  },
+  {
+    "id": 1496015155,
+    "name": "replicord",
+    "full_name": "E4crypt3d/replicord",
+    "owner": {
+      "login": "E4crypt3d",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71579244?v=4"
+    },
+    "description": "Offline-first peer-to-peer replication for SQLite. No server needed.",
+    "topics": [
+      "conflict-resolution",
+      "crdt",
+      "database",
+      "distributed-systems",
+      "embedded-database",
+      "local-first",
+      "offline-first",
+      "p2p",
+      "peer-to-peer",
+      "replication",
+      "rusqlite",
+      "rust",
+      "sqlite",
+      "sqlite3",
+      "sync",
+      "tls",
+      "version-vector",
+      "websocket"
+    ],
+    "html_url": "https://github.com/E4crypt3d/replicord",
+    "stargazers_count": 6,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T08:14:01Z",
+    "updated_at": "2026-12-15T12:09:41Z",
+    "pushed_at": "2026-12-14T11:17:21Z"
+  },
+  {
+    "id": 1499909088,
+    "name": "ramdb",
+    "full_name": "thruputchain/ramdb",
+    "owner": {
+      "login": "thruputchain",
+      "avatar_url": "https://avatars.githubusercontent.com/u/328932854?v=4"
+    },
+    "description": "Embedded, persistent, RAM-resident hash key-value store with batched durable WAL, MVCC read views, and online full snapshots.",
+    "topics": [
+      "database",
+      "key-value-store",
+      "mvcc",
+      "rust",
+      "storage-engine",
+      "wal"
+    ],
+    "html_url": "https://github.com/thruputchain/ramdb",
+    "stargazers_count": 5,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T23:10:43Z",
+    "updated_at": "2026-12-19T20:54:32Z",
+    "pushed_at": "2026-12-19T08:12:49Z"
+  },
+  {
+    "id": 1502953502,
+    "name": "sql-database-full-course",
+    "full_name": "mountarkv/sql-database-full-course",
+    "owner": {
+      "login": "mountarkv",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370990368?v=4"
+    },
+    "description": "🗄️ Complete SQL & Databases full course — beginner to advanced, with examples, exercises, projects, and interview prep.",
+    "topics": [
+      "data-analysis",
+      "database",
+      "learning",
+      "mysql",
+      "postgresql",
+      "sql",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/mountarkv/sql-database-full-course",
+    "stargazers_count": 4,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T06:56:32Z",
+    "updated_at": "2026-12-19T15:01:49Z",
+    "pushed_at": "2026-12-19T18:01:30Z"
+  },
+  {
+    "id": 1500300677,
+    "name": "dbcloak",
+    "full_name": "Pythondeveloper6/dbcloak",
+    "owner": {
+      "login": "Pythondeveloper6",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13594839?v=4"
+    },
+    "description": "Schema-aware, policy-driven, reversible data-masking middleware between Python databases/ORMs and LLMs.",
+    "topics": [
+      "ai",
+      "data-masking",
+      "database",
+      "django",
+      "llm",
+      "mcp",
+      "pii",
+      "privacy",
+      "pseudonymization",
+      "python",
+      "security",
+      "sqlalchemy"
+    ],
+    "html_url": "https://github.com/Pythondeveloper6/dbcloak",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-17T07:16:13Z",
+    "updated_at": "2026-12-17T18:39:15Z",
+    "pushed_at": "2026-12-18T11:37:34Z"
+  },
+  {
+    "id": 1497536370,
+    "name": "ZeBridge",
+    "full_name": "calang000/ZeBridge",
+    "owner": {
+      "login": "calang000",
+      "avatar_url": "https://avatars.githubusercontent.com/u/90231560?v=4"
+    },
+    "description": "A bidirectional, local-first sync engine between Postgres and edge SQLite/PGLITE/Postgres/DuckDB clients over NATS",
+    "topics": [
+      "change-data-capture",
+      "database",
+      "duckdb",
+      "local-first",
+      "natsio",
+      "postgresql",
+      "zig"
+    ],
+    "html_url": "https://github.com/calang000/ZeBridge",
+    "stargazers_count": 3,
+    "language": "Zig",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T09:15:28Z",
+    "updated_at": "2026-12-15T15:18:47Z",
+    "pushed_at": "2026-12-15T09:16:38Z"
+  },
+  {
+    "id": 1496212449,
+    "name": "DevCheatSheets",
+    "full_name": "rsamwilson2323-cloud/DevCheatSheets",
+    "owner": {
+      "login": "rsamwilson2323-cloud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/242567173?v=4"
+    },
+    "description": "🚀 DevCheatSheets: 125+ editable, print-ready Word cheat sheets for shortcuts & commands across programming, web dev, AI/ML, databases, cybersecurity, DevOps, cloud & design tools—built to learn faster and work smarter! #cheatsheet #programming #developers #coding #devops #webdev #ai #cybersecurity",
+    "topics": [
+      "artificial-intelligence",
+      "awesome-list",
+      "cheatsheet",
+      "cheatsheets",
+      "cloud-computing",
+      "command-line",
+      "cybersecurity",
+      "data-science",
+      "database",
+      "developer-tools",
+      "devops",
+      "docker",
+      "javascript",
+      "keyboard-shortcuts",
+      "linux",
+      "machine-learning",
+      "productivity",
+      "programming",
+      "python",
+      "web-development"
+    ],
+    "html_url": "https://github.com/rsamwilson2323-cloud/DevCheatSheets",
+    "stargazers_count": 3,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T11:09:49Z",
+    "updated_at": "2026-12-15T09:13:01Z",
+    "pushed_at": "2026-12-14T11:21:14Z"
+  },
+  {
+    "id": 1503776287,
+    "name": "RattleSQL",
+    "full_name": "RattleSQL/RattleSQL",
+    "owner": {
+      "login": "RattleSQL",
+      "avatar_url": "https://avatars.githubusercontent.com/u/371249530?v=4"
+    },
+    "description": "Rebuilding SQLite from scratch in Rattle, Anthropic’s language for formal verification.",
+    "topics": [
+      "btree",
+      "database",
+      "embedded-database",
+      "formal-verification",
+      "rattle",
+      "sql",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/RattleSQL/RattleSQL",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T23:02:36Z",
+    "updated_at": "2026-12-20T00:54:01Z",
+    "pushed_at": "2026-12-20T01:57:17Z"
+  },
+  {
+    "id": 1494748776,
+    "name": "pdm-read",
+    "full_name": "aSen-chen/pdm-read",
+    "owner": {
+      "login": "aSen-chen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/199746249?v=4"
+    },
+    "description": "PowerDesigner PDM 文件阅读工具 — Electron 桌面应用，解析 .pdm 并在三栏界面浏览表/字段/键/索引，支持搜索与导出 JSON",
+    "topics": [
+      "data-model",
+      "database",
+      "desktop-app",
+      "electron",
+      "nodejs",
+      "pdm",
+      "powerdesigner"
+    ],
+    "html_url": "https://github.com/aSen-chen/pdm-read",
+    "stargazers_count": 2,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-13T07:21:37Z",
+    "updated_at": "2026-12-18T14:13:26Z",
+    "pushed_at": "2026-12-16T13:39:38Z"
+  },
+  {
+    "id": 1497148261,
+    "name": "Ginx",
+    "full_name": "GWBHandhelds/Ginx",
+    "owner": {
+      "login": "GWBHandhelds",
+      "avatar_url": "https://avatars.githubusercontent.com/u/203482288?v=4"
+    },
+    "description": "All of your app saves, pc game saves, and rom saves across all android devices in one place.",
+    "topics": [
+      "android",
+      "cloud",
+      "data",
+      "database",
+      "emulation",
+      "emulators",
+      "gemini-ai"
+    ],
+    "html_url": "https://github.com/GWBHandhelds/Ginx",
+    "stargazers_count": 2,
+    "language": "Kotlin",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T02:10:54Z",
+    "updated_at": "2026-12-16T06:22:23Z",
+    "pushed_at": "2026-12-17T10:51:46Z"
+  },
+  {
+    "id": 1500619889,
+    "name": "cndbgo",
+    "full_name": "wublabdubdub/cndbgo",
+    "owner": {
+      "login": "wublabdubdub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/47310177?v=4"
+    },
+    "description": "一行命令，装好国产数据库。面向 Linux 的国产数据库（达梦 DM8 / 电科金仓 / 海量 Vastbase / 瀚高 HighGo）零依赖一键部署与全生命周期管理工具。",
+    "topics": [
+      "cli",
+      "database",
+      "dm8",
+      "go",
+      "highgo",
+      "kingbase",
+      "linux",
+      "vastbase"
+    ],
+    "html_url": "https://github.com/wublabdubdub/cndbgo",
+    "stargazers_count": 2,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T12:12:31Z",
+    "updated_at": "2026-12-19T00:48:28Z",
+    "pushed_at": "2026-12-17T12:41:19Z"
+  },
+  {
+    "id": 1496992620,
+    "name": "ecto_automigrate",
+    "full_name": "eduardperreca/ecto_automigrate",
+    "owner": {
+      "login": "eduardperreca",
+      "avatar_url": "https://avatars.githubusercontent.com/u/73314485?v=4"
+    },
+    "description": "Generate Ecto migrations from changes to your Ecto schemas, like Django's makemigrations",
+    "topics": [
+      "database",
+      "ecto",
+      "elixir",
+      "migrations",
+      "phoenix",
+      "postgres"
+    ],
+    "html_url": "https://github.com/eduardperreca/ecto_automigrate",
+    "stargazers_count": 2,
+    "language": "Elixir",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T22:45:08Z",
+    "updated_at": "2026-12-16T09:23:23Z",
+    "pushed_at": "2026-12-14T22:58:30Z"
+  },
+  {
+    "id": 1497884070,
+    "name": "migsafe",
+    "full_name": "kelly-leon/migsafe",
+    "owner": {
+      "login": "kelly-leon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/233233282?v=4"
+    },
+    "description": "Offline static analyzer that catches dangerous SQL migrations before they hit production. Zero config, single binary, CI-ready.",
+    "topics": [
+      "ci-cd",
+      "cli",
+      "database",
+      "develper-tools",
+      "devops",
+      "golang",
+      "migration",
+      "static-analysis"
+    ],
+    "html_url": "https://github.com/kelly-leon/migsafe",
+    "stargazers_count": 2,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T14:15:25Z",
+    "updated_at": "2026-12-15T14:29:00Z",
+    "pushed_at": "2026-12-15T14:21:26Z"
+  },
+  {
+    "id": 1500501501,
+    "name": "AstroDB",
+    "full_name": "AstroSoftwareMoon/AstroDB",
+    "owner": {
+      "login": "AstroSoftwareMoon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/212172071?v=4"
+    },
+    "description": "Base de datos relacional tipo MariaDB con todo el SQL en español (AstroSQL), para aprender bases de datos. | MariaDB-like relational database with all SQL in Spanish (AstroSQL), for learning databases.",
+    "topics": [
+      "astrosql",
+      "database",
+      "education",
+      "learn-sql",
+      "mariadb",
+      "mysql",
+      "open-source",
+      "python",
+      "relational-database",
+      "spanish",
+      "sql",
+      "sqlite-alternative"
+    ],
+    "html_url": "https://github.com/AstroSoftwareMoon/AstroDB",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T10:22:55Z",
+    "updated_at": "2026-12-17T20:46:38Z",
+    "pushed_at": "2026-12-17T12:10:56Z"
+  }
+]
