@@ -1,0 +1,605 @@
+[
+  {
+    "id": 1495797867,
+    "name": "CryptoPerpML",
+    "full_name": "Linus-Ma/CryptoPerpML",
+    "owner": {
+      "login": "Linus-Ma",
+      "avatar_url": "https://avatars.githubusercontent.com/u/291023461?v=4"
+    },
+    "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
+    "topics": [
+      "algorithmic-trading",
+      "backtesting",
+      "crypto-trading",
+      "cta",
+      "data-engineering",
+      "deep-learning",
+      "machine-learning",
+      "paper-trading",
+      "perpetual-futures",
+      "portfolio-management",
+      "pytorch",
+      "quantitative-finance",
+      "quantitative-research",
+      "risk-management",
+      "systematic-trading"
+    ],
+    "html_url": "https://github.com/Linus-Ma/CryptoPerpML",
+    "stargazers_count": 355,
+    "language": "Python",
+    "forks_count": 11,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T04:07:05Z",
+    "updated_at": "2026-12-19T06:55:13Z",
+    "pushed_at": "2026-12-14T04:07:15Z"
+  },
+  {
+    "id": 1498400496,
+    "name": "ai-engineer-roadmap",
+    "full_name": "JawherKl/ai-engineer-roadmap",
+    "owner": {
+      "login": "JawherKl",
+      "avatar_url": "https://avatars.githubusercontent.com/u/174592810?v=4"
+    },
+    "description": "A structured 6-month roadmap, notes, code implementations, and capstone projects to go from Zero to AI Engineer (Foundations → ML → Deep Learning → LLMs → MLOps → Production).",
+    "topics": [
+      "ai-engineering",
+      "deep-learning",
+      "generative-ai",
+      "llm",
+      "machine-learning",
+      "mlops",
+      "python",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/JawherKl/ai-engineer-roadmap",
+    "stargazers_count": 15,
+    "language": "Jupyter Notebook",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T21:47:39Z",
+    "updated_at": "2026-12-20T00:10:31Z",
+    "pushed_at": "2026-12-20T12:18:48Z"
+  },
+  {
+    "id": 1503535848,
+    "name": "Research-Figure-Studio",
+    "full_name": "mengyangnb/Research-Figure-Studio",
+    "owner": {
+      "login": "mengyangnb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/182241780?v=4"
+    },
+    "description": "把论文变成能逐格修改的科研框架图。A Codex skill and offline figure editor for research papers. Export Python, SVG and PDF.",
+    "topics": [
+      "codex-skill",
+      "deep-learning",
+      "diagram-editor",
+      "paper-figures",
+      "python",
+      "research-figure",
+      "scientific-visualization",
+      "svg"
+    ],
+    "html_url": "https://github.com/mengyangnb/Research-Figure-Studio",
+    "stargazers_count": 14,
+    "language": "Python",
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T17:50:28Z",
+    "updated_at": "2026-12-20T13:52:31Z",
+    "pushed_at": "2026-12-19T17:57:32Z"
+  },
+  {
+    "id": 1496828782,
+    "name": "mlp3ds",
+    "full_name": "0xPayne/mlp3ds",
+    "owner": {
+      "login": "0xPayne",
+      "avatar_url": "https://avatars.githubusercontent.com/u/113269578?v=4"
+    },
+    "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
+    "topics": [
+      "3ds-homebrew",
+      "autodiff",
+      "automatic-differentiation",
+      "backpropagation",
+      "c99",
+      "deep-learning",
+      "devkitpro",
+      "embedded",
+      "gesture-recognition",
+      "gyroscope",
+      "homebrew",
+      "inference",
+      "keras",
+      "machine-learning",
+      "mlp",
+      "neural-network",
+      "nintendo-3ds",
+      "on-device-training",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/0xPayne/mlp3ds",
+    "stargazers_count": 10,
+    "language": "C",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T19:46:08Z",
+    "updated_at": "2026-12-21T01:00:53Z",
+    "pushed_at": "2026-12-17T06:38:13Z"
+  },
+  {
+    "id": 1497714571,
+    "name": "aeris",
+    "full_name": "i-anasop/aeris",
+    "owner": {
+      "login": "i-anasop",
+      "avatar_url": "https://avatars.githubusercontent.com/u/202471142?v=4"
+    },
+    "description": "ESP32-based Wi-Fi CSI sensing research prototype for contactless activity recognition, with a Python model and interactive dashboard.",
+    "topics": [
+      "channel-state-information",
+      "cnn",
+      "deep-learning",
+      "esp32",
+      "human-activity-recognition"
+    ],
+    "html_url": "https://github.com/i-anasop/aeris",
+    "stargazers_count": 6,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-15T11:54:04Z",
+    "updated_at": "2026-12-18T10:17:09Z",
+    "pushed_at": "2026-12-19T10:16:49Z"
+  },
+  {
+    "id": 1500624921,
+    "name": "ONNX-Visual-Lab",
+    "full_name": "Xinyu-Lv/ONNX-Visual-Lab",
+    "owner": {
+      "login": "Xinyu-Lv",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143276191?v=4"
+    },
+    "description": "An interactive visualization toolkit for exploring ONNX operators, tensor transformations, computational graphs, and neural network optimizations.",
+    "topics": [
+      "deep-learning",
+      "education",
+      "machine-learning",
+      "model-optimization",
+      "neural-network",
+      "onnx",
+      "onnxruntime",
+      "tensor",
+      "visualization"
+    ],
+    "html_url": "https://github.com/Xinyu-Lv/ONNX-Visual-Lab",
+    "stargazers_count": 5,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T12:17:07Z",
+    "updated_at": "2026-12-21T01:52:46Z",
+    "pushed_at": "2026-12-18T02:08:31Z"
+  },
+  {
+    "id": 1502745748,
+    "name": "vn-papcell",
+    "full_name": "nthaihoc/vn-papcell",
+    "owner": {
+      "login": "nthaihoc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/178376783?v=4"
+    },
+    "description": "A Large-Scale Vietnamese Single-Cell Cervical Cytology Dataset",
+    "topics": [
+      "cervical-cancer-classification",
+      "computer-vision",
+      "cytology",
+      "datasets",
+      "deep-learning",
+      "healthcare",
+      "medical-imaging",
+      "pap-smear"
+    ],
+    "html_url": "https://github.com/nthaihoc/vn-papcell",
+    "stargazers_count": 4,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T01:40:00Z",
+    "updated_at": "2026-12-21T00:57:46Z",
+    "pushed_at": "2026-12-19T07:02:56Z"
+  },
+  {
+    "id": 1499339750,
+    "name": "Cat_vs_Dog",
+    "full_name": "A-coder8/Cat_vs_Dog",
+    "owner": {
+      "login": "A-coder8",
+      "avatar_url": "https://avatars.githubusercontent.com/u/198636560?v=4"
+    },
+    "description": "I used TensorFlow to build a model that classifies images of dogs and cats.",
+    "topics": [
+      "deep-learning",
+      "image-classification",
+      "keras-tensorflow",
+      "python"
+    ],
+    "html_url": "https://github.com/A-coder8/Cat_vs_Dog",
+    "stargazers_count": 3,
+    "language": "Jupyter Notebook",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T14:17:57Z",
+    "updated_at": "2026-12-19T05:36:47Z",
+    "pushed_at": "2026-12-16T16:05:29Z"
+  },
+  {
+    "id": 1503517961,
+    "name": "ml-with-rattle",
+    "full_name": "ZW471/ml-with-rattle",
+    "owner": {
+      "login": "ZW471",
+      "avatar_url": "https://avatars.githubusercontent.com/u/186100167?v=4"
+    },
+    "description": "A proved machine-learning library built with Rattle, Anthropic's Rust-like verified-systems language: tensors, autograd, layers, plotting, CUDA, and seven examples measured against PyTorch on an H100",
+    "topics": [
+      "autograd",
+      "cuda",
+      "deep-learning",
+      "formal-verification",
+      "machine-learning",
+      "pytorch",
+      "rattle",
+      "verified-software"
+    ],
+    "html_url": "https://github.com/ZW471/ml-with-rattle",
+    "stargazers_count": 3,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T17:31:17Z",
+    "updated_at": "2026-12-20T20:18:41Z",
+    "pushed_at": "2026-12-20T15:35:25Z"
+  },
+  {
+    "id": 1495694480,
+    "name": "coastal-drowning-detection",
+    "full_name": "jinsunghub/coastal-drowning-detection",
+    "owner": {
+      "login": "jinsunghub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/154868964?v=4"
+    },
+    "description": "해안 CCTV 기반 익수 의심 탐지·경보 시스템 | RF-DETR · YOLO26x · 다중 객체 추적 · Gemini 영상 검토",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "drowning-detection",
+      "gemini",
+      "maritime-safety",
+      "multi-object-tracking",
+      "object-detection",
+      "opencv",
+      "python",
+      "pytorch",
+      "rf-detr",
+      "yolo"
+    ],
+    "html_url": "https://github.com/jinsunghub/coastal-drowning-detection",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T01:51:00Z",
+    "updated_at": "2026-12-17T10:51:49Z",
+    "pushed_at": "2026-12-18T02:15:03Z"
+  },
+  {
+    "id": 1501973144,
+    "name": "cv-research-handbook",
+    "full_name": "Fangjiage-1/cv-research-handbook",
+    "owner": {
+      "login": "Fangjiage-1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/304392711?v=4"
+    },
+    "description": "计算机视觉科研生存手册｜我们走了很远的路，把这本笔记送给你。愿后来者少走些弯路，也能去到更远的地方。",
+    "topics": [
+      "chinese",
+      "computer-vision",
+      "deep-learning",
+      "handbook",
+      "machine-learning",
+      "pytorch",
+      "research-notes"
+    ],
+    "html_url": "https://github.com/Fangjiage-1/cv-research-handbook",
+    "stargazers_count": 3,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T11:58:21Z",
+    "updated_at": "2026-12-19T08:39:58Z",
+    "pushed_at": "2026-12-18T12:18:50Z"
+  },
+  {
+    "id": 1504308558,
+    "name": "DL-Lean",
+    "full_name": "HongnanLin/DL-Lean",
+    "owner": {
+      "login": "HongnanLin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/187920541?v=4"
+    },
+    "description": "Recompute ML scores from predictions, catch hidden regressions, and trace paper claims to evidence. Python · CPU · English / 中文",
+    "topics": [
+      "deep-learning",
+      "machine-learning",
+      "model-evaluation",
+      "python",
+      "reproducibility",
+      "scientific-computing",
+      "video-retrieval"
+    ],
+    "html_url": "https://github.com/HongnanLin/DL-Lean",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T11:54:08Z",
+    "updated_at": "2026-12-20T17:07:10Z",
+    "pushed_at": "2026-12-20T17:18:35Z"
+  },
+  {
+    "id": 1495885043,
+    "name": "Isyara-App",
+    "full_name": "hairift/Isyara-App",
+    "owner": {
+      "login": "hairift",
+      "avatar_url": "https://avatars.githubusercontent.com/u/241956281?v=4"
+    },
+    "description": "ISYARA is an offline-first Android sign language learning and real-time recognition application powered by Computer Vision and Deep Learning.",
+    "topics": [
+      "accessibility",
+      "android",
+      "bisindo",
+      "computer-vision",
+      "deep-learning",
+      "jetpack-compose",
+      "kotlin",
+      "litert",
+      "machine-learning",
+      "mediapipe",
+      "offline-first",
+      "pytorch",
+      "sign-language"
+    ],
+    "html_url": "https://github.com/hairift/Isyara-App",
+    "stargazers_count": 2,
+    "language": "Kotlin",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-14T05:59:53Z",
+    "updated_at": "2026-12-14T10:42:40Z",
+    "pushed_at": "2026-12-14T13:31:22Z"
+  },
+  {
+    "id": 1499313206,
+    "name": "volve-xgb-reslstm-1day-forecasting",
+    "full_name": "yaseen-alyozbakee/volve-xgb-reslstm-1day-forecasting",
+    "owner": {
+      "login": "yaseen-alyozbakee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/234506849?v=4"
+    },
+    "description": "One-day-ahead oil production forecasting on the Volve field: XGBoost with a residual LSTM, benchmarked against persistence (MSc thesis code).",
+    "topics": [
+      "deep-learning",
+      "lstm",
+      "machine-learning",
+      "oil-production-forecasting",
+      "petroleum-engineering",
+      "python",
+      "time-series-forecasting",
+      "volve-field",
+      "xgboost"
+    ],
+    "html_url": "https://github.com/yaseen-alyozbakee/volve-xgb-reslstm-1day-forecasting",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T13:56:54Z",
+    "updated_at": "2026-12-16T15:09:33Z",
+    "pushed_at": "2026-12-16T13:59:58Z"
+  },
+  {
+    "id": 1499317585,
+    "name": "papf-volve-reproduction",
+    "full_name": "yaseen-alyozbakee/papf-volve-reproduction",
+    "owner": {
+      "login": "yaseen-alyozbakee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/234506849?v=4"
+    },
+    "description": "Reproduction and extension of PAPF (Chang et al., 2023), a physics-constrained GRU-attention model, on Volve well F-12.",
+    "topics": [
+      "attention",
+      "deep-learning",
+      "gru",
+      "oil-production-forecasting",
+      "petroleum-engineering",
+      "physics-informed-ml",
+      "python",
+      "reproducibility",
+      "time-series-forecasting",
+      "volve-field"
+    ],
+    "html_url": "https://github.com/yaseen-alyozbakee/papf-volve-reproduction",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T14:00:19Z",
+    "updated_at": "2026-12-16T15:10:05Z",
+    "pushed_at": "2026-12-16T14:00:56Z"
+  },
+  {
+    "id": 1498559537,
+    "name": "Bartholomew-Transformer",
+    "full_name": "TimOdemchuk/Bartholomew-Transformer",
+    "owner": {
+      "login": "TimOdemchuk",
+      "avatar_url": "https://avatars.githubusercontent.com/u/105259379?v=4"
+    },
+    "description": "A Transformer AI chatbot built and trained from scratch in PyTorch with a custom BPE tokenizer",
+    "topics": [
+      "ai",
+      "chatbot",
+      "deep-learning",
+      "llm",
+      "python",
+      "pytorch",
+      "transformer"
+    ],
+    "html_url": "https://github.com/TimOdemchuk/Bartholomew-Transformer",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T01:13:10Z",
+    "updated_at": "2026-12-16T03:45:00Z",
+    "pushed_at": "2026-12-19T08:21:46Z"
+  },
+  {
+    "id": 1501559944,
+    "name": "uncuda",
+    "full_name": "Lyn-liyuan/uncuda",
+    "owner": {
+      "login": "Lyn-liyuan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/54139449?v=4"
+    },
+    "description": "Un-CUDA your GPU — 100% Pure Rust, Zero-CUDA bare-SASS GPU inference engine for Embedded Tegra (Jetson sm_53) & Datacenter Discrete dGPUs (Tesla V100 sm_70, 0-syscall USERD doorbell). Beats cuBLAS/cuDNN/TensorRT (864 KiB–1.0 MiB static ELF, 211x less VmRSS).",
+    "topics": [
+      "bare-metal",
+      "computer-vision",
+      "cuda",
+      "deep-learning",
+      "edge-ai",
+      "gpu",
+      "inference-engine",
+      "instance-segmentation",
+      "jetson",
+      "no-std",
+      "nvidia",
+      "ptx",
+      "rf-detr",
+      "rust",
+      "tesla-v100",
+      "volta"
+    ],
+    "html_url": "https://github.com/Lyn-liyuan/uncuda",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T04:49:07Z",
+    "updated_at": "2026-12-18T19:40:44Z",
+    "pushed_at": "2026-12-18T19:40:39Z"
+  },
+  {
+    "id": 1499722071,
+    "name": "tick64",
+    "full_name": "28errors/tick64",
+    "owner": {
+      "login": "28errors",
+      "avatar_url": "https://avatars.githubusercontent.com/u/120723622?v=4"
+    },
+    "description": "AI anticheat built on 735 million moments for CS2. Finds aimbots and wallhacks from a replay file, it reads yaw, pitch, enemy positions and visibility checks. Caught 72% of known cheaters in matches it had never seen, with 0.8% of clean players wrongly flagged.",
+    "topics": [
+      "aimbot-detection",
+      "anti-cheat",
+      "anticheat",
+      "cheat-detection",
+      "counter-strike-2",
+      "cs2",
+      "deep-learning",
+      "esports",
+      "game-security",
+      "machine-learning",
+      "pytorch",
+      "wallhack-detection"
+    ],
+    "html_url": "https://github.com/28errors/tick64",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T19:41:53Z",
+    "updated_at": "2026-12-19T07:04:02Z",
+    "pushed_at": "2026-12-16T20:20:18Z"
+  },
+  {
+    "id": 1498598307,
+    "name": "ai-engineer-roadmap",
+    "full_name": "Princesso/ai-engineer-roadmap",
+    "owner": {
+      "login": "Princesso",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13929923?v=4"
+    },
+    "description": "A free, community-maintained roadmap to become an AI Engineer from scratch: 15 stages from Python to production LLM apps, RAG, agents/MCP, evals and LLMOps, with curated link-checked resources, projects and checklists.",
+    "topics": [
+      "ai-agents",
+      "ai-engineer",
+      "ai-engineering",
+      "awesome-list",
+      "curriculum",
+      "deep-learning",
+      "fine-tuning",
+      "generative-ai",
+      "learning-path",
+      "llm",
+      "llmops",
+      "machine-learning",
+      "mcp",
+      "prompt-engineering",
+      "rag",
+      "roadmap"
+    ],
+    "html_url": "https://github.com/Princesso/ai-engineer-roadmap",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 1,
+    "open_issues_count": 9,
+    "created_at": "2026-12-16T02:03:02Z",
+    "updated_at": "2026-12-20T04:19:34Z",
+    "pushed_at": "2026-12-16T10:06:50Z"
+  },
+  {
+    "id": 1500386765,
+    "name": "Speech-Emotion-Recognition",
+    "full_name": "AdiTheDataAnalyst/Speech-Emotion-Recognition",
+    "owner": {
+      "login": "AdiTheDataAnalyst",
+      "avatar_url": "https://avatars.githubusercontent.com/u/296380049?v=4"
+    },
+    "description": "Speech Emotion AI: A Streamlit-based speech emotion recognition system that classifies eight emotions using CNN, LSTM, and CNN-LSTM models trained on the RAVDESS dataset.",
+    "topics": [
+      "audio-classification",
+      "cnn",
+      "deep-learning",
+      "keras",
+      "librosa",
+      "lstm",
+      "ravdess-dataset",
+      "speech-emotion-recognition",
+      "streamlit",
+      "tensorflow"
+    ],
+    "html_url": "https://github.com/AdiTheDataAnalyst/Speech-Emotion-Recognition",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T08:39:45Z",
+    "updated_at": "2026-12-17T10:47:04Z",
+    "pushed_at": "2026-12-17T16:40:19Z"
+  }
+]
