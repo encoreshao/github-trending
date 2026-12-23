@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1502270670,
+    "name": "burmese-gold",
+    "full_name": "expa-ai/burmese-gold",
+    "owner": {
+      "login": "expa-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/86891315?v=4"
+    },
+    "description": "A six-track benchmark built on 440 real Burmese conversations between customers and businesses on Messenger. Test your model locally with a separate fictional practice kit.",
+    "topics": [
+      "ai-agents",
+      "benchmark",
+      "burmese",
+      "model-evaluation",
+      "myanmar",
+      "nlp"
+    ],
+    "html_url": "https://github.com/expa-ai/burmese-gold",
+    "stargazers_count": 5,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T16:15:23Z",
+    "updated_at": "2026-12-22T09:29:31Z",
+    "pushed_at": "2026-12-18T16:49:03Z"
+  },
+  {
+    "id": 1499325774,
+    "name": "textrank-summarizer",
+    "full_name": "oyedelemartins480-lab/textrank-summarizer",
+    "owner": {
+      "login": "oyedelemartins480-lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/286393797?v=4"
+    },
+    "description": "Summarise an article on your own machine, with no API and no model",
+    "topics": [
+      "nlp",
+      "pagerank",
+      "python",
+      "summarization",
+      "textrank"
+    ],
+    "html_url": "https://github.com/oyedelemartins480-lab/textrank-summarizer",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T14:06:47Z",
+    "updated_at": "2026-12-17T04:07:32Z",
+    "pushed_at": "2026-12-16T15:17:14Z"
+  },
+  {
+    "id": 1504989710,
+    "name": "bmo-ko",
+    "full_name": "tiger3p/bmo-ko",
+    "owner": {
+      "login": "tiger3p",
+      "avatar_url": "https://avatars.githubusercontent.com/u/206860190?v=4"
+    },
+    "description": "Fast native Korean morphological analyzer (CLI, C ABI, Python & Zig bindings)",
+    "topics": [
+      "c-abi",
+      "korean",
+      "korean-nlp",
+      "morphological-analyzer",
+      "nlp",
+      "python",
+      "search",
+      "tokenizer",
+      "zig"
+    ],
+    "html_url": "https://github.com/tiger3p/bmo-ko",
+    "stargazers_count": 4,
+    "language": "Java",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-21T01:06:20Z",
+    "updated_at": "2026-12-22T04:17:52Z",
+    "pushed_at": "2026-12-22T15:55:52Z"
+  },
+  {
+    "id": 1499706359,
+    "name": "natiq-darija",
+    "full_name": "Natiq-studio/natiq-darija",
+    "owner": {
+      "login": "Natiq-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/346414061?v=4"
+    },
+    "description": "Open-source Algerian Darija writer, humanizer skill, prompt & lexicon for Claude Code, ChatGPT, Gemini, Codex & Cursor — e-commerce ads, Arabizi, code-switching & TTS.",
+    "topics": [
+      "agent-skills",
+      "algeria",
+      "algerian-arabic",
+      "algerian-darija",
+      "arabizi",
+      "chatgpt-prompt",
+      "claude-code",
+      "claude-skill",
+      "copywriting",
+      "darija",
+      "ecommerce",
+      "humanizer",
+      "llm-prompt",
+      "maghrebi-arabic",
+      "natiq-studio",
+      "nlp",
+      "voiceover"
+    ],
+    "html_url": "https://github.com/Natiq-studio/natiq-darija",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T19:26:32Z",
+    "updated_at": "2026-12-22T00:29:06Z",
+    "pushed_at": "2026-12-21T23:13:43Z"
+  },
+  {
+    "id": 1499326762,
+    "name": "spam-classifier",
+    "full_name": "oyedelemartins480-lab/spam-classifier",
+    "owner": {
+      "login": "oyedelemartins480-lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/286393797?v=4"
+    },
+    "description": "A spam filter built from scratch: Naive Bayes in plain Python",
+    "topics": [
+      "from-scratch",
+      "machine-learning",
+      "naive-bayes",
+      "nlp",
+      "python",
+      "spam-detection"
+    ],
+    "html_url": "https://github.com/oyedelemartins480-lab/spam-classifier",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T14:07:35Z",
+    "updated_at": "2026-12-17T04:07:30Z",
+    "pushed_at": "2026-12-16T15:17:18Z"
+  },
+  {
+    "id": 1499327344,
+    "name": "doc-qa-mini",
+    "full_name": "oyedelemartins480-lab/doc-qa-mini",
+    "owner": {
+      "login": "oyedelemartins480-lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/286393797?v=4"
+    },
+    "description": "Ask a document a question and see exactly where the answer is",
+    "topics": [
+      "bm25",
+      "nlp",
+      "python",
+      "question-answering",
+      "rag",
+      "search"
+    ],
+    "html_url": "https://github.com/oyedelemartins480-lab/doc-qa-mini",
+    "stargazers_count": 4,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-16T14:08:00Z",
+    "updated_at": "2026-12-17T04:07:29Z",
+    "pushed_at": "2026-12-16T15:17:21Z"
+  },
+  {
+    "id": 1504329028,
+    "name": "awesome-afghanistan-datasets",
+    "full_name": "sadat113/awesome-afghanistan-datasets",
+    "owner": {
+      "login": "sadat113",
+      "avatar_url": "https://avatars.githubusercontent.com/u/153459203?v=4"
+    },
+    "description": "Production 37-table Afghanistan open database (SQLite + DuckDB), 34-province GIS map, free zero-auth REST API, Python SDK & WASM SQL Playground (64,839 obs, 10,393 earthquakes, UN WPP, IMF, Dari/Pashto NLP)",
+    "topics": [
+      "afghanistan",
+      "ai-datasets",
+      "awesome-list",
+      "climate-data",
+      "dari",
+      "data-engineering",
+      "datasets",
+      "duckdb",
+      "earthquakes",
+      "fastapi",
+      "geojson",
+      "geospatial",
+      "macroeconomics",
+      "nlp",
+      "open-data",
+      "pashto",
+      "python-sdk",
+      "rest-api",
+      "sqlite",
+      "wasm"
+    ],
+    "html_url": "https://github.com/sadat113/awesome-afghanistan-datasets",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 3,
+    "created_at": "2026-12-20T12:16:51Z",
+    "updated_at": "2026-12-21T14:11:39Z",
+    "pushed_at": "2026-12-22T09:20:45Z"
+  },
+  {
+    "id": 1504215603,
+    "name": "german-bureaucracy-rag",
+    "full_name": "esahin99/german-bureaucracy-rag",
+    "owner": {
+      "login": "esahin99",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61835738?v=4"
+    },
+    "description": "Multilingual RAG assistant for German bureaucracy (visas, Anmeldung, taxes) with cited answers in English and Turkish. Hybrid search + reranking, 97% top-3 retrieval.",
+    "topics": [
+      "chromadb",
+      "llm",
+      "multilingual",
+      "nlp",
+      "python",
+      "rag",
+      "reranking",
+      "retrieval-augmented-generation",
+      "streamlit"
+    ],
+    "html_url": "https://github.com/esahin99/german-bureaucracy-rag",
+    "stargazers_count": 3,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T10:03:34Z",
+    "updated_at": "2026-12-21T17:06:35Z",
+    "pushed_at": "2026-12-20T21:07:10Z"
+  },
+  {
+    "id": 1503215878,
+    "name": "resume-match-analyzer",
+    "full_name": "Abhi-7ck/resume-match-analyzer",
+    "owner": {
+      "login": "Abhi-7ck",
+      "avatar_url": "https://avatars.githubusercontent.com/u/211061847?v=4"
+    },
+    "description": "An NLP-powered resume analyzer that matches resumes with job descriptions, calculates compatibility scores, identifies skill gaps, and provides recommendations",
+    "topics": [
+      "ats-optimization",
+      "ats-optimization-logic",
+      "career-tools",
+      "job-description",
+      "job-matching",
+      "job-matching-ai",
+      "machine-learning",
+      "natural-language-processing",
+      "nlp",
+      "python",
+      "resume-analyzer",
+      "resume-generator",
+      "resume-matching",
+      "resume-matching-logic",
+      "resume-screening",
+      "streamlit"
+    ],
+    "html_url": "https://github.com/Abhi-7ck/resume-match-analyzer",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T12:17:08Z",
+    "updated_at": "2026-12-19T20:41:17Z",
+    "pushed_at": "2026-12-19T12:45:51Z"
+  },
+  {
+    "id": 1500245873,
+    "name": "cs-phd-professor-search",
+    "full_name": "mahbubhimel/cs-phd-professor-search",
+    "owner": {
+      "login": "mahbubhimel",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39940732?v=4"
+    },
+    "description": "Find a PhD supervisor in NLP, LLMs, computer vision and AI, or build a search for your own field",
+    "topics": [
+      "graduate-school",
+      "llm",
+      "nlp",
+      "phd",
+      "phd-research",
+      "professors",
+      "vlm"
+    ],
+    "html_url": "https://github.com/mahbubhimel/cs-phd-professor-search",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 3,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T06:20:28Z",
+    "updated_at": "2026-12-19T05:48:23Z",
+    "pushed_at": "2026-12-17T08:18:17Z"
+  },
+  {
+    "id": 1506342640,
+    "name": "arabic-search",
+    "full_name": "Sherifelshryf/arabic-search",
+    "owner": {
+      "login": "Sherifelshryf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/192824563?v=4"
+    },
+    "description": "Arabic-aware search for PostgreSQL, with matching JS and Python helpers",
+    "topics": [
+      "arabic",
+      "full-text-search",
+      "good-first-issue",
+      "nlp",
+      "postgresql",
+      "python",
+      "typescript"
+    ],
+    "html_url": "https://github.com/Sherifelshryf/arabic-search",
+    "stargazers_count": 2,
+    "language": "Python",
+    "forks_count": 6,
+    "open_issues_count": 10,
+    "created_at": "2026-12-21T23:52:00Z",
+    "updated_at": "2026-12-22T22:36:50Z",
+    "pushed_at": "2026-12-22T22:33:20Z"
+  },
+  {
+    "id": 1501065802,
+    "name": "scratee",
+    "full_name": "scrapydev20/scratee",
+    "owner": {
+      "login": "scrapydev20",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26782153?v=4"
+    },
+    "description": null,
+    "topics": [
+      "log-analysis",
+      "mcp",
+      "nlp",
+      "rust",
+      "wasm"
+    ],
+    "html_url": "https://github.com/scrapydev20/scratee",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T18:26:54Z",
+    "updated_at": "2026-12-18T16:38:14Z",
+    "pushed_at": "2026-12-21T21:27:18Z"
+  },
+  {
+    "id": 1501143365,
+    "name": "Personal-Finance-Management-System",
+    "full_name": "AkshithaSanagarapu/Personal-Finance-Management-System",
+    "owner": {
+      "login": "AkshithaSanagarapu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/128221446?v=4"
+    },
+    "description": "A full-stack finance management system using React, Django, NLP, Random Forest and ARIMA for automated expense categorization, budgeting and forecasting.",
+    "topics": [
+      "arima",
+      "django",
+      "expense-tracker",
+      "full-stack",
+      "machine-learning",
+      "nlp",
+      "nltk",
+      "personal-finance",
+      "python",
+      "random-forest",
+      "react",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/AkshithaSanagarapu/Personal-Finance-Management-System",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T19:41:55Z",
+    "updated_at": "2026-12-17T22:04:31Z",
+    "pushed_at": "2026-12-17T20:22:00Z"
+  },
+  {
+    "id": 1503770312,
+    "name": "Threadscope",
+    "full_name": "ElliotOne/Threadscope",
+    "owner": {
+      "login": "ElliotOne",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52137131?v=4"
+    },
+    "description": "Find what you keep telling ChatGPT, then fix it once. Threadscope analyses your ChatGPT export on your own computer: repeated corrections, recurring themes and questions you ask again and again.",
+    "topics": [
+      "chatgpt",
+      "chatgpt-export",
+      "clustering",
+      "conversation-analysis",
+      "custom-instructions",
+      "data-visualization",
+      "embeddings",
+      "fast-api",
+      "fastapi",
+      "hdbscan",
+      "local-ai",
+      "local-first",
+      "nlp",
+      "privacy",
+      "prompt-engineering",
+      "python",
+      "scikit-learn",
+      "semantic-search",
+      "text-mining",
+      "topic-modeling"
+    ],
+    "html_url": "https://github.com/ElliotOne/Threadscope",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T22:53:16Z",
+    "updated_at": "2026-12-20T00:10:57Z",
+    "pushed_at": "2026-12-19T23:05:25Z"
+  },
+  {
+    "id": 1507922639,
+    "name": "Investigation-Multimodal-CNN",
+    "full_name": "Mts283/Investigation-Multimodal-CNN",
+    "owner": {
+      "login": "Mts283",
+      "avatar_url": "https://avatars.githubusercontent.com/u/101999388?v=4"
+    },
+    "description": "Clasificador multimodal de comidas (ConvNeXt-Tiny + mDeBERTa-v3 LoRA + Gated Multimodal Unit) con 150 clases, deteccion multi-plato, busqueda web ciega y Gradio + Ollama Gemma 4",
+    "topics": [
+      "computer-vision",
+      "convnext",
+      "deberta",
+      "deep-learning",
+      "gradio",
+      "lora",
+      "multimodal",
+      "nlp",
+      "ollama",
+      "pytorch"
+    ],
+    "html_url": "https://github.com/Mts283/Investigation-Multimodal-CNN",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T00:41:27Z",
+    "updated_at": "2026-12-23T01:10:18Z",
+    "pushed_at": "2026-12-23T01:12:17Z"
+  },
+  {
+    "id": 1501190277,
+    "name": "persian-wikipedia-rag",
+    "full_name": "Alireza-Kazemifard/persian-wikipedia-rag",
+    "owner": {
+      "login": "Alireza-Kazemifard",
+      "avatar_url": "https://avatars.githubusercontent.com/u/110717590?v=4"
+    },
+    "description": "Persian-language RAG research pipeline with multilingual E5 fine-tuning, FAISS retrieval, RAGAS evaluation, and statistical analysis.",
+    "topics": [
+      "dense-retrieval",
+      "faiss",
+      "fine-tuning",
+      "information-retrieval",
+      "nlp",
+      "persian-nlp",
+      "pytorch",
+      "rag",
+      "ragas"
+    ],
+    "html_url": "https://github.com/Alireza-Kazemifard/persian-wikipedia-rag",
+    "stargazers_count": 1,
+    "language": "Jupyter Notebook",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T20:30:57Z",
+    "updated_at": "2026-12-17T20:55:37Z",
+    "pushed_at": "2026-12-17T21:41:33Z"
+  },
+  {
+    "id": 1504887094,
+    "name": "foundational-rag-chunking-lab",
+    "full_name": "Dwivedisandeep1/foundational-rag-chunking-lab",
+    "owner": {
+      "login": "Dwivedisandeep1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/161124168?v=4"
+    },
+    "description": "Zero-dependency Foundational RAG & Chunking Lab in pure Python 3.10 (Fixed, Recursive & Semantic chunking, Cosine/Dot/L2 vector store, grounded citations, abstention).",
+    "topics": [
+      "chunking",
+      "llm",
+      "nlp",
+      "python",
+      "rag",
+      "vector-search"
+    ],
+    "html_url": "https://github.com/Dwivedisandeep1/foundational-rag-chunking-lab",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T22:24:57Z",
+    "updated_at": "2026-12-20T22:33:35Z",
+    "pushed_at": "2026-12-20T22:25:04Z"
+  },
+  {
+    "id": 1502528740,
+    "name": "AI-Research-Paper-Intelligence---Discovery-Platform",
+    "full_name": "SRJ-Upadhyay/AI-Research-Paper-Intelligence---Discovery-Platform",
+    "owner": {
+      "login": "SRJ-Upadhyay",
+      "avatar_url": "https://avatars.githubusercontent.com/u/228252025?v=4"
+    },
+    "description": "AI research assistant that searches arXiv, summarizes and compares papers with RAG, and writes cited literature reviews with an AI agent.",
+    "topics": [
+      "ai-agents",
+      "arxiv",
+      "faiss",
+      "gemini",
+      "generative-ai",
+      "langchain",
+      "langgraph",
+      "nlp",
+      "python",
+      "rag",
+      "research-papers",
+      "streamlit"
+    ],
+    "html_url": "https://github.com/SRJ-Upadhyay/AI-Research-Paper-Intelligence---Discovery-Platform",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T20:32:47Z",
+    "updated_at": "2026-12-18T20:47:26Z",
+    "pushed_at": "2026-12-18T20:42:03Z"
+  },
+  {
+    "id": 1500382709,
+    "name": "panthera-vision-grasp",
+    "full_name": "monicaffy108-alt/panthera-vision-grasp",
+    "owner": {
+      "login": "monicaffy108-alt",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285931751?v=4"
+    },
+    "description": "vision-guided 6-axis robotic arm grasping system with YOLOv8 detection, MuJoCo simulation, and natural language command control. ",
+    "topics": [
+      "computer-vision",
+      "grasping",
+      "mujoco",
+      "nlp",
+      "python",
+      "robotics",
+      "robotics-algorithms",
+      "robotics-control",
+      "robotics-simulation",
+      "yolov8"
+    ],
+    "html_url": "https://github.com/monicaffy108-alt/panthera-vision-grasp",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T08:36:06Z",
+    "updated_at": "2026-12-17T10:55:46Z",
+    "pushed_at": "2026-12-17T10:15:38Z"
+  },
+  {
+    "id": 1501493173,
+    "name": "bni-sentiment-indobert",
+    "full_name": "indrwjyn/bni-sentiment-indobert",
+    "owner": {
+      "login": "indrwjyn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/141660537?v=4"
+    },
+    "description": "Analisis sentimen ulasan aplikasi BNI / wondr by BNI di Play Store menggunakan IndoBERT dan Streamlit.",
+    "topics": [
+      "bni",
+      "huggingface",
+      "indobert",
+      "indonesian-nlp",
+      "nlp",
+      "pytorch",
+      "sentiment-analysis",
+      "streamlit"
+    ],
+    "html_url": "https://github.com/indrwjyn/bni-sentiment-indobert",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T03:19:42Z",
+    "updated_at": "2026-12-19T03:24:16Z",
+    "pushed_at": "2026-12-18T12:00:25Z"
+  }
+]
