@@ -1,0 +1,592 @@
+[
+  {
+    "id": 1502673632,
+    "name": "leaktrail",
+    "full_name": "dev-eyoungmin/leaktrail",
+    "owner": {
+      "login": "dev-eyoungmin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/25405849?v=4"
+    },
+    "description": "Memory leak detection for React Native development builds (Hermes, Metro)",
+    "topics": [
+      "devtools",
+      "hermes",
+      "memory-leak",
+      "metro",
+      "react-native"
+    ],
+    "html_url": "https://github.com/dev-eyoungmin/leaktrail",
+    "stargazers_count": 8,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T23:42:51Z",
+    "updated_at": "2026-12-21T03:46:09Z",
+    "pushed_at": "2026-12-23T14:33:14Z"
+  },
+  {
+    "id": 1501522784,
+    "name": "elftrace",
+    "full_name": "FlyPhantomFly/elftrace",
+    "owner": {
+      "login": "FlyPhantomFly",
+      "avatar_url": "https://avatars.githubusercontent.com/u/209358660?v=4"
+    },
+    "description": "elftrace is an android app and Rust engine for pulling apart ELF libraries and Hermes bytecode, with a built-in MCP server for AI clients.",
+    "topics": [
+      "android",
+      "arm64",
+      "binary-analysis",
+      "decompiler",
+      "disassembler",
+      "elf",
+      "ghidra",
+      "hermes",
+      "jetpack-compose",
+      "mcp",
+      "mcp-server",
+      "reverse-engineering",
+      "rust",
+      "static-analysis",
+      "unicorn-engine"
+    ],
+    "html_url": "https://github.com/FlyPhantomFly/elftrace",
+    "stargazers_count": 5,
+    "language": "Rust",
+    "forks_count": 3,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T03:59:13Z",
+    "updated_at": "2026-12-20T15:41:58Z",
+    "pushed_at": "2026-12-24T01:40:09Z"
+  },
+  {
+    "id": 1503684876,
+    "name": "opencode-hermes-panel",
+    "full_name": "morgancheus/opencode-hermes-panel",
+    "owner": {
+      "login": "morgancheus",
+      "avatar_url": "https://avatars.githubusercontent.com/u/121305880?v=4"
+    },
+    "description": "Hermes Agent web UI inside an OpenCode Desktop right-dock panel — Psychoscript GUI plugin for OpenCode 2.6.4+",
+    "topics": [
+      "gui-plugin",
+      "hermes",
+      "hermes-agent",
+      "opencode",
+      "opencode-desktop",
+      "opencode-plugin",
+      "psychoscript"
+    ],
+    "html_url": "https://github.com/morgancheus/opencode-hermes-panel",
+    "stargazers_count": 4,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T20:50:00Z",
+    "updated_at": "2026-12-22T13:57:45Z",
+    "pushed_at": "2026-12-19T22:29:15Z"
+  },
+  {
+    "id": 1502831228,
+    "name": "animation-toolkit",
+    "full_name": "DECRUX9812/animation-toolkit",
+    "owner": {
+      "login": "DECRUX9812",
+      "avatar_url": "https://avatars.githubusercontent.com/u/60716910?v=4"
+    },
+    "description": "Agent skill: 14-repo decision router + verified API snippets for web, UI, SVG, canvas, 3D and video animation",
+    "topics": [
+      "agent-skill",
+      "animation",
+      "canvas",
+      "gif",
+      "hermes",
+      "motion",
+      "skill",
+      "svg",
+      "video"
+    ],
+    "html_url": "https://github.com/DECRUX9812/animation-toolkit",
+    "stargazers_count": 4,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T04:00:08Z",
+    "updated_at": "2026-12-22T10:18:41Z",
+    "pushed_at": "2026-12-19T04:19:36Z"
+  },
+  {
+    "id": 1502881986,
+    "name": "sksync",
+    "full_name": "amirsalaar/sksync",
+    "owner": {
+      "login": "amirsalaar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35236098?v=4"
+    },
+    "description": "Symlink-first CLI for syncing remote Agent Skills (agentskills.io) and Agent Plugins (agent-plugins.org) across Claude Code, Codex, Pi, Hermes, Cursor, OpenCode, and Antigravity.",
+    "topics": [
+      "agent-plugins",
+      "agent-skills",
+      "antigravity",
+      "bun",
+      "claude-code",
+      "cli",
+      "codex",
+      "cursor",
+      "hermes",
+      "opencode",
+      "pi"
+    ],
+    "html_url": "https://github.com/amirsalaar/sksync",
+    "stargazers_count": 2,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T05:18:34Z",
+    "updated_at": "2026-12-21T20:09:02Z",
+    "pushed_at": "2026-12-24T00:18:03Z"
+  },
+  {
+    "id": 1501849436,
+    "name": "lobotomy-stack",
+    "full_name": "Lobotomy-Labs/lobotomy-stack",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "One clone, every part — separate repos, visible folders. Lobotomy stack umbrella: submodules, stack.json manifest, per-part stack-part.json, stack-sync, HOW-IT-WORKS.",
+    "topics": [
+      "ai-agent",
+      "automation",
+      "cli",
+      "git-submodules",
+      "hermes",
+      "installer",
+      "rust",
+      "stack"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/lobotomy-stack",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T09:57:42Z",
+    "updated_at": "2026-12-20T22:38:34Z",
+    "pushed_at": "2026-12-21T01:49:34Z"
+  },
+  {
+    "id": 1502333618,
+    "name": "agent-rs",
+    "full_name": "Lobotomy-Labs/agent-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Unofficial Rust desktop + Android client for the Lobotomy gateway (egui/eframe): chats, agents, skills, terminal, stack tools. Not affiliated with Nous Research.",
+    "topics": [
+      "ai-agent",
+      "android",
+      "client",
+      "desktop-app",
+      "egui",
+      "hermes",
+      "hermes-gateway",
+      "llm",
+      "mobile",
+      "rust"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/agent-rs",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 2,
+    "created_at": "2026-12-18T17:12:01Z",
+    "updated_at": "2026-12-21T00:45:47Z",
+    "pushed_at": "2026-12-21T00:47:14Z"
+  },
+  {
+    "id": 1501676897,
+    "name": "littlebit-rs",
+    "full_name": "Lobotomy-Labs/littlebit-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Local skill runtime and tiny-model toolkit: abstain-first packs built from your own skills, distillation, serving, multi-seat (Lobotomy Labs)",
+    "topics": [
+      "ai-agent",
+      "cli",
+      "distillation",
+      "hermes",
+      "llama-cpp",
+      "llm",
+      "local-llm",
+      "multi-seat",
+      "rust",
+      "skills"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/littlebit-rs",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 2,
+    "created_at": "2026-12-18T07:07:13Z",
+    "updated_at": "2026-12-21T01:33:56Z",
+    "pushed_at": "2026-12-22T23:55:23Z"
+  },
+  {
+    "id": 1505831147,
+    "name": "hermes-ghidra",
+    "full_name": "ejmlf0/hermes-ghidra",
+    "owner": {
+      "login": "ejmlf0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76716794?v=4"
+    },
+    "description": "Ghidra SLEIGH processor, decompiler support and converter for React Native Hermes bytecode (HBC v51-v99)",
+    "topics": [
+      "decompiler",
+      "ghidra",
+      "hermes",
+      "react-native",
+      "reverse-engineering"
+    ],
+    "html_url": "https://github.com/ejmlf0/hermes-ghidra",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-21T15:26:26Z",
+    "updated_at": "2026-12-23T13:31:29Z",
+    "pushed_at": "2026-12-24T00:20:06Z"
+  },
+  {
+    "id": 1506405452,
+    "name": "orca-daily-calendar",
+    "full_name": "yorinki/orca-daily-calendar",
+    "owner": {
+      "login": "yorinki",
+      "avatar_url": "https://avatars.githubusercontent.com/u/130062911?v=4"
+    },
+    "description": "每日活动日历 / Daily Calendar：Orca 插件，按天回看 Orca 与 Hermes 的 AI 会话、Token、费用、活跃时段与半年热力图，界面随 Orca 语言自动切换中文 / English。Daily activity calendar plugin for Orca with automatic Chinese/English UI, tokens, cost and activity heatmaps.",
+    "topics": [
+      "activity-tracker",
+      "calendar",
+      "claude-code",
+      "codex",
+      "dashboard",
+      "hermes",
+      "orca",
+      "orca-plugin",
+      "token-usage"
+    ],
+    "html_url": "https://github.com/yorinki/orca-daily-calendar",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T01:13:54Z",
+    "updated_at": "2026-12-24T01:29:31Z",
+    "pushed_at": "2026-12-24T00:29:28Z"
+  },
+  {
+    "id": 1501755450,
+    "name": "lobby-hub-rs",
+    "full_name": "Lobotomy-Labs/lobby-hub-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Mobile-first group chat hub + Lobotomy desktop/phone plugins for lobby group asks",
+    "topics": [
+      "ai-agent",
+      "android",
+      "hermes",
+      "http-server",
+      "hub",
+      "llm",
+      "mobile",
+      "multi-agent",
+      "plugin",
+      "rust"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/lobby-hub-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 3,
+    "created_at": "2026-12-18T08:28:24Z",
+    "updated_at": "2026-12-21T00:49:44Z",
+    "pushed_at": "2026-12-21T17:56:18Z"
+  },
+  {
+    "id": 1502398692,
+    "name": "license-guard-rs",
+    "full_name": "Lobotomy-Labs/license-guard-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Licence policy CLI: classify dependency licences and enforce permissive-only for anything sold or published",
+    "topics": [
+      "audit",
+      "cli",
+      "compliance",
+      "dependency-analysis",
+      "hermes",
+      "license",
+      "rust",
+      "spdx"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/license-guard-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T18:13:27Z",
+    "updated_at": "2026-12-21T00:49:44Z",
+    "pushed_at": "2026-12-22T23:46:30Z"
+  },
+  {
+    "id": 1502736247,
+    "name": "community-build-rs",
+    "full_name": "Lobotomy-Labs/community-build-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Community release loop for the Lobotomy stack",
+    "topics": [
+      "ai-agent",
+      "cli",
+      "community",
+      "hermes",
+      "release",
+      "rust",
+      "updater"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/community-build-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 2,
+    "created_at": "2026-12-19T01:23:30Z",
+    "updated_at": "2026-12-21T01:51:39Z",
+    "pushed_at": "2026-12-22T23:55:10Z"
+  },
+  {
+    "id": 1502398434,
+    "name": "config-ref-rs",
+    "full_name": "Lobotomy-Labs/config-ref-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Rust CLI: inspect agent CLI (Claude Code) config and import/export commands, agents, skills and memory between Claude Code and Lobotomy",
+    "topics": [
+      "agents",
+      "cli",
+      "hermes",
+      "import-export",
+      "memory",
+      "migration",
+      "rust",
+      "skills"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/config-ref-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T18:13:12Z",
+    "updated_at": "2026-12-21T00:49:40Z",
+    "pushed_at": "2026-12-22T23:46:26Z"
+  },
+  {
+    "id": 1501826971,
+    "name": "powerkit-android",
+    "full_name": "Lobotomy-Labs/powerkit-android",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Powerkit Android plugin for Lobotomy Labs",
+    "topics": [
+      "ai-agent",
+      "android",
+      "cli",
+      "egui",
+      "hermes",
+      "http-server",
+      "hub",
+      "mobile",
+      "powerkit",
+      "rust"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/powerkit-android",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T09:36:19Z",
+    "updated_at": "2026-12-21T01:40:17Z",
+    "pushed_at": "2026-12-20T23:23:31Z"
+  },
+  {
+    "id": 1501609402,
+    "name": "lobby-multiplayer-rs",
+    "full_name": "Lobotomy-Labs/lobby-multiplayer-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Rust multi-agent board + group router for Lobotomy profiles: claims, parallel workers, auto effort by active users, peer asks",
+    "topics": [
+      "ai-agent",
+      "autonomous-agents",
+      "cli",
+      "hermes",
+      "llm",
+      "local-llm",
+      "multi-agent",
+      "orchestration",
+      "rust",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/lobby-multiplayer-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 3,
+    "created_at": "2026-12-18T05:51:25Z",
+    "updated_at": "2026-12-21T00:45:53Z",
+    "pushed_at": "2026-12-21T08:01:14Z"
+  },
+  {
+    "id": 1502437654,
+    "name": "agent-cli-rs",
+    "full_name": "Lobotomy-Labs/agent-cli-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Lobotomy Labs CLI for agents",
+    "topics": [
+      "acp",
+      "agent-tools",
+      "ai-agent",
+      "cli",
+      "coding-agent",
+      "hermes",
+      "llm",
+      "rust",
+      "skills"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/agent-cli-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 2,
+    "created_at": "2026-12-18T18:52:43Z",
+    "updated_at": "2026-12-20T23:14:24Z",
+    "pushed_at": "2026-12-21T00:47:04Z"
+  },
+  {
+    "id": 1501075441,
+    "name": "local-coworker",
+    "full_name": "AlveeeRahman/local-coworker",
+    "owner": {
+      "login": "AlveeeRahman",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108018107?v=4"
+    },
+    "description": "Easy-to-install, plug-and-play local Hermes Agent. One script sets up a private AI coworker on your own machine: local models (Tandem or llama.cpp), project memory, browser and desktop control, and voice. Linux today, macOS and Windows testers wanted.",
+    "topics": [
+      "ai-agent",
+      "ai-coworker",
+      "browser-automation",
+      "computer-use",
+      "desktop-automation",
+      "easy-install",
+      "gguf",
+      "hermes",
+      "hermes-agent",
+      "installer",
+      "llama-cpp",
+      "local-agent",
+      "local-ai",
+      "local-llm",
+      "mcp",
+      "obsidian",
+      "plug-and-play",
+      "privacy",
+      "self-hosted",
+      "voice-assistant"
+    ],
+    "html_url": "https://github.com/AlveeeRahman/local-coworker",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T18:35:59Z",
+    "updated_at": "2026-12-23T18:50:40Z",
+    "pushed_at": "2026-12-18T07:51:22Z"
+  },
+  {
+    "id": 1502365896,
+    "name": "platform-dev-rs",
+    "full_name": "Lobotomy-Labs/platform-dev-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Platform development tools for Lobotomy Labs across Android, Apple, Windows, Linux",
+    "topics": [
+      "android",
+      "cli",
+      "cross-compile",
+      "emulation",
+      "hermes",
+      "ios",
+      "linux",
+      "macos",
+      "release-engineering",
+      "rust",
+      "windows"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/platform-dev-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 2,
+    "created_at": "2026-12-18T17:42:32Z",
+    "updated_at": "2026-12-20T23:22:54Z",
+    "pushed_at": "2026-12-23T08:03:21Z"
+  },
+  {
+    "id": 1502661483,
+    "name": "errfix-rs",
+    "full_name": "Lobotomy-Labs/errfix-rs",
+    "owner": {
+      "login": "Lobotomy-Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281591963?v=4"
+    },
+    "description": "Report errors for Lobotomy Labs: collect errors from logs, journal, plugins, config and doctor; dedupe by signature; fast-path fixes plus an agent work order that diagnoses and repairs the rest",
+    "topics": [
+      "cli",
+      "diagnostics",
+      "doctor",
+      "error-reporting",
+      "hermes",
+      "journald",
+      "logs",
+      "rust"
+    ],
+    "html_url": "https://github.com/Lobotomy-Labs/errfix-rs",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 1,
+    "open_issues_count": 3,
+    "created_at": "2026-12-18T23:23:44Z",
+    "updated_at": "2026-12-20T23:18:59Z",
+    "pushed_at": "2026-12-23T08:04:47Z"
+  }
+]

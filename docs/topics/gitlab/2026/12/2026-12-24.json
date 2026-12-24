@@ -1,0 +1,620 @@
+[
+  {
+    "id": 1503145347,
+    "name": "stardesk",
+    "full_name": "xzghua/stardesk",
+    "owner": {
+      "login": "xzghua",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13896147?v=4"
+    },
+    "description": "StarDesk · Star 管家：自定义管理、多主题样式的 star/fork 管理。支持 GitHub / Gitee / GitLab / Gitea，数据存在你自己的仓库",
+    "topics": [
+      "bookmarks",
+      "browser-extension",
+      "chrome-extension",
+      "gitea",
+      "gitee",
+      "github-stars",
+      "gitlab",
+      "mcp",
+      "star-manager"
+    ],
+    "html_url": "https://github.com/xzghua/stardesk",
+    "stargazers_count": 15,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T10:53:41Z",
+    "updated_at": "2026-12-23T08:26:01Z",
+    "pushed_at": "2026-12-19T11:33:33Z"
+  },
+  {
+    "id": 1505753973,
+    "name": "gitlab-code-search",
+    "full_name": "DACdigital/gitlab-code-search",
+    "owner": {
+      "login": "DACdigital",
+      "avatar_url": "https://avatars.githubusercontent.com/u/138215549?v=4"
+    },
+    "description": "Open-source, permission-aware code search for GitLab CE/EE with an MCP server for AI assistants",
+    "topics": [
+      "code-search",
+      "gitlab",
+      "helm",
+      "mcp",
+      "self-hosted",
+      "zoekt"
+    ],
+    "html_url": "https://github.com/DACdigital/gitlab-code-search",
+    "stargazers_count": 4,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-21T14:25:03Z",
+    "updated_at": "2026-12-24T00:04:17Z",
+    "pushed_at": "2026-12-22T12:21:07Z"
+  },
+  {
+    "id": 1500744216,
+    "name": "claude-git-sync",
+    "full_name": "sefagurel/claude-git-sync",
+    "owner": {
+      "login": "sefagurel",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5000057?v=4"
+    },
+    "description": "Sync Claude Code sessions and conversation history across your Macs and Claude accounts through a private Git repo (GitHub, GitLab or any Git server). Native macOS menu bar app for Claude Desktop: backup, multi-account, archive and fork-safe sync.",
+    "topics": [
+      "account-switcher",
+      "anthropic",
+      "backup",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-sessions",
+      "claude-desktop",
+      "conversation-history",
+      "git",
+      "git-sync",
+      "github",
+      "gitlab",
+      "macos",
+      "macos-app",
+      "menu-bar-app",
+      "multi-account",
+      "session-sync",
+      "swiftui",
+      "sync"
+    ],
+    "html_url": "https://github.com/sefagurel/claude-git-sync",
+    "stargazers_count": 4,
+    "language": "Swift",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T13:58:03Z",
+    "updated_at": "2026-12-20T05:04:30Z",
+    "pushed_at": "2026-12-18T20:10:25Z"
+  },
+  {
+    "id": 1505798758,
+    "name": "simple-english",
+    "full_name": "ahmedgaafer/simple-english",
+    "owner": {
+      "login": "ahmedgaafer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23239056?v=4"
+    },
+    "description": "Claude Code plugin and skill that makes every text an AI writes for other people use plain, simple English: commits, PR and MR descriptions, tickets, code comments, chat messages, emails and docs. A Node hook blocks filler words and long sentences before the text is sent or saved.",
+    "topics": [
+      "agent-skills",
+      "ai-slop",
+      "ai-writing",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "commit-messages",
+      "conventional-commits",
+      "developer-tools",
+      "git-hooks",
+      "gitlab",
+      "jira",
+      "plain-english",
+      "plain-language",
+      "pull-requests",
+      "readability",
+      "simple-english",
+      "technical-writing"
+    ],
+    "html_url": "https://github.com/ahmedgaafer/simple-english",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-21T15:00:18Z",
+    "updated_at": "2026-12-23T11:39:31Z",
+    "pushed_at": "2026-12-23T11:42:48Z"
+  },
+  {
+    "id": 1508520241,
+    "name": "egui-clicket",
+    "full_name": "muthmann/egui-clicket",
+    "owner": {
+      "login": "muthmann",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28827667?v=4"
+    },
+    "description": "Click any element of a running egui app and get a ticket with a screenshot and its source line",
+    "topics": [
+      "ai-agents",
+      "devtools",
+      "egui",
+      "feedback",
+      "gitlab",
+      "gui",
+      "rust"
+    ],
+    "html_url": "https://github.com/muthmann/egui-clicket",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T10:53:39Z",
+    "updated_at": "2026-12-23T14:25:21Z",
+    "pushed_at": "2026-12-23T12:40:34Z"
+  },
+  {
+    "id": 1500793695,
+    "name": "shyftport-migration-readiness",
+    "full_name": "n8group-oss/shyftport-migration-readiness",
+    "owner": {
+      "login": "n8group-oss",
+      "avatar_url": "https://avatars.githubusercontent.com/u/256631336?v=4"
+    },
+    "description": "Free GitHub migration assessment for Azure DevOps Services, GitLab.com and Bitbucket Cloud. Use the Python CLI or GitHub Action to inventory repositories, flag large repos and identify missing size data. GitLab CSV mode works offline.",
+    "topics": [
+      "azure-devops",
+      "azure-devops-to-github",
+      "bitbucket",
+      "bitbucket-to-github",
+      "git-lfs",
+      "github-actions",
+      "github-migration",
+      "gitlab",
+      "gitlab-to-github",
+      "migration",
+      "python-cli",
+      "shyftport"
+    ],
+    "html_url": "https://github.com/n8group-oss/shyftport-migration-readiness",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T14:37:20Z",
+    "updated_at": "2026-12-17T16:37:29Z",
+    "pushed_at": "2026-12-17T16:38:18Z"
+  },
+  {
+    "id": 1505082964,
+    "name": "gh-prloop",
+    "full_name": "junwen-lu/gh-prloop",
+    "owner": {
+      "login": "junwen-lu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15062343?v=4"
+    },
+    "description": "Give your AI assistant the reviews, code changes and check results it needs to follow your work on GitHub or GitLab. Read-only by default.",
+    "topics": [
+      "agent-skills",
+      "ci",
+      "claude-code",
+      "cli",
+      "code-review",
+      "codex",
+      "coding-agent",
+      "developer-tools",
+      "gh-extension",
+      "github-actions",
+      "github-cli",
+      "gitlab",
+      "gitlab-ci",
+      "golang",
+      "homebrew",
+      "merge-requests",
+      "pull-requests"
+    ],
+    "html_url": "https://github.com/junwen-lu/gh-prloop",
+    "stargazers_count": 1,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-21T03:18:04Z",
+    "updated_at": "2026-12-23T04:55:21Z",
+    "pushed_at": "2026-12-23T06:50:17Z"
+  },
+  {
+    "id": 1507330953,
+    "name": "forktail",
+    "full_name": "di-huynh-dev/forktail",
+    "owner": {
+      "login": "di-huynh-dev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103420884?v=4"
+    },
+    "description": "A local-first desktop Git client for managing multiple repositories, reviewing changes and following GitHub Actions and GitLab CI.",
+    "topics": [
+      "cicd",
+      "desktop-app",
+      "devops",
+      "git",
+      "git-client",
+      "git-desktop",
+      "git-gui",
+      "github-actions",
+      "gitlab",
+      "local-first",
+      "multi-repo",
+      "react",
+      "rust",
+      "tauri",
+      "typescript"
+    ],
+    "html_url": "https://github.com/di-huynh-dev/forktail",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 3,
+    "created_at": "2026-12-22T15:23:31Z",
+    "updated_at": "2026-12-23T16:22:57Z",
+    "pushed_at": "2026-12-23T17:29:02Z"
+  },
+  {
+    "id": 1500197120,
+    "name": "agent-pm-github-issues",
+    "full_name": "NHTanvir/agent-pm-github-issues",
+    "owner": {
+      "login": "NHTanvir",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36070006?v=4"
+    },
+    "description": "agent-pm-github-issues is a TypeScript CLI that turns agent-written PRDs and tasks into linked GitHub or GitLab issues",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "git-worktree",
+      "github-issues",
+      "gitlab",
+      "prd",
+      "project-management",
+      "spec-driven-development",
+      "sub-issues",
+      "typescript"
+    ],
+    "html_url": "https://github.com/NHTanvir/agent-pm-github-issues",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-17T05:26:14Z",
+    "updated_at": "2026-12-17T06:29:33Z",
+    "pushed_at": "2026-12-17T05:31:42Z"
+  },
+  {
+    "id": 1500700579,
+    "name": "gsmr",
+    "full_name": "ArtemChuban/gsmr",
+    "owner": {
+      "login": "ArtemChuban",
+      "avatar_url": "https://avatars.githubusercontent.com/u/159516609?v=4"
+    },
+    "description": "Manage stacks of GitLab merge requests",
+    "topics": [
+      "cli",
+      "git",
+      "gitlab",
+      "rust",
+      "stacked-mr"
+    ],
+    "html_url": "https://github.com/ArtemChuban/gsmr",
+    "stargazers_count": 0,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-17T13:22:31Z",
+    "updated_at": "2026-12-17T13:46:19Z",
+    "pushed_at": "2026-12-23T12:33:10Z"
+  },
+  {
+    "id": 1504168675,
+    "name": "fixhunt",
+    "full_name": "Claniel/fixhunt",
+    "owner": {
+      "login": "Claniel",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4"
+    },
+    "description": "Good first issue finder: open bugs worth fixing on GitHub, GitLab, Codeberg, Bugzilla, Jira and Launchpad, sorted by difficulty, with AI policy and paid bounties, scams hidden.",
+    "topics": [
+      "ai-policy",
+      "algora",
+      "beginner-friendly",
+      "bounty",
+      "bug-hunting",
+      "bugzilla",
+      "codeberg",
+      "contributing",
+      "first-contributions",
+      "first-timers-only",
+      "github-issues",
+      "gitlab",
+      "good-first-issue",
+      "good-first-issues",
+      "help-wanted",
+      "issue-finder",
+      "jira",
+      "launchpad",
+      "minecraft",
+      "open-source"
+    ],
+    "html_url": "https://github.com/Claniel/fixhunt",
+    "stargazers_count": 0,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T09:05:28Z",
+    "updated_at": "2026-12-21T20:40:18Z",
+    "pushed_at": "2026-12-23T12:28:41Z"
+  },
+  {
+    "id": 1508305072,
+    "name": "dsh-forge-gitlab-compat",
+    "full_name": "hapi666/dsh-forge-gitlab-compat",
+    "owner": {
+      "login": "hapi666",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24586533?v=4"
+    },
+    "description": "Self-managed GitLab (17.6+) compatible fork of @deepseek-ai/dsh-forge-gitlab for DeepSeek Harness.",
+    "topics": [
+      "deepseek-harness",
+      "dsh-plugin",
+      "gitlab"
+    ],
+    "html_url": "https://github.com/hapi666/dsh-forge-gitlab-compat",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T07:47:05Z",
+    "updated_at": "2026-12-23T07:47:15Z",
+    "pushed_at": "2026-12-23T07:54:01Z"
+  },
+  {
+    "id": 1508790330,
+    "name": "paseo-mergesignal",
+    "full_name": "imxv/paseo-mergesignal",
+    "owner": {
+      "login": "imxv",
+      "avatar_url": "https://avatars.githubusercontent.com/u/116082154?v=4"
+    },
+    "description": "See your GitLab merge requests and pipeline status on each branch in the Paseo sidebar.",
+    "topics": [
+      "gitlab",
+      "merge-requests",
+      "paseo",
+      "paseo-plugin",
+      "typescript"
+    ],
+    "html_url": "https://github.com/imxv/paseo-mergesignal",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T14:38:59Z",
+    "updated_at": "2026-12-23T14:39:10Z",
+    "pushed_at": "2026-12-23T14:39:07Z"
+  },
+  {
+    "id": 1508455194,
+    "name": "patchloom-mcp",
+    "full_name": "yashodipmore/patchloom-mcp",
+    "owner": {
+      "login": "yashodipmore",
+      "avatar_url": "https://avatars.githubusercontent.com/u/113869613?v=4"
+    },
+    "description": "A local TypeScript MCP server for GitHub and GitLab contributions. Find issues, follow project guidelines, review PRs and MRs, and diagnose CI failures.",
+    "topics": [
+      "code-review",
+      "developer-tools",
+      "github",
+      "gitlab",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "open-source",
+      "pull-requests",
+      "typescript"
+    ],
+    "html_url": "https://github.com/yashodipmore/patchloom-mcp",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T09:56:24Z",
+    "updated_at": "2026-12-23T10:25:35Z",
+    "pushed_at": "2026-12-23T17:34:56Z"
+  },
+  {
+    "id": 1504430221,
+    "name": "monolith-devsecops-sre",
+    "full_name": "Isaquehg/monolith-devsecops-sre",
+    "owner": {
+      "login": "Isaquehg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77072103?v=4"
+    },
+    "description": "DevSecOps & SRE reference architecture and DORA case study for a monolithic Odoo CRM on AWS EC2 — GitLab CI, Kaniko, Semgrep, Trivy, OWASP ZAP, Prometheus & Grafana",
+    "topics": [
+      "docker",
+      "docker-compose",
+      "ec2",
+      "gitlab",
+      "gitlab-ci",
+      "grafana",
+      "javascript",
+      "kaniko",
+      "linting",
+      "node-exporter",
+      "odoo",
+      "owasp-zap",
+      "prometheus",
+      "python",
+      "rollback",
+      "semgrep",
+      "shift-left",
+      "sre",
+      "trivy",
+      "xml"
+    ],
+    "html_url": "https://github.com/Isaquehg/monolith-devsecops-sre",
+    "stargazers_count": 0,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T14:00:33Z",
+    "updated_at": "2026-12-20T14:06:14Z",
+    "pushed_at": "2026-12-20T18:51:58Z"
+  },
+  {
+    "id": 1509032980,
+    "name": "Glancelane",
+    "full_name": "TallysCesarGB/Glancelane",
+    "owner": {
+      "login": "TallysCesarGB",
+      "avatar_url": "https://avatars.githubusercontent.com/u/98368130?v=4"
+    },
+    "description": "GitLab projects, issue boards and merge requests in a native widget for Mac, iPhone, iPad and Apple Watch",
+    "topics": [
+      "app-intents",
+      "gitlab",
+      "ios",
+      "kanban",
+      "macos",
+      "swift",
+      "swiftui",
+      "watchos",
+      "widgetkit"
+    ],
+    "html_url": "https://github.com/TallysCesarGB/Glancelane",
+    "stargazers_count": 0,
+    "language": "Swift",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-23T17:52:04Z",
+    "updated_at": "2026-12-23T17:58:04Z",
+    "pushed_at": "2026-12-23T21:41:01Z"
+  },
+  {
+    "id": 1502899559,
+    "name": "sunobe",
+    "full_name": "DataKnifeAI/sunobe",
+    "owner": {
+      "login": "DataKnifeAI",
+      "avatar_url": "https://avatars.githubusercontent.com/u/253820236?v=4"
+    },
+    "description": "Sunobe: the drawn-out bar — shared lint, test, review, publish, and deploy",
+    "topics": [
+      "ci",
+      "gitlab",
+      "gitops"
+    ],
+    "html_url": "https://github.com/DataKnifeAI/sunobe",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T05:43:46Z",
+    "updated_at": "2026-12-19T05:43:58Z",
+    "pushed_at": "2026-12-20T21:56:41Z"
+  },
+  {
+    "id": 1503954502,
+    "name": "git-pilot",
+    "full_name": "kangarooo/git-pilot",
+    "owner": {
+      "login": "kangarooo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/73187?v=4"
+    },
+    "description": "Deploy WordPress plugins & themes from GitHub, GitLab, Bitbucket, Gitea. Auto-pull on push, pick any commit, pin, rollback, staging branches. Private repos free.",
+    "topics": [
+      "bitbucket",
+      "deployment",
+      "git",
+      "gitea",
+      "github",
+      "gitlab",
+      "staging",
+      "wordpress",
+      "wordpress-plugin"
+    ],
+    "html_url": "https://github.com/kangarooo/git-pilot",
+    "stargazers_count": 0,
+    "language": "PHP",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T03:55:05Z",
+    "updated_at": "2026-12-20T03:55:13Z",
+    "pushed_at": "2026-12-20T04:40:54Z"
+  },
+  {
+    "id": 1504617735,
+    "name": "curso-gitlab-ci-cd",
+    "full_name": "certidevs/curso-gitlab-ci-cd",
+    "owner": {
+      "login": "certidevs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122690861?v=4"
+    },
+    "description": "Código, laboratorio y prácticas del curso de GitLab CI/CD: GitLab en tu equipo con Docker, runner, registro y despliegue en dos servidores",
+    "topics": [
+      "ci-cd",
+      "devops",
+      "docker",
+      "espanol",
+      "gitlab",
+      "gitlab-ci",
+      "gitlab-runner",
+      "pipelines"
+    ],
+    "html_url": "https://github.com/certidevs/curso-gitlab-ci-cd",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T17:02:37Z",
+    "updated_at": "2026-12-20T17:02:44Z",
+    "pushed_at": "2026-12-22T08:23:50Z"
+  },
+  {
+    "id": 1507170824,
+    "name": "review-focus-for-gitlab",
+    "full_name": "KevinvdBurg/review-focus-for-gitlab",
+    "owner": {
+      "login": "KevinvdBurg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4567644?v=4"
+    },
+    "description": "Chrome extension that shows which GitLab merge requests need you and what blocks the rest. Works with self-managed GitLab.",
+    "topics": [
+      "chrome-extension",
+      "code-review",
+      "gitlab",
+      "merge-requests",
+      "svelte",
+      "wxt"
+    ],
+    "html_url": "https://github.com/KevinvdBurg/review-focus-for-gitlab",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T13:25:37Z",
+    "updated_at": "2026-12-22T13:35:59Z",
+    "pushed_at": "2026-12-22T13:49:17Z"
+  }
+]
