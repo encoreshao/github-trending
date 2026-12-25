@@ -1,0 +1,609 @@
+[
+  {
+    "id": 1503488429,
+    "name": "Block-Explorer",
+    "full_name": "Bitcoin-Efficient/Block-Explorer",
+    "owner": {
+      "login": "Bitcoin-Efficient",
+      "avatar_url": "https://avatars.githubusercontent.com/u/99570566?v=4"
+    },
+    "description": "Block explorer for Bitcoin Efficient's PoC Network",
+    "topics": [
+      "bitcoin",
+      "bitcoin-efficient",
+      "block-explorer",
+      "blockchain",
+      "btc",
+      "btce",
+      "crypto",
+      "cryptocurrency",
+      "rpc"
+    ],
+    "html_url": "https://github.com/Bitcoin-Efficient/Block-Explorer",
+    "stargazers_count": 91,
+    "language": "TypeScript",
+    "forks_count": 55,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T17:00:25Z",
+    "updated_at": "2026-12-22T02:20:54Z",
+    "pushed_at": "2026-12-24T19:33:38Z"
+  },
+  {
+    "id": 1503487123,
+    "name": "Paper-Wallet-Generator",
+    "full_name": "Bitcoin-Efficient/Paper-Wallet-Generator",
+    "owner": {
+      "login": "Bitcoin-Efficient",
+      "avatar_url": "https://avatars.githubusercontent.com/u/99570566?v=4"
+    },
+    "description": "Generate a wallet locally in this browser",
+    "topics": [
+      "bitcoin",
+      "bitcoin-efficient",
+      "blockchain",
+      "btc",
+      "btce",
+      "cryptocurrency",
+      "decentralization"
+    ],
+    "html_url": "https://github.com/Bitcoin-Efficient/Paper-Wallet-Generator",
+    "stargazers_count": 75,
+    "language": "JavaScript",
+    "forks_count": 52,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T16:59:02Z",
+    "updated_at": "2026-12-23T20:00:26Z",
+    "pushed_at": "2026-12-19T17:24:14Z"
+  },
+  {
+    "id": 1505860823,
+    "name": "PERM",
+    "full_name": "PERM-file/PERM",
+    "owner": {
+      "login": "PERM-file",
+      "avatar_url": "https://avatars.githubusercontent.com/u/371927460?v=4"
+    },
+    "description": "Upload once, keep it forever. Permanent file storage on public blockchains: free timestamp proofs, plus priced storage on Bitcoin, Arweave, Litecoin and more.",
+    "topics": [
+      "arweave",
+      "bitcoin",
+      "blockchain",
+      "file-upload",
+      "litecoin",
+      "opentimestamps",
+      "ordinals",
+      "permanent-storage",
+      "typescript"
+    ],
+    "html_url": "https://github.com/PERM-file/PERM",
+    "stargazers_count": 21,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-21T15:50:21Z",
+    "updated_at": "2026-12-24T13:28:43Z",
+    "pushed_at": "2026-12-22T20:29:37Z"
+  },
+  {
+    "id": 1502710202,
+    "name": "rattlesnake",
+    "full_name": "BastianMIllan/rattlesnake",
+    "owner": {
+      "login": "BastianMIllan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264334142?v=4"
+    },
+    "description": "A Solana sBPF interpreter, written in Rattle and proved equal to a formal sBPF specification. 0 differences against Agave 4.3.2; faster than Agave's own interpreter.",
+    "topics": [
+      "agave",
+      "blockchain",
+      "formal-methods",
+      "formal-verification",
+      "interpreter",
+      "rattle",
+      "sbpf",
+      "solana",
+      "svm",
+      "virtual-machine"
+    ],
+    "html_url": "https://github.com/BastianMIllan/rattlesnake",
+    "stargazers_count": 16,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 4,
+    "created_at": "2026-12-19T00:41:03Z",
+    "updated_at": "2026-12-23T17:33:39Z",
+    "pushed_at": "2026-12-24T14:00:43Z"
+  },
+  {
+    "id": 1503372558,
+    "name": "eth-rattle",
+    "full_name": "alt-research/eth-rattle",
+    "owner": {
+      "login": "alt-research",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97096780?v=4"
+    },
+    "description": "Ethereum execution client, proved to have no undefined behavior, down to its executable. Written in Rattle.",
+    "topics": [
+      "blockchain",
+      "ethereum",
+      "evm",
+      "execution-client",
+      "formal-verification",
+      "memory-safety",
+      "rattle",
+      "rust",
+      "stateless"
+    ],
+    "html_url": "https://github.com/alt-research/eth-rattle",
+    "stargazers_count": 14,
+    "language": "Rust",
+    "forks_count": 3,
+    "open_issues_count": 3,
+    "created_at": "2026-12-19T15:02:16Z",
+    "updated_at": "2026-12-24T10:29:14Z",
+    "pushed_at": "2026-12-24T20:20:56Z"
+  },
+  {
+    "id": 1506802036,
+    "name": "break-the-chain",
+    "full_name": "Tyler-LFG/break-the-chain",
+    "owner": {
+      "login": "Tyler-LFG",
+      "avatar_url": "https://avatars.githubusercontent.com/u/372169204?v=4"
+    },
+    "description": "A blockchain you can pull apart. Grab a block, drag until the link snaps, and watch the money.",
+    "topics": [
+      "animation",
+      "blockchain",
+      "canvas",
+      "physics",
+      "react",
+      "typescript"
+    ],
+    "html_url": "https://github.com/Tyler-LFG/break-the-chain",
+    "stargazers_count": 2,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T08:18:52Z",
+    "updated_at": "2026-12-22T08:31:50Z",
+    "pushed_at": "2026-12-24T04:40:23Z"
+  },
+  {
+    "id": 1507597188,
+    "name": "rs_merkle-rattle",
+    "full_name": "jiayaoqijia/rs_merkle-rattle",
+    "owner": {
+      "login": "jiayaoqijia",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1453879?v=4"
+    },
+    "description": "Merkle trees, proofs and multiproofs in Rattle, proved against a definition of the crate’s trees. The interface of the Rust crate rs_merkle",
+    "topics": [
+      "antt",
+      "blockchain",
+      "formal-verification",
+      "merkle-proof",
+      "merkle-tree",
+      "rattle"
+    ],
+    "html_url": "https://github.com/jiayaoqijia/rs_merkle-rattle",
+    "stargazers_count": 2,
+    "language": "Agda",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T18:50:50Z",
+    "updated_at": "2026-12-23T07:31:20Z",
+    "pushed_at": "2026-12-23T00:00:49Z"
+  },
+  {
+    "id": 1504943016,
+    "name": "dust-node",
+    "full_name": "dustpub/dust-node",
+    "owner": {
+      "login": "dustpub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/371618809?v=4"
+    },
+    "description": "Midnight Network indexer, RPC and light-client node (unofficial). A replacement for Blockfrost's Midnight indexer and RPC: hosted at dust.pub, or run your own.",
+    "topics": [
+      "blockchain",
+      "blockfrost",
+      "cardano",
+      "docker",
+      "graphql",
+      "indexer",
+      "json-rpc",
+      "light-client",
+      "midnight",
+      "midnight-network",
+      "rust",
+      "smoldot",
+      "zero-knowledge"
+    ],
+    "html_url": "https://github.com/dustpub/dust-node",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T23:52:32Z",
+    "updated_at": "2026-12-21T00:28:33Z",
+    "pushed_at": "2026-12-21T00:28:32Z"
+  },
+  {
+    "id": 1510032185,
+    "name": "openvoiceagents.github.io",
+    "full_name": "openvoiceagents/openvoiceagents.github.io",
+    "owner": {
+      "login": "openvoiceagents",
+      "avatar_url": "https://avatars.githubusercontent.com/u/373117628?v=4"
+    },
+    "description": "Voice Agent Cards. Share a full voice AI agent stack on one card: prompt, LLM and voice. Mint yours under your own name, recorded on the Bitcoin blockchain.",
+    "topics": [
+      "ai-agents",
+      "ai-voice-agent",
+      "bitcoin",
+      "blockchain",
+      "call-center",
+      "conversational-ai",
+      "llm",
+      "opentimestamps",
+      "post-quantum-cryptography",
+      "prompt-engineering",
+      "prompt-library",
+      "prompts",
+      "qr-code",
+      "system-prompts",
+      "text-to-speech",
+      "voice-agent",
+      "voice-agents",
+      "voice-ai"
+    ],
+    "html_url": "https://github.com/openvoiceagents/openvoiceagents.github.io",
+    "stargazers_count": 1,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-24T11:33:34Z",
+    "updated_at": "2026-12-24T12:47:09Z",
+    "pushed_at": "2026-12-24T19:59:37Z"
+  },
+  {
+    "id": 1505131482,
+    "name": "contender-testcontainers-nodejs",
+    "full_name": "hella-labs/contender-testcontainers-nodejs",
+    "owner": {
+      "login": "hella-labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/73381421?v=4"
+    },
+    "description": "Testcontainers module for Node.js to run Flashbots Contender for deterministic EVM load testing and RPC benchmarking in integration and E2E tests.",
+    "topics": [
+      "anvil",
+      "blockchain",
+      "e2e-testing",
+      "ethereum",
+      "evm",
+      "flashbots-mev",
+      "foundry",
+      "integration-testing",
+      "nodejs",
+      "npm-package",
+      "testcontainers",
+      "testing",
+      "typescript"
+    ],
+    "html_url": "https://github.com/hella-labs/contender-testcontainers-nodejs",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 2,
+    "created_at": "2026-12-21T04:24:15Z",
+    "updated_at": "2026-12-21T05:30:25Z",
+    "pushed_at": "2026-12-24T08:00:21Z"
+  },
+  {
+    "id": 1510424730,
+    "name": "dispection",
+    "full_name": "Vsad-Laboratories/dispection",
+    "owner": {
+      "login": "Vsad-Laboratories",
+      "avatar_url": "https://avatars.githubusercontent.com/u/218277757?v=4"
+    },
+    "description": "Mega-coherent, elastic AI development skill providing a consistent, field-aware workflow. Activate once and ask the AI agent to perform virtually any software development task — without invoking multiple skills or repeating rules.",
+    "topics": [
+      "agent-framework",
+      "ai-skill",
+      "blockchain",
+      "cybersecurity",
+      "data-science",
+      "database-engineering",
+      "desktop-application",
+      "devops",
+      "embedded-systems",
+      "game-development",
+      "mobile-development",
+      "software-testing",
+      "token-efficient",
+      "web-development",
+      "workflow"
+    ],
+    "html_url": "https://github.com/Vsad-Laboratories/dispection",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-24T17:22:58Z",
+    "updated_at": "2026-12-24T18:50:21Z",
+    "pushed_at": "2026-12-24T18:55:47Z"
+  },
+  {
+    "id": 1503239084,
+    "name": "rupaya-core",
+    "full_name": "rupaya-project/rupaya-core",
+    "owner": {
+      "login": "rupaya-project",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6757341?v=4"
+    },
+    "description": "Rupaya (RUPX): a fixed-supply, Shariah-compliant proof-of-work cryptocurrency in portable C99. Node, CLI wallet and Android wallet.",
+    "topics": [
+      "android-wallet",
+      "blockchain",
+      "c99",
+      "cryptocurrency",
+      "islamic-finance",
+      "post-quantum",
+      "randomx"
+    ],
+    "html_url": "https://github.com/rupaya-project/rupaya-core",
+    "stargazers_count": 1,
+    "language": "C",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T12:42:47Z",
+    "updated_at": "2026-12-20T10:47:27Z",
+    "pushed_at": "2026-12-20T21:45:21Z"
+  },
+  {
+    "id": 1504006153,
+    "name": "BBC-explorer",
+    "full_name": "cannergtfo-commits/BBC-explorer",
+    "owner": {
+      "login": "cannergtfo-commits",
+      "avatar_url": "https://avatars.githubusercontent.com/u/335288360?v=4"
+    },
+    "description": "Block explorer for Blazar Bot Chain (BBC)",
+    "topics": [
+      "ai-agents",
+      "blazar-bot-chain",
+      "block-explorer",
+      "blockchain",
+      "blockchain-explorer",
+      "post-quantum",
+      "proof-of-work",
+      "python"
+    ],
+    "html_url": "https://github.com/cannergtfo-commits/BBC-explorer",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T05:19:24Z",
+    "updated_at": "2026-12-22T07:36:01Z",
+    "pushed_at": "2026-12-21T06:01:03Z"
+  },
+  {
+    "id": 1503413325,
+    "name": "iamnapo-chain",
+    "full_name": "iamnapo/iamnapo-chain",
+    "owner": {
+      "login": "iamnapo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13363433?v=4"
+    },
+    "description": "🪙 A minimum-effort implementation of a blockchain, in Node.js.",
+    "topics": [
+      "blockchain",
+      "cryptocurrency",
+      "educational",
+      "mining",
+      "proof-of-work",
+      "transactions",
+      "wallet"
+    ],
+    "html_url": "https://github.com/iamnapo/iamnapo-chain",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T15:43:18Z",
+    "updated_at": "2026-12-19T15:48:08Z",
+    "pushed_at": "2026-12-19T15:45:06Z"
+  },
+  {
+    "id": 1507022042,
+    "name": "evm-studio",
+    "full_name": "mrglitchbz2/evm-studio",
+    "owner": {
+      "login": "mrglitchbz2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330403960?v=4"
+    },
+    "description": "EVM Studio is a professional, offline-ready Solidity IDE, local EVM blockchain explorer, zero-API-key smart contract security auditor, code doctor, bytecode analyzer, ZK utility workbench, and desktop-ready development suite.",
+    "topics": [
+      "audit",
+      "blockchain",
+      "devlopment",
+      "evm",
+      "evm-blockchain",
+      "evm-bytecode",
+      "evm-chains",
+      "foundry",
+      "ide",
+      "mainnet",
+      "remix",
+      "solidity",
+      "solidity-codes",
+      "solidity-contracts",
+      "solidity-language",
+      "solidity-security",
+      "testnet",
+      "testnet-blockchain"
+    ],
+    "html_url": "https://github.com/mrglitchbz2/evm-studio",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T11:24:03Z",
+    "updated_at": "2026-12-22T12:12:39Z",
+    "pushed_at": "2026-12-22T12:25:55Z"
+  },
+  {
+    "id": 1502870436,
+    "name": "ferryfold",
+    "full_name": "hailrakedofa/ferryfold",
+    "owner": {
+      "login": "hailrakedofa",
+      "avatar_url": "https://avatars.githubusercontent.com/u/203873058?v=4"
+    },
+    "description": "Reconcile cross-chain bridge transfer exports offline. Match two ledgers by lane and message ID, and surface late, missing, and mismatched rows.",
+    "topics": [
+      "blockchain",
+      "cross-chain",
+      "csv",
+      "offline-first",
+      "reconciliation",
+      "vanilla-javascript"
+    ],
+    "html_url": "https://github.com/hailrakedofa/ferryfold",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-19T05:01:45Z",
+    "updated_at": "2026-12-21T21:48:30Z",
+    "pushed_at": "2026-12-21T10:12:19Z"
+  },
+  {
+    "id": 1503593657,
+    "name": "mizu-wallet",
+    "full_name": "kaijj888/mizu-wallet",
+    "owner": {
+      "login": "kaijj888",
+      "avatar_url": "https://avatars.githubusercontent.com/u/181544290?v=4"
+    },
+    "description": "Self-custodial Sui wallet, native explorer and Move contract workshop. Flutter; Android, iOS experimental.",
+    "topics": [
+      "blockchain",
+      "cetus",
+      "crypto-wallet",
+      "dart",
+      "defi",
+      "flutter",
+      "move",
+      "sui",
+      "suins",
+      "wallet"
+    ],
+    "html_url": "https://github.com/kaijj888/mizu-wallet",
+    "stargazers_count": 1,
+    "language": "Dart",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T18:55:10Z",
+    "updated_at": "2026-12-19T19:18:58Z",
+    "pushed_at": "2026-12-19T19:03:19Z"
+  },
+  {
+    "id": 1501577305,
+    "name": "Inventrix",
+    "full_name": "harshshirke66/Inventrix",
+    "owner": {
+      "login": "harshshirke66",
+      "avatar_url": "https://avatars.githubusercontent.com/u/173805287?v=4"
+    },
+    "description": "Warehouse management with a 2D/3D map, box barcodes, AI vendor follow-up calls and blockchain proof. Next.js, Expo, FastAPI.",
+    "topics": [
+      "barcode",
+      "blockchain",
+      "expo",
+      "fastapi",
+      "gemini-api",
+      "groq",
+      "hackathon",
+      "inventory-management",
+      "nextjs",
+      "polygon",
+      "postgresql",
+      "prisma",
+      "procurement",
+      "react-native",
+      "threejs",
+      "typescript",
+      "warehouse-management",
+      "warehouse-management-system"
+    ],
+    "html_url": "https://github.com/harshshirke66/Inventrix",
+    "stargazers_count": 1,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T05:11:47Z",
+    "updated_at": "2026-12-19T09:05:09Z",
+    "pushed_at": "2026-12-20T18:24:28Z"
+  },
+  {
+    "id": 1502255466,
+    "name": "dx",
+    "full_name": "GameChangerFinance/dx",
+    "owner": {
+      "login": "GameChangerFinance",
+      "avatar_url": "https://avatars.githubusercontent.com/u/146965348?v=4"
+    },
+    "description": "DX: a decentralized X on Cardano",
+    "topics": [
+      "blockchain",
+      "cardano",
+      "clone",
+      "decentralized",
+      "dx",
+      "gcfs",
+      "gcscript-dsl",
+      "twitter",
+      "utxo",
+      "web3",
+      "x"
+    ],
+    "html_url": "https://github.com/GameChangerFinance/dx",
+    "stargazers_count": 1,
+    "language": "HTML",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T16:01:40Z",
+    "updated_at": "2026-12-21T11:41:32Z",
+    "pushed_at": "2026-12-18T22:58:32Z"
+  },
+  {
+    "id": 1509390816,
+    "name": "bevm",
+    "full_name": "mazshakibaii/bevm",
+    "owner": {
+      "login": "mazshakibaii",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16126325?v=4"
+    },
+    "description": "An embeddable Ethereum Virtual Machine written in Blood. Execute transactions, trace bytecode and inspect state changes.",
+    "topics": [
+      "blockchain",
+      "blood",
+      "bytecode-interpreter",
+      "ethereum",
+      "ethereum-virtual-machine",
+      "evm",
+      "smart-contracts"
+    ],
+    "html_url": "https://github.com/mazshakibaii/bevm",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-24T00:02:27Z",
+    "updated_at": "2026-12-24T19:52:12Z",
+    "pushed_at": "2026-12-24T20:41:27Z"
+  }
+]

@@ -1,0 +1,606 @@
+[
+  {
+    "id": 1508279983,
+    "name": "BloodDB",
+    "full_name": "0xkernveil/BloodDB",
+    "owner": {
+      "login": "0xkernveil",
+      "avatar_url": "https://avatars.githubusercontent.com/u/80220526?v=4"
+    },
+    "description": "Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "blood-lang",
+      "cli",
+      "copy-on-write",
+      "database",
+      "embedded-database",
+      "vector-search",
+      "versioned-database",
+      "wasm"
+    ],
+    "html_url": "https://github.com/0xkernveil/BloodDB",
+    "stargazers_count": 75,
+    "language": "Python",
+    "forks_count": 5,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T07:23:52Z",
+    "updated_at": "2026-12-24T22:36:07Z",
+    "pushed_at": "2026-12-24T19:37:13Z"
+  },
+  {
+    "id": 1503892838,
+    "name": "vscode-db-navigator",
+    "full_name": "VSForce/vscode-db-navigator",
+    "owner": {
+      "login": "VSForce",
+      "avatar_url": "https://avatars.githubusercontent.com/u/371618352?v=4"
+    },
+    "description": "VS Code extension to browse MySQL, PostgreSQL, and SQLite databases, inspect schemas, preview rows, and run SQL queries.",
+    "topics": [
+      "database",
+      "mysql",
+      "postgresql",
+      "sql",
+      "sqlite",
+      "typescript",
+      "vscode-extension"
+    ],
+    "html_url": "https://github.com/VSForce/vscode-db-navigator",
+    "stargazers_count": 16,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T02:13:27Z",
+    "updated_at": "2026-12-21T04:52:32Z",
+    "pushed_at": "2026-12-22T14:35:42Z"
+  },
+  {
+    "id": 1503764434,
+    "name": "UDMSR",
+    "full_name": "saddamalsalfi/UDMSR",
+    "owner": {
+      "login": "saddamalsalfi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24865038?v=4"
+    },
+    "description": "Universal Database Metadata and Semantic Mapping Repository (UDMSR) — an offline, versioned catalog of database engines, native types and directional conversion rules with evidence, loss risks and alternatives.",
+    "topics": [
+      "data-integration",
+      "data-lineage",
+      "data-migration",
+      "data-types",
+      "database",
+      "database-metadata",
+      "database-migration",
+      "duckdb",
+      "interoperability",
+      "metadata-catalog",
+      "mysql",
+      "postgresql",
+      "python",
+      "research-data",
+      "schema-mapping",
+      "semantic-mapping",
+      "sql",
+      "sql-server",
+      "sqlite",
+      "type-conversion"
+    ],
+    "html_url": "https://github.com/saddamalsalfi/UDMSR",
+    "stargazers_count": 13,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T22:44:26Z",
+    "updated_at": "2026-12-25T00:52:50Z",
+    "pushed_at": "2026-12-19T23:26:29Z"
+  },
+  {
+    "id": 1508425965,
+    "name": "mongo.blood",
+    "full_name": "infinitytmbots/mongo.blood",
+    "owner": {
+      "login": "infinitytmbots",
+      "avatar_url": "https://avatars.githubusercontent.com/u/69136448?v=4"
+    },
+    "description": "A MongoDB client for Blood Lang.",
+    "topics": [
+      "blood",
+      "blood-lang",
+      "database",
+      "driver",
+      "mongo",
+      "mongodb"
+    ],
+    "html_url": "https://github.com/infinitytmbots/mongo.blood",
+    "stargazers_count": 10,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-23T09:32:11Z",
+    "updated_at": "2026-12-24T18:46:34Z",
+    "pushed_at": "2026-12-24T10:29:10Z"
+  },
+  {
+    "id": 1503776287,
+    "name": "RattleSQL",
+    "full_name": "RattleSQL/RattleSQL",
+    "owner": {
+      "login": "RattleSQL",
+      "avatar_url": "https://avatars.githubusercontent.com/u/371249530?v=4"
+    },
+    "description": "Rebuilding SQLite from scratch in Rattle, Anthropic’s language for formal verification.",
+    "topics": [
+      "btree",
+      "database",
+      "embedded-database",
+      "formal-verification",
+      "rattle",
+      "sql",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/RattleSQL/RattleSQL",
+    "stargazers_count": 8,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-19T23:02:36Z",
+    "updated_at": "2026-12-23T03:30:06Z",
+    "pushed_at": "2026-12-25T01:08:48Z"
+  },
+  {
+    "id": 1504522976,
+    "name": "sql-helper",
+    "full_name": "Albatany/sql-helper",
+    "owner": {
+      "login": "Albatany",
+      "avatar_url": "https://avatars.githubusercontent.com/u/80281262?v=4"
+    },
+    "description": "Offline MySQL CLI helper ",
+    "topics": [
+      "database",
+      "mysql",
+      "mysql-database",
+      "mysql-server"
+    ],
+    "html_url": "https://github.com/Albatany/sql-helper",
+    "stargazers_count": 7,
+    "language": "C#",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T15:29:48Z",
+    "updated_at": "2026-12-25T01:08:41Z",
+    "pushed_at": "2026-12-24T18:09:17Z"
+  },
+  {
+    "id": 1503458289,
+    "name": "brrr",
+    "full_name": "revanp/brrr",
+    "owner": {
+      "login": "revanp",
+      "avatar_url": "https://avatars.githubusercontent.com/u/25723940?v=4"
+    },
+    "description": "The Open-Sourced DBMS Client",
+    "topics": [
+      "database",
+      "database-client",
+      "desktop-app",
+      "mongodb",
+      "mysql",
+      "postgresql",
+      "rust",
+      "tauri",
+      "typescript"
+    ],
+    "html_url": "https://github.com/revanp/brrr",
+    "stargazers_count": 6,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T16:29:36Z",
+    "updated_at": "2026-12-24T02:52:55Z",
+    "pushed_at": "2026-12-24T20:03:24Z"
+  },
+  {
+    "id": 1504720251,
+    "name": "kovan",
+    "full_name": "xRookieFight/kovan",
+    "owner": {
+      "login": "xRookieFight",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50714128?v=4"
+    },
+    "description": "An in-memory database written in İyi with a Redis protocol interface, persistence and replication.",
+    "topics": [
+      "cache",
+      "database",
+      "in-memory-database",
+      "iyi",
+      "iyilang",
+      "key-value-store",
+      "nosql",
+      "pubsub",
+      "redis",
+      "redis-compatible",
+      "replication",
+      "resp"
+    ],
+    "html_url": "https://github.com/xRookieFight/kovan",
+    "stargazers_count": 6,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 2,
+    "created_at": "2026-12-20T18:52:56Z",
+    "updated_at": "2026-12-22T07:49:27Z",
+    "pushed_at": "2026-12-21T20:13:11Z"
+  },
+  {
+    "id": 1502953502,
+    "name": "sql-database-full-course",
+    "full_name": "mountarkv/sql-database-full-course",
+    "owner": {
+      "login": "mountarkv",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370990368?v=4"
+    },
+    "description": "🗄️ Complete SQL & Databases full course — beginner to advanced, with examples, exercises, projects, and interview prep.",
+    "topics": [
+      "data-analysis",
+      "database",
+      "learning",
+      "mysql",
+      "postgresql",
+      "sql",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/mountarkv/sql-database-full-course",
+    "stargazers_count": 4,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T06:56:32Z",
+    "updated_at": "2026-12-19T15:01:49Z",
+    "pushed_at": "2026-12-19T18:01:30Z"
+  },
+  {
+    "id": 1505438041,
+    "name": "simex-kv",
+    "full_name": "sihem-gherissi/simex-kv",
+    "owner": {
+      "login": "sihem-gherissi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/238896851?v=4"
+    },
+    "description": "Multi-threaded C++17 key-value store with Skip List, FNV-1a WAL, TTL expiration, compaction, and TCP server.",
+    "topics": [
+      "cpp",
+      "database",
+      "key-value-store",
+      "skip-list",
+      "systems-programming",
+      "tcp-server",
+      "wal"
+    ],
+    "html_url": "https://github.com/sihem-gherissi/simex-kv",
+    "stargazers_count": 4,
+    "language": "C++",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-21T09:49:50Z",
+    "updated_at": "2026-12-21T21:53:44Z",
+    "pushed_at": "2026-12-21T10:08:39Z"
+  },
+  {
+    "id": 1504011771,
+    "name": "sqlx-admin",
+    "full_name": "dzmitrys-dev/sqlx-admin",
+    "owner": {
+      "login": "dzmitrys-dev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2528948?v=4"
+    },
+    "description": "Drop-in Admin UI for Rust web apps on Axum or Actix-web with SQLx (PostgreSQL) - one binary, no Node.js.",
+    "topics": [
+      "actix",
+      "actix-rs",
+      "actix-web",
+      "actix-web-middleware",
+      "actixweb",
+      "admin-panel",
+      "admin-ui",
+      "axum",
+      "axum-framework",
+      "axum-rs",
+      "axum-server",
+      "crud",
+      "database",
+      "postgresql",
+      "rust",
+      "rust-crate",
+      "rust-lang",
+      "rust-library",
+      "rustlang",
+      "sqlx"
+    ],
+    "html_url": "https://github.com/dzmitrys-dev/sqlx-admin",
+    "stargazers_count": 4,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T05:27:57Z",
+    "updated_at": "2026-12-22T09:48:11Z",
+    "pushed_at": "2026-12-23T12:58:34Z"
+  },
+  {
+    "id": 1505206228,
+    "name": "data_x",
+    "full_name": "haccoo/data_x",
+    "owner": {
+      "login": "haccoo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/372838848?v=4"
+    },
+    "description": "NoSQL database for Flutter and Dart with a Rust engine: typed tables, key-value boxes, relations and encryption.",
+    "topics": [
+      "dart",
+      "database",
+      "encryption",
+      "flutter",
+      "nosql",
+      "orm",
+      "rust"
+    ],
+    "html_url": "https://github.com/haccoo/data_x",
+    "stargazers_count": 4,
+    "language": "Dart",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-21T05:59:18Z",
+    "updated_at": "2026-12-24T07:19:00Z",
+    "pushed_at": "2026-12-24T10:56:46Z"
+  },
+  {
+    "id": 1504866615,
+    "name": "skyreal-db",
+    "full_name": "mamidevss/skyreal-db",
+    "owner": {
+      "login": "mamidevss",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330445411?v=4"
+    },
+    "description": "An open-source embedded database for JavaScript & TypeScript. MongoDB-inspired API, custom storage engine, and built for web apps, Discord bots, and Node.js projects.",
+    "topics": [
+      "database",
+      "embedded-database",
+      "javascript",
+      "mongodb",
+      "opensource",
+      "skyreal-db",
+      "storage-engine",
+      "typescript"
+    ],
+    "html_url": "https://github.com/mamidevss/skyreal-db",
+    "stargazers_count": 3,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T21:56:09Z",
+    "updated_at": "2026-12-22T20:52:59Z",
+    "pushed_at": "2026-12-21T08:09:48Z"
+  },
+  {
+    "id": 1501604971,
+    "name": "dsh-semantic-layer",
+    "full_name": "data-ai-platform/dsh-semantic-layer",
+    "owner": {
+      "login": "data-ai-platform",
+      "avatar_url": "https://avatars.githubusercontent.com/u/369733543?v=4"
+    },
+    "description": "Semantic Layer for DeepSeek Harness (DSH) — AI-powered data analysis, Text-to-SQL, business metrics, semantic modeling and read-only database queries. AI 数据分析语义层，支持自然语言问数、指标管理与多数据库查询。",
+    "topics": [
+      "ai-agent",
+      "business-intelligence",
+      "chatbi",
+      "data-agent",
+      "data-analysis",
+      "data-analytics",
+      "database",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "metrics-layer",
+      "mysql",
+      "nl2sql",
+      "postgresql",
+      "semantic-layer",
+      "semantic-modeling",
+      "sql",
+      "sqlite",
+      "text-to-sql"
+    ],
+    "html_url": "https://github.com/data-ai-platform/dsh-semantic-layer",
+    "stargazers_count": 2,
+    "language": "JavaScript",
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "created_at": "2026-12-18T05:46:03Z",
+    "updated_at": "2026-12-23T06:52:59Z",
+    "pushed_at": "2026-12-24T10:07:02Z"
+  },
+  {
+    "id": 1507179421,
+    "name": "iyi-knex",
+    "full_name": "fatihgocmen/iyi-knex",
+    "owner": {
+      "login": "fatihgocmen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61828801?v=4"
+    },
+    "description": "A query builder for PostgreSQL, MySQL, SQLite, designed to be flexible, portable, and fun to use; for iyi programming language.",
+    "topics": [
+      "database",
+      "iyi",
+      "iyilang",
+      "mysql",
+      "postgresql",
+      "query-builder",
+      "sql",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/fatihgocmen/iyi-knex",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T13:32:22Z",
+    "updated_at": "2026-12-23T01:26:03Z",
+    "pushed_at": "2026-12-22T14:23:23Z"
+  },
+  {
+    "id": 1508076147,
+    "name": "warden",
+    "full_name": "dushuning/warden",
+    "owner": {
+      "login": "dushuning",
+      "avatar_url": "https://avatars.githubusercontent.com/u/48204151?v=4"
+    },
+    "description": "本机 AI 访问网关：让 AI 编程助手访问数据库和服务器，但不把密码交给它。凭据加密保管，按连接限制权限，每次访问留审计。",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cursor",
+      "database",
+      "mcp",
+      "rust",
+      "security",
+      "ssh",
+      "tauri"
+    ],
+    "html_url": "https://github.com/dushuning/warden",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T03:46:58Z",
+    "updated_at": "2026-12-24T07:04:20Z",
+    "pushed_at": "2026-12-24T08:38:27Z"
+  },
+  {
+    "id": 1503477581,
+    "name": "gil-dba-skill",
+    "full_name": "gdspeixoto/gil-dba-skill",
+    "owner": {
+      "login": "gdspeixoto",
+      "avatar_url": "https://avatars.githubusercontent.com/u/67771217?v=4"
+    },
+    "description": "Production-grade DBA agent skill for SQL Server, PostgreSQL, MySQL/MariaDB, data modeling, query tuning, DBRE, security, and safe migrations.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "data-warehouse",
+      "database",
+      "database-administration",
+      "dba",
+      "dbre",
+      "mariadb",
+      "mysql",
+      "openbot",
+      "openclaw",
+      "postgresql",
+      "query-optimization",
+      "sql",
+      "sql-server"
+    ],
+    "html_url": "https://github.com/gdspeixoto/gil-dba-skill",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T16:49:05Z",
+    "updated_at": "2026-12-22T00:09:25Z",
+    "pushed_at": "2026-12-21T17:45:33Z"
+  },
+  {
+    "id": 1501705924,
+    "name": "agent-db-tool",
+    "full_name": "lliangcol/agent-db-tool",
+    "owner": {
+      "login": "lliangcol",
+      "avatar_url": "https://avatars.githubusercontent.com/u/131242609?v=4"
+    },
+    "description": "Zero-CGO, single-binary MySQL & MariaDB security gateway, MCP server, and deterministic SQL tuning analyzer for AI Agents.",
+    "topics": [
+      "ai-agent",
+      "audit",
+      "cli",
+      "database",
+      "devtools",
+      "golang",
+      "mariadb",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "mysql",
+      "security",
+      "sql",
+      "sql-tuning",
+      "sqlite"
+    ],
+    "html_url": "https://github.com/lliangcol/agent-db-tool",
+    "stargazers_count": 2,
+    "language": "Go",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-18T07:37:58Z",
+    "updated_at": "2026-12-18T10:24:06Z",
+    "pushed_at": "2026-12-21T03:17:06Z"
+  },
+  {
+    "id": 1508882780,
+    "name": "SQL-Practice-50-Problems",
+    "full_name": "Farhi-Hocine/SQL-Practice-50-Problems",
+    "owner": {
+      "login": "Farhi-Hocine",
+      "avatar_url": "https://avatars.githubusercontent.com/u/180402499?v=4"
+    },
+    "description": "A simbple practical SQL and database engineering repository covering database Basics design, ERD modeling, normalization, and 50+ real-world SQL challenges.",
+    "topics": [
+      "database",
+      "sql",
+      "sql-server"
+    ],
+    "html_url": "https://github.com/Farhi-Hocine/SQL-Practice-50-Problems",
+    "stargazers_count": 2,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T15:50:57Z",
+    "updated_at": "2026-12-24T21:27:57Z",
+    "pushed_at": "2026-12-23T15:56:48Z"
+  },
+  {
+    "id": 1504697869,
+    "name": "forklite",
+    "full_name": "rzz0/forklite",
+    "owner": {
+      "login": "rzz0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/47116081?v=4"
+    },
+    "description": "Forkable in-memory SQLite databases for Rust: copy-on-write snapshots, a custom SQLite VFS and schema-aware connection pooling",
+    "topics": [
+      "copy-on-write",
+      "database",
+      "embedded-database",
+      "rust",
+      "snapshot",
+      "sqlite",
+      "vfs"
+    ],
+    "html_url": "https://github.com/rzz0/forklite",
+    "stargazers_count": 2,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 1,
+    "created_at": "2026-12-20T18:27:42Z",
+    "updated_at": "2026-12-21T18:27:01Z",
+    "pushed_at": "2026-12-25T01:45:13Z"
+  }
+]
