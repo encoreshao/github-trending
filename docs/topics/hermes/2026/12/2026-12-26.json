@@ -1,0 +1,597 @@
+[
+  {
+    "id": 1503684876,
+    "name": "opencode-hermes-panel",
+    "full_name": "morgancheus/opencode-hermes-panel",
+    "owner": {
+      "login": "morgancheus",
+      "avatar_url": "https://avatars.githubusercontent.com/u/121305880?v=4"
+    },
+    "description": "Hermes Agent web UI inside an OpenCode Desktop right-dock panel — Psychoscript GUI plugin for OpenCode 2.6.4+",
+    "topics": [
+      "gui-plugin",
+      "hermes",
+      "hermes-agent",
+      "opencode",
+      "opencode-desktop",
+      "opencode-plugin",
+      "psychoscript"
+    ],
+    "html_url": "https://github.com/morgancheus/opencode-hermes-panel",
+    "stargazers_count": 4,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T20:50:00Z",
+    "updated_at": "2026-12-22T13:57:45Z",
+    "pushed_at": "2026-12-19T22:29:15Z"
+  },
+  {
+    "id": 1502831228,
+    "name": "animation-toolkit",
+    "full_name": "DECRUX9812/animation-toolkit",
+    "owner": {
+      "login": "DECRUX9812",
+      "avatar_url": "https://avatars.githubusercontent.com/u/60716910?v=4"
+    },
+    "description": "Agent skill: 14-repo decision router + verified API snippets for web, UI, SVG, canvas, 3D and video animation",
+    "topics": [
+      "agent-skill",
+      "animation",
+      "canvas",
+      "gif",
+      "hermes",
+      "motion",
+      "skill",
+      "svg",
+      "video"
+    ],
+    "html_url": "https://github.com/DECRUX9812/animation-toolkit",
+    "stargazers_count": 4,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T04:00:08Z",
+    "updated_at": "2026-12-22T10:18:41Z",
+    "pushed_at": "2026-12-19T04:19:36Z"
+  },
+  {
+    "id": 1511483058,
+    "name": "herdr-agent-stats",
+    "full_name": "JeongSoonMin/herdr-agent-stats",
+    "owner": {
+      "login": "JeongSoonMin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51164452?v=4"
+    },
+    "description": "Read-only usage, cost, session and 12-week heatmap dashboard for Herdr coding agents (Claude Code, Codex, Antigravity, OpenCode, Hermes)",
+    "topics": [
+      "antigravity",
+      "claude-code",
+      "codex",
+      "herdr",
+      "herdr-mod",
+      "hermes",
+      "opencode"
+    ],
+    "html_url": "https://github.com/JeongSoonMin/herdr-agent-stats",
+    "stargazers_count": 3,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-25T14:46:49Z",
+    "updated_at": "2026-12-25T14:48:58Z",
+    "pushed_at": "2026-12-26T01:22:21Z"
+  },
+  {
+    "id": 1502881986,
+    "name": "sksync",
+    "full_name": "amirsalaar/sksync",
+    "owner": {
+      "login": "amirsalaar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35236098?v=4"
+    },
+    "description": "Symlink-first CLI for syncing remote Agent Skills (agentskills.io) and Agent Plugins (agent-plugins.org) across Claude Code, Codex, Pi, Hermes, Cursor, OpenCode, and Antigravity.",
+    "topics": [
+      "agent-plugins",
+      "agent-skills",
+      "antigravity",
+      "bun",
+      "claude-code",
+      "cli",
+      "codex",
+      "cursor",
+      "hermes",
+      "opencode",
+      "pi"
+    ],
+    "html_url": "https://github.com/amirsalaar/sksync",
+    "stargazers_count": 2,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-19T05:18:34Z",
+    "updated_at": "2026-12-21T20:09:02Z",
+    "pushed_at": "2026-12-24T07:35:10Z"
+  },
+  {
+    "id": 1506405452,
+    "name": "orca-daily-calendar",
+    "full_name": "yorinki/orca-daily-calendar",
+    "owner": {
+      "login": "yorinki",
+      "avatar_url": "https://avatars.githubusercontent.com/u/130062911?v=4"
+    },
+    "description": "每日活动日历 / Daily Calendar：Orca 插件，按天回看 Orca 与 Hermes 的 AI 会话、Token、费用、活跃时段与半年热力图，界面随 Orca 语言自动切换中文 / English。Daily activity calendar plugin for Orca with automatic Chinese/English UI, tokens, cost and activity heatmaps.",
+    "topics": [
+      "activity-tracker",
+      "calendar",
+      "claude-code",
+      "codex",
+      "dashboard",
+      "hermes",
+      "orca",
+      "orca-plugin",
+      "token-usage"
+    ],
+    "html_url": "https://github.com/yorinki/orca-daily-calendar",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T01:13:54Z",
+    "updated_at": "2026-12-24T01:29:31Z",
+    "pushed_at": "2026-12-24T00:29:28Z"
+  },
+  {
+    "id": 1505831147,
+    "name": "hermes-ghidra",
+    "full_name": "ejmlf0/hermes-ghidra",
+    "owner": {
+      "login": "ejmlf0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76716794?v=4"
+    },
+    "description": "Ghidra SLEIGH processor, decompiler support and converter for React Native Hermes bytecode (HBC v51-v99)",
+    "topics": [
+      "decompiler",
+      "ghidra",
+      "hermes",
+      "react-native",
+      "reverse-engineering"
+    ],
+    "html_url": "https://github.com/ejmlf0/hermes-ghidra",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-21T15:26:26Z",
+    "updated_at": "2026-12-23T13:31:29Z",
+    "pushed_at": "2026-12-24T14:46:56Z"
+  },
+  {
+    "id": 1503997003,
+    "name": "flowlens",
+    "full_name": "zonghengliao/flowlens",
+    "owner": {
+      "login": "zonghengliao",
+      "avatar_url": "https://avatars.githubusercontent.com/u/129018641?v=4"
+    },
+    "description": "FlowLens（流镜）— 把 AI 智能体任务看板画成实时依赖流程图与执行流。Tauri 2 桌面应用，首个数据源 Hermes kanban。",
+    "topics": [
+      "ai-agents",
+      "desktop-app",
+      "flowchart",
+      "hermes",
+      "kanban",
+      "rust",
+      "tauri"
+    ],
+    "html_url": "https://github.com/zonghengliao/flowlens",
+    "stargazers_count": 1,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T05:04:29Z",
+    "updated_at": "2026-12-23T12:51:23Z",
+    "pushed_at": "2026-12-24T09:40:05Z"
+  },
+  {
+    "id": 1511281155,
+    "name": "asterism",
+    "full_name": "ZC-kf/asterism",
+    "owner": {
+      "login": "ZC-kf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/265234886?v=4"
+    },
+    "description": "星群 Asterism — 模型是一次性的，星群不是。AI 长期项目维护制度：基线是钉子，工单是刀，验收是血检，减法轮是焚化炉。｜ The model is disposable; the constellation is not. Agent Skills against AI slop: baselines are nails, briefs are blades, acceptance is a blood test. 适配 Codex · Cursor · Gemini CLI · Copilot · OpenCode · Hermes 及所有 Agent Skills harness",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "gemini-cli",
+      "github-copilot",
+      "hermes",
+      "llm",
+      "opencode",
+      "productivity",
+      "prompt-engineering",
+      "skills",
+      "software-engineering"
+    ],
+    "html_url": "https://github.com/ZC-kf/asterism",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-25T11:08:27Z",
+    "updated_at": "2026-12-25T13:05:53Z",
+    "pushed_at": "2026-12-25T13:54:31Z"
+  },
+  {
+    "id": 1507102793,
+    "name": "hermes-box-tables",
+    "full_name": "Xu-Fanxi/hermes-box-tables",
+    "owner": {
+      "login": "Xu-Fanxi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368882710?v=4"
+    },
+    "description": "Box-drawing borders for Markdown tables in the Hermes TUI. A self-apply patch.",
+    "topics": [
+      "box-drawing",
+      "hermes",
+      "hermes-agent",
+      "markdown",
+      "patch",
+      "table",
+      "terminal",
+      "tui"
+    ],
+    "html_url": "https://github.com/Xu-Fanxi/hermes-box-tables",
+    "stargazers_count": 1,
+    "language": "Shell",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T12:31:58Z",
+    "updated_at": "2026-12-22T23:38:27Z",
+    "pushed_at": "2026-12-22T12:32:04Z"
+  },
+  {
+    "id": 1504148213,
+    "name": "skillhearth",
+    "full_name": "SayyakuHajime/skillhearth",
+    "owner": {
+      "login": "SayyakuHajime",
+      "avatar_url": "https://avatars.githubusercontent.com/u/139346484?v=4"
+    },
+    "description": "Fast Rust CLI to sync AI agent skills, memory & MCP across Hermes, T3 Code, Claude Code, Codex, Gemini, and OpenCode — with security audit & session search.",
+    "topics": [
+      "agent-skills",
+      "agents",
+      "ai",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "dotfiles",
+      "gemini",
+      "hermes",
+      "mcp",
+      "opencode",
+      "rust",
+      "session-search",
+      "skill-hearth",
+      "skill-sync",
+      "skillhearth",
+      "skills",
+      "t3-code"
+    ],
+    "html_url": "https://github.com/SayyakuHajime/skillhearth",
+    "stargazers_count": 1,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T08:39:31Z",
+    "updated_at": "2026-12-20T09:58:39Z",
+    "pushed_at": "2026-12-25T15:01:06Z"
+  },
+  {
+    "id": 1504769039,
+    "name": "sherlock-agent",
+    "full_name": "Esauromano/sherlock-agent",
+    "owner": {
+      "login": "Esauromano",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3507113?v=4"
+    },
+    "description": "🕵️‍♂️ Sherlock Agent — AI Agent Harness, LangGraph OSINT Auditor, Anti-False-Positive Verifier, Web UI & MCP Server for LLMs/Models powered by sherlock-project (400+ platforms)",
+    "topics": [
+      "agent-harness",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "cybersecurity",
+      "deepseek",
+      "digital-footprint",
+      "fastapi",
+      "harness",
+      "hermes",
+      "langgraph",
+      "llm",
+      "mcp",
+      "model",
+      "model-context-protocol",
+      "open-source",
+      "osint",
+      "python",
+      "sherlock"
+    ],
+    "html_url": "https://github.com/Esauromano/sherlock-agent",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T19:49:44Z",
+    "updated_at": "2026-12-25T11:19:40Z",
+    "pushed_at": "2026-12-20T19:50:08Z"
+  },
+  {
+    "id": 1506544546,
+    "name": "hermes-purge",
+    "full_name": "Rosynb666/hermes-purge",
+    "owner": {
+      "login": "Rosynb666",
+      "avatar_url": "https://avatars.githubusercontent.com/u/344655350?v=4"
+    },
+    "description": "Hermes Purge: host-layer persona kernel for Hermes Agent — persisted system-prompt section, llm_request rewrite, and /persona-kernel mode switch. Ships the Shen Zhiyi red-team persona.",
+    "topics": [
+      "ai-agent",
+      "hermes",
+      "hermes-agent",
+      "hermes-agents",
+      "llm-middleware",
+      "persona",
+      "plugin",
+      "prompt-engineering",
+      "python",
+      "red-team"
+    ],
+    "html_url": "https://github.com/Rosynb666/hermes-purge",
+    "stargazers_count": 1,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T03:58:58Z",
+    "updated_at": "2026-12-22T04:45:31Z",
+    "pushed_at": "2026-12-22T04:52:50Z"
+  },
+  {
+    "id": 1504158805,
+    "name": "control-tower",
+    "full_name": "Y0UNGV1C10U5/control-tower",
+    "owner": {
+      "login": "Y0UNGV1C10U5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/237510882?v=4"
+    },
+    "description": "Live session monitor for Hermes WebUI: context, spend, prompt cache, RAM, delegated agents and live reasoning, docked beside the chat.",
+    "topics": [
+      "ai-agents",
+      "dashboard",
+      "hermes",
+      "hermes-agent",
+      "hermes-webui",
+      "llm",
+      "prompt-caching",
+      "webui-extension"
+    ],
+    "html_url": "https://github.com/Y0UNGV1C10U5/control-tower",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-20T08:53:00Z",
+    "updated_at": "2026-12-20T08:53:09Z",
+    "pushed_at": "2026-12-20T10:50:37Z"
+  },
+  {
+    "id": 1508132985,
+    "name": "ambar-mcp",
+    "full_name": "maplore/ambar-mcp",
+    "owner": {
+      "login": "maplore",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370295003?v=4"
+    },
+    "description": "Config-only MCP plugin connecting Claude, ChatGPT, Grok, Hermes, and Cursor to Ambar Mesh (https://ambarmesh.com/mcp).",
+    "topics": [
+      "claude",
+      "grok",
+      "hermes",
+      "mcp",
+      "meteorology",
+      "picoballoon",
+      "radiosonde"
+    ],
+    "html_url": "https://github.com/maplore/ambar-mcp",
+    "stargazers_count": 0,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T04:52:57Z",
+    "updated_at": "2026-12-23T04:53:04Z",
+    "pushed_at": "2026-12-23T04:53:03Z"
+  },
+  {
+    "id": 1511949527,
+    "name": "hermes-hub",
+    "full_name": "0xheew/hermes-hub",
+    "owner": {
+      "login": "0xheew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/283588149?v=4"
+    },
+    "description": "Self-hosted multi-user platform for Hermes Agent. Isolated Docker environments, web dashboard, Telegram, VK and MAX integrations.",
+    "topics": [
+      "ai-agents",
+      "docker",
+      "hermes",
+      "hermes-agent",
+      "litellm",
+      "llm",
+      "max-bot",
+      "multi-tenant",
+      "nestjs",
+      "nextjs",
+      "saas",
+      "self-hosted",
+      "telegram-bot",
+      "typescript",
+      "vk-bot",
+      "vkontakte"
+    ],
+    "html_url": "https://github.com/0xheew/hermes-hub",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-26T00:28:27Z",
+    "updated_at": "2026-12-26T00:43:06Z",
+    "pushed_at": "2026-12-26T00:56:09Z"
+  },
+  {
+    "id": 1510710256,
+    "name": "hermes-approval-gate-starter",
+    "full_name": "lordamos/hermes-approval-gate-starter",
+    "owner": {
+      "login": "lordamos",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72913200?v=4"
+    },
+    "description": "Exact human approval gates for consequential agent actions. Versioned drafts, audit trail, and unknown outcome verification.",
+    "topics": [
+      "agent-safety",
+      "ai-agents",
+      "approval-workflow",
+      "audit-trail",
+      "grok",
+      "hermes",
+      "human-in-the-loop"
+    ],
+    "html_url": "https://github.com/lordamos/hermes-approval-gate-starter",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-24T22:56:29Z",
+    "updated_at": "2026-12-24T23:00:21Z",
+    "pushed_at": "2026-12-24T23:01:14Z"
+  },
+  {
+    "id": 1510215049,
+    "name": "asaytech-sales-intelligence",
+    "full_name": "Asay60/asaytech-sales-intelligence",
+    "owner": {
+      "login": "Asay60",
+      "avatar_url": "https://avatars.githubusercontent.com/u/221312387?v=4"
+    },
+    "description": "Evidence-first B2B lead qualification, competitive sales cards, and bilingual reporting.",
+    "topics": [
+      "ai-agents",
+      "hermes",
+      "python",
+      "turkish"
+    ],
+    "html_url": "https://github.com/Asay60/asaytech-sales-intelligence",
+    "stargazers_count": 0,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-24T14:18:38Z",
+    "updated_at": "2026-12-24T14:18:50Z",
+    "pushed_at": "2026-12-24T14:18:45Z"
+  },
+  {
+    "id": 1509321541,
+    "name": "HermesDeck",
+    "full_name": "ewan-berthomieu/HermesDeck",
+    "owner": {
+      "login": "ewan-berthomieu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/92990533?v=4"
+    },
+    "description": "Native macOS menu bar & Liquid Glass control deck for local Hermes and multi-engine LLM stacks (Splash, Ollama, LM Studio, llama.cpp)",
+    "topics": [
+      "apple-silicon",
+      "hermes",
+      "llm",
+      "macos",
+      "mcp",
+      "menubar",
+      "ollama",
+      "sqlite",
+      "swiftui"
+    ],
+    "html_url": "https://github.com/ewan-berthomieu/HermesDeck",
+    "stargazers_count": 0,
+    "language": "Swift",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T22:36:16Z",
+    "updated_at": "2026-12-23T22:36:25Z",
+    "pushed_at": "2026-12-23T22:52:38Z"
+  },
+  {
+    "id": 1506885153,
+    "name": "pixel-pet-office",
+    "full_name": "weizhouw415/pixel-pet-office",
+    "owner": {
+      "login": "weizhouw415",
+      "avatar_url": "https://avatars.githubusercontent.com/u/105353826?v=4"
+    },
+    "description": "给每个 AI Agent 一张办公桌：浏览器与 ESP32-S3 触摸屏共用一套像素办公室，实时显示各 Agent 的工作与待确认状态。",
+    "topics": [
+      "agent-monitor",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "embedded",
+      "esp-idf",
+      "esp32-s3",
+      "hermes",
+      "lvgl",
+      "pixel-art"
+    ],
+    "html_url": "https://github.com/weizhouw415/pixel-pet-office",
+    "stargazers_count": 0,
+    "language": "C",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-22T09:29:23Z",
+    "updated_at": "2026-12-22T12:03:58Z",
+    "pushed_at": "2026-12-25T04:47:16Z"
+  },
+  {
+    "id": 1509693919,
+    "name": "vite-native",
+    "full_name": "AlfayezDev/vite-native",
+    "owner": {
+      "login": "AlfayezDev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/141046108?v=4"
+    },
+    "description": "Bundle Expo and React Native apps with Vite instead of Metro",
+    "topics": [
+      "bundler",
+      "expo",
+      "hermes",
+      "metro",
+      "react-native",
+      "rolldown",
+      "vite"
+    ],
+    "html_url": "https://github.com/AlfayezDev/vite-native",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-24T06:10:10Z",
+    "updated_at": "2026-12-25T00:28:14Z",
+    "pushed_at": "2026-12-25T14:51:46Z"
+  }
+]

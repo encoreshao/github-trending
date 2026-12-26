@@ -1,0 +1,555 @@
+[
+  {
+    "id": 1506359328,
+    "name": "ai-pentest",
+    "full_name": "khang99kl/ai-pentest",
+    "owner": {
+      "login": "khang99kl",
+      "avatar_url": "https://avatars.githubusercontent.com/u/277680238?v=4"
+    },
+    "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+    "topics": [
+      "ai-pentest",
+      "ai-security",
+      "cli",
+      "owasp",
+      "penetration-testing",
+      "python",
+      "security-audit",
+      "security-tools",
+      "vulnerability-scanner",
+      "web-security"
+    ],
+    "html_url": "https://github.com/khang99kl/ai-pentest",
+    "stargazers_count": 1177,
+    "language": "Python",
+    "forks_count": 14,
+    "open_issues_count": 2,
+    "created_at": "2026-12-22T00:14:01Z",
+    "updated_at": "2026-12-25T16:43:05Z",
+    "pushed_at": "2026-12-25T19:48:46Z"
+  },
+  {
+    "id": 1504335604,
+    "name": "piratecontextprotocol",
+    "full_name": "thom-heinrich/piratecontextprotocol",
+    "owner": {
+      "login": "thom-heinrich",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123828138?v=4"
+    },
+    "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+    "topics": [
+      "agent-to-agent",
+      "ai-agents",
+      "capability-urls",
+      "hypermedia",
+      "llm",
+      "mcp",
+      "model-context-protocol",
+      "multi-agent",
+      "pcp",
+      "pirate-context-protocol",
+      "python",
+      "self-hosted"
+    ],
+    "html_url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "stargazers_count": 943,
+    "language": "Python",
+    "forks_count": 35,
+    "open_issues_count": 4,
+    "created_at": "2026-12-20T12:23:43Z",
+    "updated_at": "2026-12-26T01:56:33Z",
+    "pushed_at": "2026-12-24T15:41:25Z"
+  },
+  {
+    "id": 1510687439,
+    "name": "magic-scraper",
+    "full_name": "Abomination81/magic-scraper",
+    "owner": {
+      "login": "Abomination81",
+      "avatar_url": "https://avatars.githubusercontent.com/u/275886436?v=4"
+    },
+    "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+    "topics": [
+      "cli",
+      "csv",
+      "data-extraction",
+      "json",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "web-scraper",
+      "web-scraping"
+    ],
+    "html_url": "https://github.com/Abomination81/magic-scraper",
+    "stargazers_count": 531,
+    "language": "Python",
+    "forks_count": 67,
+    "open_issues_count": 0,
+    "created_at": "2026-12-24T22:23:31Z",
+    "updated_at": "2026-12-26T01:55:45Z",
+    "pushed_at": "2026-12-24T22:26:21Z"
+  },
+  {
+    "id": 1509690247,
+    "name": "gary-hometown-3d",
+    "full_name": "garycaogan/gary-hometown-3d",
+    "owner": {
+      "login": "garycaogan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/31685224?v=4"
+    },
+    "description": "江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着 AI 视频把里面的地方建成三维的做法。场景代码、镜头、调色、声音、导出 glTF 和云渲染指引都在里面",
+    "topics": [
+      "blender",
+      "claude",
+      "cloud-rendering",
+      "cycles",
+      "procedural",
+      "python"
+    ],
+    "html_url": "https://github.com/garycaogan/gary-hometown-3d",
+    "stargazers_count": 352,
+    "language": "Python",
+    "forks_count": 44,
+    "open_issues_count": 0,
+    "created_at": "2026-12-24T06:06:07Z",
+    "updated_at": "2026-12-26T01:05:28Z",
+    "pushed_at": "2026-12-25T08:50:43Z"
+  },
+  {
+    "id": 1504389062,
+    "name": "HachiMic",
+    "full_name": "Hajimi0721owo/HachiMic",
+    "owner": {
+      "login": "Hajimi0721owo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/113751855?v=4"
+    },
+    "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "local-ai",
+      "mlx",
+      "python",
+      "qwen3-tts",
+      "text-to-speech",
+      "tts",
+      "voice-cloning"
+    ],
+    "html_url": "https://github.com/Hajimi0721owo/HachiMic",
+    "stargazers_count": 306,
+    "language": "Python",
+    "forks_count": 10,
+    "open_issues_count": 6,
+    "created_at": "2026-12-20T13:19:50Z",
+    "updated_at": "2026-12-26T01:43:25Z",
+    "pushed_at": "2026-12-21T10:07:39Z"
+  },
+  {
+    "id": 1510086073,
+    "name": "ajian-motion",
+    "full_name": "Ajian-Motion/ajian-motion",
+    "owner": {
+      "login": "Ajian-Motion",
+      "avatar_url": "https://avatars.githubusercontent.com/u/372613683?v=4"
+    },
+    "description": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill.",
+    "topics": [
+      "bvh",
+      "character-animation",
+      "codex-skill",
+      "inverse-kinematics",
+      "motion-synthesis",
+      "procedural-animation",
+      "python",
+      "webgl"
+    ],
+    "html_url": "https://github.com/Ajian-Motion/ajian-motion",
+    "stargazers_count": 303,
+    "language": "HTML",
+    "forks_count": 43,
+    "open_issues_count": 0,
+    "created_at": "2026-12-24T12:24:24Z",
+    "updated_at": "2026-12-26T01:41:25Z",
+    "pushed_at": "2026-12-26T01:15:13Z"
+  },
+  {
+    "id": 1504824878,
+    "name": "ai-character",
+    "full_name": "hawerjamon/ai-character",
+    "owner": {
+      "login": "hawerjamon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/272184939?v=4"
+    },
+    "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
+    "topics": [
+      "ai",
+      "ai-tools",
+      "automation",
+      "character",
+      "cli",
+      "developer-tools",
+      "open-source",
+      "python",
+      "tools"
+    ],
+    "html_url": "https://github.com/hawerjamon/ai-character",
+    "stargazers_count": 274,
+    "language": "Python",
+    "forks_count": 8,
+    "open_issues_count": 1,
+    "created_at": "2026-12-20T20:59:37Z",
+    "updated_at": "2026-12-25T18:48:28Z",
+    "pushed_at": "2026-12-25T19:48:42Z"
+  },
+  {
+    "id": 1504825295,
+    "name": "image-generation",
+    "full_name": "zaserbinomk/image-generation",
+    "owner": {
+      "login": "zaserbinomk",
+      "avatar_url": "https://avatars.githubusercontent.com/u/272186276?v=4"
+    },
+    "description": "Pick a diffusion stack, tune steps/CFG/seed presets and export a reproducible image generation params card with the Image Generation CLI — live parameter lab.",
+    "topics": [
+      "ai",
+      "ai-tools",
+      "automation",
+      "cli",
+      "developer-tools",
+      "generation",
+      "image",
+      "open-source",
+      "python",
+      "tools"
+    ],
+    "html_url": "https://github.com/zaserbinomk/image-generation",
+    "stargazers_count": 164,
+    "language": "Python",
+    "forks_count": 14,
+    "open_issues_count": 2,
+    "created_at": "2026-12-20T21:00:09Z",
+    "updated_at": "2026-12-25T18:59:16Z",
+    "pushed_at": "2026-12-25T19:49:46Z"
+  },
+  {
+    "id": 1504825177,
+    "name": "medusa",
+    "full_name": "vunokfertoas/medusa",
+    "owner": {
+      "login": "vunokfertoas",
+      "avatar_url": "https://avatars.githubusercontent.com/u/272185837?v=4"
+    },
+    "description": "medusa — adapted from a trending project",
+    "topics": [
+      "ai",
+      "cli",
+      "medusa",
+      "open-source",
+      "python"
+    ],
+    "html_url": "https://github.com/vunokfertoas/medusa",
+    "stargazers_count": 163,
+    "language": "Python",
+    "forks_count": 10,
+    "open_issues_count": 2,
+    "created_at": "2026-12-20T20:59:58Z",
+    "updated_at": "2026-12-25T18:48:42Z",
+    "pushed_at": "2026-12-25T19:49:23Z"
+  },
+  {
+    "id": 1504824506,
+    "name": "duckdb",
+    "full_name": "joranemla/duckdb",
+    "owner": {
+      "login": "joranemla",
+      "avatar_url": "https://avatars.githubusercontent.com/u/272134220?v=4"
+    },
+    "description": "duckdb — adapted from a trending project",
+    "topics": [
+      "ai",
+      "cli",
+      "duckdb",
+      "open-source",
+      "python"
+    ],
+    "html_url": "https://github.com/joranemla/duckdb",
+    "stargazers_count": 158,
+    "language": "Python",
+    "forks_count": 14,
+    "open_issues_count": 4,
+    "created_at": "2026-12-20T20:59:06Z",
+    "updated_at": "2026-12-25T18:59:26Z",
+    "pushed_at": "2026-12-25T19:49:10Z"
+  },
+  {
+    "id": 1504824349,
+    "name": "vibe-trading",
+    "full_name": "bharinosha/vibe-trading",
+    "owner": {
+      "login": "bharinosha",
+      "avatar_url": "https://avatars.githubusercontent.com/u/272133226?v=4"
+    },
+    "description": "vibe-trading — adapted from a trending project",
+    "topics": [
+      "ai",
+      "cli",
+      "open-source",
+      "python",
+      "vibe-trading"
+    ],
+    "html_url": "https://github.com/bharinosha/vibe-trading",
+    "stargazers_count": 157,
+    "language": "Python",
+    "forks_count": 10,
+    "open_issues_count": 2,
+    "created_at": "2026-12-20T20:58:55Z",
+    "updated_at": "2026-12-25T18:49:32Z",
+    "pushed_at": "2026-12-25T19:48:44Z"
+  },
+  {
+    "id": 1504823969,
+    "name": "infisical",
+    "full_name": "khang99kl/infisical",
+    "owner": {
+      "login": "khang99kl",
+      "avatar_url": "https://avatars.githubusercontent.com/u/277680238?v=4"
+    },
+    "description": "infisical — adapted from a trending project",
+    "topics": [
+      "ai",
+      "cli",
+      "infisical",
+      "open-source",
+      "python"
+    ],
+    "html_url": "https://github.com/khang99kl/infisical",
+    "stargazers_count": 157,
+    "language": "Python",
+    "forks_count": 13,
+    "open_issues_count": 6,
+    "created_at": "2026-12-20T20:58:24Z",
+    "updated_at": "2026-12-25T22:07:09Z",
+    "pushed_at": "2026-12-25T19:48:52Z"
+  },
+  {
+    "id": 1504824234,
+    "name": "lightpanda",
+    "full_name": "zeeekh35k/lightpanda",
+    "owner": {
+      "login": "zeeekh35k",
+      "avatar_url": "https://avatars.githubusercontent.com/u/277678417?v=4"
+    },
+    "description": "lightpanda — adapted from a trending project",
+    "topics": [
+      "ai",
+      "cli",
+      "lightpanda",
+      "open-source",
+      "python"
+    ],
+    "html_url": "https://github.com/zeeekh35k/lightpanda",
+    "stargazers_count": 155,
+    "language": "Python",
+    "forks_count": 9,
+    "open_issues_count": 2,
+    "created_at": "2026-12-20T20:58:45Z",
+    "updated_at": "2026-12-25T18:50:32Z",
+    "pushed_at": "2026-12-25T19:50:05Z"
+  },
+  {
+    "id": 1504824095,
+    "name": "crawl4ai",
+    "full_name": "yyexee/crawl4ai",
+    "owner": {
+      "login": "yyexee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/277675995?v=4"
+    },
+    "description": "crawl4ai — adapted from a trending project",
+    "topics": [
+      "ai",
+      "cli",
+      "crawl4ai",
+      "open-source",
+      "python"
+    ],
+    "html_url": "https://github.com/yyexee/crawl4ai",
+    "stargazers_count": 153,
+    "language": "Python",
+    "forks_count": 12,
+    "open_issues_count": 1,
+    "created_at": "2026-12-20T20:58:34Z",
+    "updated_at": "2026-12-25T22:07:26Z",
+    "pushed_at": "2026-12-25T19:48:40Z"
+  },
+  {
+    "id": 1504825014,
+    "name": "erpnext",
+    "full_name": "casoukmilert/erpnext",
+    "owner": {
+      "login": "casoukmilert",
+      "avatar_url": "https://avatars.githubusercontent.com/u/272185406?v=4"
+    },
+    "description": "erpnext — adapted from a trending project",
+    "topics": [
+      "ai",
+      "cli",
+      "erpnext",
+      "open-source",
+      "python"
+    ],
+    "html_url": "https://github.com/casoukmilert/erpnext",
+    "stargazers_count": 152,
+    "language": "Python",
+    "forks_count": 6,
+    "open_issues_count": 2,
+    "created_at": "2026-12-20T20:59:47Z",
+    "updated_at": "2026-12-25T18:59:12Z",
+    "pushed_at": "2026-12-25T19:49:29Z"
+  },
+  {
+    "id": 1504824633,
+    "name": "twenty",
+    "full_name": "binkljinokef/twenty",
+    "owner": {
+      "login": "binkljinokef",
+      "avatar_url": "https://avatars.githubusercontent.com/u/272183376?v=4"
+    },
+    "description": "twenty — adapted from a trending project",
+    "topics": [
+      "ai",
+      "cli",
+      "open-source",
+      "python",
+      "twenty"
+    ],
+    "html_url": "https://github.com/binkljinokef/twenty",
+    "stargazers_count": 152,
+    "language": "Python",
+    "forks_count": 9,
+    "open_issues_count": 1,
+    "created_at": "2026-12-20T20:59:16Z",
+    "updated_at": "2026-12-25T18:51:44Z",
+    "pushed_at": "2026-12-25T19:49:02Z"
+  },
+  {
+    "id": 1503826799,
+    "name": "poseidons-kiss",
+    "full_name": "noclipepe/poseidons-kiss",
+    "owner": {
+      "login": "noclipepe",
+      "avatar_url": "https://avatars.githubusercontent.com/u/337873422?v=4"
+    },
+    "description": "A numerical study of toilet splashback. 54 bowls, 40 toilet paper layouts, 2,568 simulated drops, one eggplant.",
+    "topics": [
+      "cfd",
+      "cpp",
+      "flip",
+      "fluid-dynamics",
+      "fluid-simulation",
+      "python",
+      "research",
+      "simulation",
+      "toilet"
+    ],
+    "html_url": "https://github.com/noclipepe/poseidons-kiss",
+    "stargazers_count": 138,
+    "language": "Python",
+    "forks_count": 10,
+    "open_issues_count": 7,
+    "created_at": "2026-12-20T00:21:45Z",
+    "updated_at": "2026-12-25T16:32:44Z",
+    "pushed_at": "2026-12-20T18:08:09Z"
+  },
+  {
+    "id": 1508916365,
+    "name": "deepfake-image-detector",
+    "full_name": "DeepfakeShield-Online/deepfake-image-detector",
+    "owner": {
+      "login": "DeepfakeShield-Online",
+      "avatar_url": "https://avatars.githubusercontent.com/u/372771416?v=4"
+    },
+    "description": "Deepfake image detection API for spotting possible face swaps in JPEG, PNG and WebP photos. Python and cURL examples for DeepFakeShield.",
+    "topics": [
+      "curl",
+      "deepfake-detection",
+      "deepfake-detector",
+      "deepfake-image-detection",
+      "deepfakeshield",
+      "face-swap-detection",
+      "image-forensics",
+      "python",
+      "rest-api"
+    ],
+    "html_url": "https://github.com/DeepfakeShield-Online/deepfake-image-detector",
+    "stargazers_count": 123,
+    "language": "Python",
+    "forks_count": 54,
+    "open_issues_count": 1,
+    "created_at": "2026-12-23T16:17:18Z",
+    "updated_at": "2026-12-25T21:58:41Z",
+    "pushed_at": "2026-12-24T00:54:37Z"
+  },
+  {
+    "id": 1508916357,
+    "name": "face-liveness-detector",
+    "full_name": "DeepfakeShield-Online/face-liveness-detector",
+    "owner": {
+      "login": "DeepfakeShield-Online",
+      "avatar_url": "https://avatars.githubusercontent.com/u/372771416?v=4"
+    },
+    "description": "Face liveness detection API for selfie anti-spoofing and remote onboarding. Check for print and screen replay attacks with Python and cURL.",
+    "topics": [
+      "curl",
+      "deepfakeshield",
+      "face-anti-spoofing",
+      "face-liveness-detection",
+      "liveness-detection",
+      "presentation-attack-detection",
+      "python",
+      "rest-api",
+      "selfie-verification"
+    ],
+    "html_url": "https://github.com/DeepfakeShield-Online/face-liveness-detector",
+    "stargazers_count": 111,
+    "language": "Python",
+    "forks_count": 46,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T16:17:18Z",
+    "updated_at": "2026-12-25T21:58:20Z",
+    "pushed_at": "2026-12-24T00:54:37Z"
+  },
+  {
+    "id": 1508694635,
+    "name": "headhunter-ai-job-search-agent",
+    "full_name": "sommons-1589/headhunter-ai-job-search-agent",
+    "owner": {
+      "login": "sommons-1589",
+      "avatar_url": "https://avatars.githubusercontent.com/u/263863610?v=4"
+    },
+    "description": "HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across job platforms. Job seekers use it to filter relevant roles, streamline applications, and track hiring pipeline updates through an AI-powered assistant.",
+    "topics": [
+      "ai-agent",
+      "automation",
+      "hh-ru",
+      "hh-ru-scraper",
+      "job-search",
+      "llama3",
+      "ollama",
+      "playwright",
+      "python",
+      "scraping",
+      "scraping-websites",
+      "stealth"
+    ],
+    "html_url": "https://github.com/sommons-1589/headhunter-ai-job-search-agent",
+    "stargazers_count": 107,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-23T13:24:14Z",
+    "updated_at": "2026-12-25T10:13:47Z",
+    "pushed_at": "2026-12-25T23:45:37Z"
+  }
+]
